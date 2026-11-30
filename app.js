@@ -1195,7 +1195,7 @@ const calCat=t=>CAL_CAT.find(c=>c[4].test(String(t||'')))||CAL_CAT[CAL_CAT.lengt
 const FERIADOS={'01-01':'Año Nuevo · feriado','05-01':'Día del Trabajo · feriado','09-15':'Independencia · feriado','12-25':'Navidad · feriado','12-24':'Nochebuena','12-31':'Fin de año'};
 const h12=h=>{if(!h)return '';const [a,b]=h.split(':').map(Number);return ((a%12)||12)+':'+pad(b)+(a<12?' a. m.':' p. m.')};
 function calBox(){const t=today(),d=pd(t);const nx=new Date(d.getFullYear(),d.getMonth()+(d.getDate()>=20?1:0),1);const mv=nx.getFullYear()+'-'+pad(nx.getMonth()+1);
- return `<section style="margin-top:0"><div class="card" style="padding:12px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap"><div style="flex:1 1 200px"><b>Calendario de charlas (Excel)</b><br><small class="muted">Calendario mensual a colores con las charlas registradas; refleja tus cambios y eliminaciones</small></div><input type="month" id="calmes" value="${mv}" style="min-height:44px;border:1px solid var(--line);border-radius:8px;padding:0 8px;font:inherit"><button class="btn pri" data-act="calxls">Descargar</button></div></section>`}
+ return `<section style="margin-top:0"><div class="card" style="padding:12px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap"><div style="flex:1 1 200px"><b>Calendario de charlas</b><br><small class="muted">PDF carta horizontal con firmas, o Excel; refleja tus cambios y eliminaciones</small></div><input type="month" id="calmes" value="${mv}" style="min-height:44px;border:1px solid var(--line);border-radius:8px;padding:0 8px;font:inherit"><button class="btn pri" data-act="calpdf">PDF</button><button class="btn" data-act="calxls">Excel</button></div></section>`}
 document.addEventListener('click',async ev=>{const b=ev.target.closest('[data-act="calxls"]');if(!b)return;const mes=($('#calmes')&&$('#calmes').value)||today().slice(0,7);b.disabled=true;
  try{const r=await calX(mes);if(r){await saveFile(r.name,r.blob);toast('Calendario listo: '+r.n+' charlas')}}catch(e){toast('No se pudo generar el calendario'+(navigator.onLine?'':' (revisa la conexión)'))}b.disabled=false});
 async function calX(mes){let X;try{X=await loadX()}catch(e){toast('No se pudo cargar el generador de Excel (revisa la conexión)');return}
@@ -1250,6 +1250,53 @@ async function calX(mes){let X;try{X=await loadX()}catch(e){toast('No se pudo ca
   vals.forEach((v,i)=>{const x=ls.getCell(rr,i+1);x.value=v;x.font={name:'Calibri',size:10};x.border={top:thin,left:thin,right:thin,bottom:thin};x.alignment={vertical:'middle',wrapText:i===2};if(j%2)fill(x,'FFF4F6F9')});fill(ls.getCell(rr,4),cat[3])});
  if(!list.length){const x=ls.getCell(7,1);x.value='Sin charlas registradas en este mes';x.font={name:'Calibri',size:10,italic:true}}
  const buf=await wb.xlsx.writeBuffer();return{blob:new Blob([buf],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'}),name:'Calendario de charlas SISO '+MES[Mo-1][0].toUpperCase()+MES[Mo-1].slice(1)+' '+Y+'.xlsx',n:list.length}}
+/* ---------- calendario de charlas en PDF (carta horizontal, 3 firmas) ---------- */
+async function calPDF(mes){let J;try{J=await loadPdf()}catch(e){toast('No se pudo cargar el generador de PDF (revisa la conexión)');return}
+ const [Y,Mo]=mes.split('-').map(Number);const MESN=MES[Mo-1].toUpperCase();
+ const list=R('charlas').filter(c=>String(c.fecha||'').startsWith(mes)&&c.estado!=='Cancelada').sort((a,b)=>String(a.fecha+(a.hi||'')).localeCompare(String(b.fecha+(b.hi||''))));
+ const doc=new J({unit:'mm',format:'letter',orientation:'landscape'}),W=279.4,HP=215.9,X=12,CW=W-2*X;
+ const T=v=>String(v??'').replace(/[–—]/g,'-').replace(/[“”]/g,'"').replace(/[‘’]/g,"'").replace(/·/g,'-').replace(/✓/g,'').replace(/[^\x00-\xFF]/g,'');
+ const rgb=a=>[parseInt(a.slice(2,4),16),parseInt(a.slice(4,6),16),parseInt(a.slice(6,8),16)];
+ // encabezado
+ doc.setFillColor(23,50,77);doc.rect(0,0,W,26,'F');doc.setFillColor(255,90,0);doc.rect(0,26,W,2,'F');
+ let lg=null;try{lg=await loadLogo()}catch(e){}
+ if(lg){doc.setFillColor(255,255,255);doc.roundedRect(W-X-60,4,60,18,2,2,'F');const lw=Math.min(54,12*lg.w/lg.h);doc.addImage(lg.du,'PNG',W-X-30-lw/2,4+(18-lw*lg.h/lg.w)/2,lw,lw*lg.h/lg.w)}
+ doc.setTextColor(255);doc.setFont('helvetica','bold');doc.setFontSize(18);doc.text('CALENDARIO DE CHARLAS DE SEGURIDAD',X,12);
+ doc.setFont('helvetica','normal');doc.setFontSize(9.5);doc.text(T('Seguridad Industrial y Salud Ocupacional (SISO)'),X,18);doc.setFont('helvetica','bold');doc.setTextColor(255,170,120);doc.setFontSize(11);doc.text(MESN+' '+Y,X,23.2);
+ doc.setTextColor(20);let y=33;doc.setFontSize(8.6);
+ const inf=[['Proyecto:',PROY_TITULO()],['Responsable:',RESP()+'   |   Charlas de 10 min al cierre de la jornada']];
+ for(const [l,v] of inf){doc.setFont('helvetica','bold');doc.setTextColor(80);doc.text(T(l),X,y);doc.setFont('helvetica','normal');doc.setTextColor(20);doc.text(doc.splitTextToSize(T(v),CW-24)[0],X+22,y);y+=4.4}
+ doc.setFont('helvetica','bold');doc.setFontSize(9.5);doc.setTextColor(255,90,0);doc.text(T('Total de charlas: '+list.length+'   |   Meta del mes: 12'),X+CW,y-4.4,{align:'right'});doc.setTextColor(20);
+ y+=1.5;
+ // cuadrícula
+ const DIAS=['LUNES','MARTES','MIÉRCOLES','JUEVES','VIERNES','SÁBADO','DOMINGO'],cw=CW/7;
+ doc.setFillColor(23,50,77);doc.rect(X,y,CW,6,'F');doc.setTextColor(255);doc.setFont('helvetica','bold');doc.setFontSize(8.5);DIAS.forEach((d,i)=>doc.text(T(d),X+i*cw+cw/2,y+4.2,{align:'center'}));y+=6;doc.setTextColor(20);
+ const first=new Date(Y,Mo-1,1),off=(first.getDay()+6)%7,start=new Date(Y,Mo-1,1-off);const weeks=[];for(let w=0;w<6;w++){const wd=new Date(start.getFullYear(),start.getMonth(),start.getDate()+w*7);if(w>0&&wd.getMonth()!==Mo-1)break;weeks.push(wd)}
+ const byD={};for(const c of list)(byD[c.fecha]=byD[c.fecha]||[]).push(c);
+ const gridH=HP-y-52,ch=Math.min(24,gridH/weeks.length);
+ for(const wd of weeks){for(let i=0;i<7;i++){const d=new Date(wd.getFullYear(),wd.getMonth(),wd.getDate()+i),iso=d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate()),inm=d.getMonth()===Mo-1,x0=X+i*cw;
+   const chs=byD[iso]||[],fer=FERIADOS[iso.slice(5)];doc.setDrawColor(191,199,209);doc.setLineWidth(.25);
+   if(!inm){doc.setFillColor(242,242,242);doc.rect(x0,y,cw,ch,'FD');doc.setFontSize(8);doc.setTextColor(190);doc.text(String(d.getDate()),x0+cw-2,y+4,{align:'right'});doc.setTextColor(20);continue}
+   if(chs.length){const cat=calCat(chs[0].tema);doc.setFillColor(...rgb(cat[3]));doc.rect(x0,y,cw,ch,'FD');doc.setFillColor(...rgb(cat[2]));doc.rect(x0,y,cw,5.2,'F');doc.setTextColor(255)}
+   else{if(fer)doc.setFillColor(237,237,237);else doc.setFillColor(255,255,255);doc.rect(x0,y,cw,ch,'FD');doc.setTextColor(23,50,77)}
+   doc.setFont('helvetica','bold');doc.setFontSize(9);doc.text(String(d.getDate()),x0+cw-2,y+3.9,{align:'right'});doc.setTextColor(20);
+   if(chs.length){let ty=y+8.6;doc.setFontSize(7.4);for(const c of chs){doc.setFont('helvetica','bold');const tl=doc.splitTextToSize(T(c.tema||''),cw-3);const room=Math.floor((y+ch-ty-3.2)/3.1);const tt=tl.slice(0,Math.max(1,room));if(tl.length>tt.length)tt[tt.length-1]=tt[tt.length-1].replace(/.{0,3}$/,'...');doc.text(tt,x0+cw/2,ty,{align:'center'});ty+=tt.length*3.1;
+     doc.setFont('helvetica','normal');doc.setFontSize(7);doc.setTextColor(70);doc.text(T(h12(c.hi)+(c.estado==='Impartida'?'  - Impartida':'')),x0+cw/2,Math.min(ty+0.4,y+ch-1.6),{align:'center'});doc.setTextColor(20);ty+=4.2;doc.setFontSize(7.4)}}
+   else{const note=fer||(i===0?'Prueba de alcohol (fija)':i===5?'Prueba de alcohol (rotación 15%)':i===6?'Descanso':'');if(note){doc.setFont('helvetica','italic');doc.setFontSize(7);doc.setTextColor(fer?130:160);doc.text(doc.splitTextToSize(T(note),cw-4),x0+cw/2,y+ch/2+1,{align:'center'});doc.setTextColor(20)}}}
+  y+=ch}
+ // leyenda y total
+ y+=3.5;doc.setFont('helvetica','bold');doc.setFontSize(7.6);doc.setTextColor(23,50,77);doc.text('LEYENDA:',X,y+2.8);let lx=X+16;
+ for(const c of CAL_CAT){const tw=doc.getTextWidth(T(c[1]))+5;doc.setFillColor(...rgb(c[2]));doc.roundedRect(lx,y,tw,4.2,1,1,'F');doc.setTextColor(255);doc.text(T(c[1]),lx+2.5,y+3);lx+=tw+2}
+ doc.setTextColor(20);
+ // firmas
+ const sy=HP-17,sx=[X+CW/6,X+CW/2,X+5*CW/6];
+ if(cfg.firmaSISO){try{const sg=await sigImg(cfg.firmaSISO);if(sg){const w=Math.min(48,13*sg.w/sg.h),hh=w*sg.h/sg.w;doc.addImage(sg.du,'PNG',sx[0]-w/2,sy-hh+0.5,w,hh)}}catch(e){}}
+ const SG=[[RESP().replace(/ [–-] .*/,''),'Responsable SISO del proyecto'],['','Supervisor SISO CHE'],['','Gerencia General CHE']];
+ doc.setDrawColor(60);doc.setLineWidth(.3);SG.forEach(([n,c],i)=>{doc.line(sx[i]-36,sy+1,sx[i]+36,sy+1);doc.setFont('helvetica','bold');doc.setFontSize(9);doc.text(T(n||'Nombre y firma'),sx[i],sy+5,{align:'center'});doc.setFont('helvetica','normal');doc.setFontSize(8.3);doc.text(T(c),sx[i],sy+9,{align:'center'})});
+ doc.setFontSize(7.2);doc.setTextColor(130);doc.text(T('Calendario de charlas - '+MESN+' '+Y+' - '+(cfg.empresa||"Cordon's Heavy Equipment")),X,HP-3.5);doc.text(T('Elaborado: '+fdmy(today())),W-X,HP-3.5,{align:'right'});
+ return{blob:doc.output('blob'),name:'Calendario de charlas SISO '+MES[Mo-1][0].toUpperCase()+MES[Mo-1].slice(1)+' '+Y+'.pdf',n:list.length}}
+document.addEventListener('click',async ev=>{const b=ev.target.closest('[data-act="calpdf"]');if(!b)return;const mes=($('#calmes')&&$('#calmes').value)||today().slice(0,7);b.disabled=true;
+ try{const r=await calPDF(mes);if(r){await saveFile(r.name,r.blob);toast('Calendario en PDF listo: '+r.n+' charlas')}}catch(e){toast('No se pudo generar el calendario'+(navigator.onLine?'':' (revisa la conexión)'))}b.disabled=false});
 
 /* ---------- PDF ---------- */
 let pdfP=null;
