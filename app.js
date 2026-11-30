@@ -962,11 +962,12 @@ function inspPend(){const mes=filt.mes||today().slice(0,7);const done=new Set(R(
  return `<section style="margin-top:0"><div class="sh"><h3>Inspección de ${MES[+mes.slice(5)-1]}: ${n} de ${act.length}</h3><small>${n<act.length?'Toca un equipo pendiente':'Todos los equipos inspeccionados'}</small></div>${['Camión','Pick-up','Equipo amarillo'].map(g=>{const l=act.filter(e=>inspGrp(e.inv)===g);return l.length?`<div class="muted" style="font-size:12px;margin:6px 0 4px">${g}</div><div class="chips" style="margin-bottom:8px">${l.map(e=>{const ok=done.has(String(e.inv).toUpperCase());return`<button class="chip" data-act="${ok?'goto:insp':'pre:'+esc(e.inv)}" style="${ok?'border-color:var(--ok);color:var(--ok)':''}">${ok?'✓ ':''}${esc(e.inv)}</button>`}).join('')}</div>`:''}).join('')}</section>`}
 
 /* ---------- REPORTE DIARIO SISO (PDF con todas las actividades del día y sus fotos) ---------- */
+const RD_SHORT={'Confirmó no haber ingerido alimentos, chicles, enjuagues o bebidas 20 minutos antes':'Ayuno de 20 min confirmado','Lectura (% de alcohol en aliento)':'Lectura (% alcohol)','Firma del evaluado (de acuerdo con la lectura)':'Firma del evaluado'};
 const recTime=r=>{const m=/^r([0-9a-z]+)[0-9a-z]{4}$/.exec(r.id||'');if(!m)return '';const d=new Date(parseInt(m[1],36));return isNaN(d)||d.getFullYear()<2024?'':pad(d.getHours())+':'+pad(d.getMinutes())};
 const horaDe=(k,r)=>r.hora||r.hi||recTime(r);
 async function thumbDU(id,max=1000){try{const b=await fileBlob(id);const u=URL.createObjectURL(b);const im=await loadIm(u);URL.revokeObjectURL(u);const s=Math.min(1,max/Math.max(im.naturalWidth,im.naturalHeight));const c=document.createElement('canvas');c.width=Math.round(im.naturalWidth*s);c.height=Math.round(im.naturalHeight*s);c.getContext('2d').drawImage(im,0,0,c.width,c.height);return{du:c.toDataURL('image/jpeg',.78),w:c.width,h:c.height}}catch(e){return null}}
 function rdFields(k,r){const out=[];const fx=r.fecha;
- for(const f of M[k].f){const v=r[f.k];if(['hdr','fotos','gps'].includes(f.t)||f.k==='fecha')continue;
+ for(const f of M[k].f){const v=r[f.k];if(['hdr','fotos','gps'].includes(f.t)||f.k==='fecha')continue;if(k==='alcohol'&&f.k==='nqf'&&String(v||'').startsWith('Sí'))continue;
   if(f.t==='firma'){if(v)out.push([f.l,'Firmado']);continue}
   if(f.t==='img'){if(v)out.push([f.l,'Adjunta']);continue}
   if(f.t==='reqtab'){const it=(v||[]).filter(i=>+i.cant>0);if(it.length)out.push(['Solicitado',it.map(i=>i.cant+' '+i.art).join(', ')]);continue}
@@ -1050,7 +1051,7 @@ async function reporteDiario(dia){let J;try{J=await loadPdf()}catch(e){toast('No
   need(22);doc.setFillColor(255,240,230);doc.rect(X,y-5,CW,8,'F');doc.setFillColor(255,90,0);doc.rect(X,y-5,1.6,8,'F');
   doc.setFont('helvetica','bold');doc.setFontSize(10.5);doc.setTextColor(20);doc.text(T(n+'. '+m.s+(sm[0]?' - '+sm[0]:'')),X+4,y,{maxWidth:CW-34});
   doc.setFontSize(9.5);doc.setTextColor(23,50,77);doc.text(T(fdmy(a.r.fecha)+(a.h?'  '+a.h:'')),X+CW-2,y,{align:'right'});y+=8;doc.setTextColor(20);
-  for(const [l,v] of rdFields(a.k,a.r)){doc.setFontSize(9);const ln=doc.splitTextToSize(T(v),CW-50);for(let i=0;i<ln.length;i+=40){const part=ln.slice(i,i+40);need(part.length*4+1.5);doc.setFont('helvetica','bold');doc.setTextColor(95);if(i===0)doc.text(T(l),X+2,y,{maxWidth:44});doc.setFont('helvetica','normal');doc.setTextColor(20);doc.text(part,X+48,y);y+=part.length*4+1.5}}
+  for(const [l,v] of rdFields(a.k,a.r)){doc.setFontSize(9);doc.setFont('helvetica','normal');const ln=doc.splitTextToSize(T(v),CW-52);doc.setFont('helvetica','bold');const lb=doc.splitTextToSize(T(RD_SHORT[l]||l),44);for(let i=0;i<ln.length;i+=40){const part=ln.slice(i,i+40);const rows=Math.max(part.length,i===0?lb.length:0);need(rows*4+1.5);if(i===0){doc.setFont('helvetica','bold');doc.setTextColor(95);doc.text(lb,X+2,y)}doc.setFont('helvetica','normal');doc.setTextColor(20);doc.text(part,X+50,y);y+=rows*4+1.5}}
   const fs=a.r.fotos||[];
   if(fs.length){y+=1;const cols=3,gap=4,cw=(CW-gap*(cols-1))/cols,chh=cw*0.75;
    for(let i=0;i<fs.length;i+=cols){need(chh+8);const rowY=y;
