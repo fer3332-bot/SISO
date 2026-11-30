@@ -208,7 +208,8 @@ Object.assign(M,{actnr:{n:'Actividades no rutinarias',s:'Actividad no rutinaria'
 Object.assign(M,{solreq:{n:'Solicitudes de EPP y botiquín',s:'Solicitud de EPP o botiquín',d:'Pedido con el inventario actual y lo que se solicita (PDF)',f:[
  F('tipo','Solicitud de','sel',['EPP','Botiquín']),F('codigo','Número de solicitud','text',null,{ro:1}),F('fecha','Fecha','date'),F('estado','Estado','sel',['Borrador','Enviada','Recibida parcial','Recibida']),
  F('hR','Inventario actual y cantidades a solicitar','hdr',null,{note:'Escribe la cantidad a solicitar en la columna naranja. Si necesitas algo que no está en el inventario, agrégalo abajo con “+ Artículo nuevo”.'}),
- F('items','','reqtab'),F('obs','Observaciones / justificación','area',null,{w:1})],
+ F('items','','reqtab'),F('obs','Observaciones / justificación','area',null,{w:1}),
+ F('hF','Firmas','hdr',null,{note:'Tu firma como solicitante sale de la firma guardada en Proyecto. Quien autoriza puede firmar aquí en digital; su nombre y cargo se recuerdan para la próxima solicitud.'}),F('autNombre','Autoriza: nombre','per'),F('autCargo','Autoriza: cargo','text'),F('firmaAut','Firma de quien autoriza','firma',null,{w:1})],
  sum:r=>{const it=(r.items||[]).filter(i=>+i.cant>0);return[(r.codigo||'Solicitud')+' · '+(r.tipo||''),it.length?it.length+' artículo'+(it.length>1?'s':'')+': '+it.slice(0,3).map(i=>i.cant+' '+i.art).join(', ')+(it.length>3?'…':''):'Sin cantidades',r.estado==='Recibida'?['ok','Recibida']:r.estado==='Enviada'?['yl','Enviada']:r.estado==='Recibida parcial'?['yl','Parcial']:['','Borrador']]}}});
 const reqCat=t=>t==='Botiquín'?'catbot':'catepp';
 const reqCode=t=>{const p=t==='Botiquín'?'SOL-BOT-':'SOL-EPP-';const n=Math.max(0,...R('solreq').filter(r=>String(r.codigo||'').startsWith(p)).map(r=>+String(r.codigo).slice(p.length)||0))+1;return p+String(n).padStart(3,'0')};
@@ -258,8 +259,9 @@ async function reqPDF(r){let J;try{J=await loadPdf()}catch(e){toast('No se pudo 
  if(r.obs){doc.setFont('helvetica','bold');doc.setFontSize(10);need(12);doc.text('Observaciones / justificación',X,y);y+=5;doc.setFont('helvetica','normal');doc.setFontSize(9.5);const ol=doc.splitTextToSize(T(r.obs),CW);need(ol.length*4.3+2);doc.text(ol,X,y);y+=ol.length*4.3+4}
  need(36);y+=10;const sx=[X+CW/4,X+3*CW/4];
  if(cfg.firmaSISO){try{const sg=await sigImg(cfg.firmaSISO);if(sg){const w=Math.min(60,15*sg.w/sg.h),hh=w*sg.h/sg.w;doc.addImage(sg.du,'PNG',sx[0]-w/2,y+12-hh+1,w,hh)}}catch(e){}}
- doc.setDrawColor(60);doc.setLineWidth(.3);sx.forEach(x=>doc.line(x-35,y+12,x+35,y+12));doc.setFont('helvetica','bold');doc.setFontSize(9.5);doc.text(T(RESP().replace(/ [–-] .*/,'')),sx[0],y+17,{align:'center'});doc.text('Autoriza',sx[1],y+17,{align:'center'});
- doc.setFont('helvetica','normal');doc.setFontSize(8.5);doc.text('Solicita - Supervisor SISO',sx[0],y+21,{align:'center'});doc.text('Nombre y firma',sx[1],y+21,{align:'center'});
+ if(r.firmaAut){try{const sg=await sigImg(r.firmaAut);if(sg){const w=Math.min(60,15*sg.w/sg.h),hh=w*sg.h/sg.w;doc.addImage(sg.du,'PNG',sx[1]-w/2,y+12-hh+1,w,hh)}}catch(e){}}
+ doc.setDrawColor(60);doc.setLineWidth(.3);sx.forEach(x=>doc.line(x-35,y+12,x+35,y+12));doc.setFont('helvetica','bold');doc.setFontSize(9.5);doc.text(T(RESP().replace(/ [–-] .*/,'')),sx[0],y+17,{align:'center'});doc.text(T(r.autNombre||'Nombre y firma'),sx[1],y+17,{align:'center'});
+ doc.setFont('helvetica','normal');doc.setFontSize(8.5);doc.text('Solicita - Supervisor SISO',sx[0],y+21,{align:'center'});doc.text(T('Autoriza'+(r.autCargo?' - '+r.autCargo:'')),sx[1],y+21,{align:'center'});
  const np=doc.getNumberOfPages();for(let i=1;i<=np;i++){doc.setPage(i);doc.setFontSize(8);doc.setTextColor(120);doc.setDrawColor(220);doc.line(X,HP-11,W-X,HP-11);doc.text(T((bot?'Solicitud de botiquín':'Solicitud de EPP')+' '+(r.codigo||'')+' - '+fdmy(r.fecha||today())),X,HP-7);doc.text('Página '+i+' de '+np,W-X,HP-7,{align:'right'})}
  return doc.output('blob')}
 
@@ -482,7 +484,7 @@ async function upPhotos(files){if(!as||!cur)return;const c0=cur;for(const f of f
 function refreshPh(){const el=$('#f_fotos');if(el)el.innerHTML=fotosHTML()}
 function readChk(f){const o={};for(const s of document.querySelectorAll('#f_'+f.k+' .seg')){const b=s.querySelector('button.C,button.N,button.A');o[s.dataset.it]=b?b.dataset.v:'C'}return o}
 function openForm(k,id,pre={}){const m=M[k];let r=id?{...R(k).find(x=>x.id===id)}:{fecha:today(),...pre};
- if(!id){for(const f of m.f)if(f.t==='sel'&&r[f.k]==null)r[f.k]=f.o[0];if(k==='charlas'&&!pre.estado)r.estado='Impartida';if(k==='sucesos'){r.codigo=nextCode();r.fechaRep=r.fechaRep||today()}if(k==='botaderos'&&!r.numero){r.numero=botNext();r.estado=r.estado||'Activo'}if(k==='solreq'){r.tipo=r.tipo||'EPP';r.codigo=reqCode(r.tipo);r.estado='Borrador'}if(k==='alcohol'||k==='charlas'||k==='desvios')r.instructor=r.instructor||cfg.siso||''}
+ if(!id){for(const f of m.f)if(f.t==='sel'&&r[f.k]==null)r[f.k]=f.o[0];if(k==='charlas'&&!pre.estado)r.estado='Impartida';if(k==='sucesos'){r.codigo=nextCode();r.fechaRep=r.fechaRep||today()}if(k==='botaderos'&&!r.numero){r.numero=botNext();r.estado=r.estado||'Activo'}if(k==='solreq'){r.tipo=r.tipo||'EPP';r.codigo=reqCode(r.tipo);r.estado='Borrador';const last=R('solreq').filter(x=>x.autNombre).sort((a,b)=>String(b.fecha||'').localeCompare(String(a.fecha||'')))[0];if(last){r.autNombre=last.autNombre;r.autCargo=last.autCargo||''}}if(k==='alcohol'||k==='charlas'||k==='desvios')r.instructor=r.instructor||cfg.siso||''}
  cur={k,id,r,fotos:[...(r.fotos||[])],sig:Object.fromEntries(m.f.filter(f=>f.t==='firma').map(f=>[f.k,{id:r[f.k]||'',resign:false,dirty:false}])),up:0};const eqs=R('equipos').map(e=>e.inv),pers=[...new Set(R('personal').map(p=>p.nombre).filter(Boolean))];
  $('#sheet').innerHTML=`<div class="hd"><h3>${id?'Editar':'Nuevo'}: ${m.s}</h3><button class="btn sm dk" data-act="close" aria-label="Cerrar" style="border-color:#555">✕</button></div>
  <form class="bd" id="frm"><div class="fg">${m.f.map(f=>fieldHTML(f,r)).join('')}</div><datalist id="dl_eq">${R('equipos').map(e=>`<option value="${esc(e.inv)}">${esc([e.tipo,e.marca,e.modelo].filter(Boolean).join(' '))}</option>`).join('')}</datalist><datalist id="dl_per">${R('personal').filter(p=>p.estado!=='Inactivo').map(p=>`<option value="${esc(p.nombre)}">${esc([p.cargo,p.unidad].filter(Boolean).join(' · '))}</option>`).join('')}</datalist></form>
@@ -584,7 +586,7 @@ function eqInfo(e){const pl=$('#f_placa');if(pl&&e){const am=e.tipo!=='Pick-up'&
 function autoFill(t,src){if(!cur)return;const k=t.id.slice(2);const f=M[cur.k].f.find(x=>x.k===k);if(!f)return;
  if(f.t==='eq'){const e=findEq(t.value);eqInfo(e);if(!e)return;fillF('marca',e.marca);fillF('modelo',e.modelo);fillF('placa',e.placa);fillF('tipoeq',e.tipo);
   const p=perOfEq(e);if(p){for(const pk of ['conductor','participante','persona'])if(M[cur.k].f.some(x=>x.k===pk)){fillF(pk,p.nombre);break}fillF('cargo',p.cargo);if(cur.k==='insp')setTimeout(()=>markLic(p),0)}}
- if(f.t==='per'){const p=findPer(t.value);if(!p)return;if(t.value!==p.nombre)t.value=p.nombre;fillF('cargo',p.cargo);if(k==='lv1'||k==='lv2')return;const sx={n1:'1',n2:'2',nT:'T'}[k];if(sx){fillF('c'+sx,p.cargo);fillF('i'+sx,p.identidad);return}
+ if(f.t==='per'){const p=findPer(t.value);if(!p)return;if(t.value!==p.nombre)t.value=p.nombre;fillF('cargo',p.cargo);if(k==='lv1'||k==='lv2')return;if(k==='autNombre'){fillF('autCargo',p.cargo);return}const sx={n1:'1',n2:'2',nT:'T'}[k];if(sx){fillF('c'+sx,p.cargo);fillF('i'+sx,p.identidad);return}
   if(p.unidad){const e=findEq(p.unidad);if(e&&M[cur.k].f.some(x=>x.k==='equipo')&&fillF('equipo',e.inv)){eqInfo(e);fillF('marca',e.marca);fillF('modelo',e.modelo);fillF('placa',e.placa);const eq=$('#f_equipo');if(eq&&cur.k==='insp')eq.dispatchEvent(new Event('change'))}}
   if(cur.k==='insp')setTimeout(()=>markLic(p),0)}}
 document.addEventListener('change',e=>{const t=e.target;if(t.id&&t.id.startsWith('f_')&&t.closest('#modal'))autoFill(t,'change')});
@@ -782,7 +784,7 @@ async function pdfSuc(doc,r,T){const W=215.9,X=12,CW=W-2*X;let y=34;
    for(let i=i0;i<ph.length;i++){let im;try{im=await imgOf(ph[i])}catch(e){continue}let w=c2,h=w*im.h/im.w;if(h>80){h=80;w=h*im.w/im.h}if(col===0&&y+h>262){doc.addPage();y=18}doc.addImage(im.du,im.fmt,X+col*(c2+6)+(c2-w)/2,y,w,h);rh=Math.max(rh,h+5);if(col){y+=rh;rh=0;col=0}else col=1}}}}
 
 /* ---------- firma a pantalla completa, en horizontal ---------- */
-const SIGNAME={firma1:'n1',firma2:'n2',firmaT:'nT'};
+const SIGNAME={firmaAut:'autNombre',firma1:'n1',firma2:'n2',firmaT:'nT'};
 function signerOf(k){const nk=SIGNAME[k];const g=id=>{const e=$('#f_'+id);return e&&e.value?e.value.trim():''};return (nk&&g(nk))||g('persona')||g('involucrado')||g('conductor')||''}
 let spad=null;
 async function openPad(k){const f=k==='__siso'?{l:'Firma del responsable SISO'}:M[cur.k].f.find(x=>x.k===k);const who=k==='__siso'?(cfg.siso||''):signerOf(k);
