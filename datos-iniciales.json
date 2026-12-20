@@ -1724,6 +1724,61 @@
     "danada": 0,
     "extrav": 0,
     "id": "rmwkyi8ilzs0p"
+   },
+   {
+    "id": "qn01",
+    "senal": "PLACA COMPLEMENTARIA \"A 450 M\"",
+    "total": 0,
+    "uso": 0,
+    "danada": 0,
+    "extrav": 0,
+    "ubic": "",
+    "act": "",
+    "fotos": []
+   },
+   {
+    "id": "qn02",
+    "senal": "FIN ZONA DE OBRA",
+    "total": 0,
+    "uso": 0,
+    "danada": 0,
+    "extrav": 0,
+    "ubic": "",
+    "act": "",
+    "fotos": []
+   },
+   {
+    "id": "qn03",
+    "senal": "CEDA EL PASO",
+    "total": 0,
+    "uso": 0,
+    "danada": 0,
+    "extrav": 0,
+    "ubic": "",
+    "act": "",
+    "fotos": []
+   },
+   {
+    "id": "qn04",
+    "senal": "ZONA ESCOLAR",
+    "total": 0,
+    "uso": 0,
+    "danada": 0,
+    "extrav": 0,
+    "ubic": "",
+    "act": "",
+    "fotos": []
+   },
+   {
+    "id": "qn05",
+    "senal": "ENTRADA Y SALIDA DE VOLQUETAS",
+    "total": 0,
+    "uso": 0,
+    "danada": 0,
+    "extrav": 0,
+    "ubic": "",
+    "act": "",
+    "fotos": []
    }
   ],
   "radios": [],
@@ -2299,6 +2354,46 @@
     "nombre": "Cinta de Peligro",
     "inicial": 0,
     "id": "cmwkywfdup54"
+   },
+   {
+    "id": "qe01",
+    "nombre": "Guantes de nitrilo",
+    "unidad": "Par",
+    "inicial": 0,
+    "minimo": 0,
+    "obs": "EPP químico (pedido alcantarillado enero 2027)"
+   },
+   {
+    "id": "qe02",
+    "nombre": "Gafas de seguridad",
+    "unidad": "Unidad",
+    "inicial": 0,
+    "minimo": 0,
+    "obs": "EPP químico (pedido alcantarillado enero 2027)"
+   },
+   {
+    "id": "qe03",
+    "nombre": "Mascarilla N95",
+    "unidad": "Unidad",
+    "inicial": 0,
+    "minimo": 0,
+    "obs": "EPP químico (pedido alcantarillado enero 2027)"
+   },
+   {
+    "id": "qe04",
+    "nombre": "Botas de hule",
+    "unidad": "Par",
+    "inicial": 0,
+    "minimo": 0,
+    "obs": "EPP químico (pedido alcantarillado enero 2027)"
+   },
+   {
+    "id": "qe05",
+    "nombre": "Respirador con cartuchos para vapores orgánicos",
+    "unidad": "Unidad",
+    "inicial": 0,
+    "minimo": 0,
+    "obs": "EPP químico (pedido alcantarillado enero 2027)"
    }
   ],
   "catbot": [
@@ -2434,6 +2529,179 @@
     "nombre": "Alcoholimetro",
     "inicial": 0,
     "id": "cmwkvteui1pe"
+   }
+  ],
+  "catsiso": [
+   {
+    "id": "qs01",
+    "nombre": "Conos de 70 cm reflectivos",
+    "categoria": "Dispositivos de control de tránsito",
+    "unidad": "Unidad",
+    "inicial": 0,
+    "minimo": 0,
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
+   },
+   {
+    "id": "qs02",
+    "nombre": "Barricadas (vallas tipo III)",
+    "categoria": "Dispositivos de control de tránsito",
+    "unidad": "Unidad",
+    "inicial": 0,
+    "minimo": 0,
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
+   },
+   {
+    "id": "qs03",
+    "nombre": "Luces intermitentes amarillas (solares o de batería)",
+    "categoria": "Dispositivos de control de tránsito",
+    "unidad": "Unidad",
+    "inicial": 0,
+    "minimo": 0,
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
+   },
+   {
+    "id": "qs04",
+    "nombre": "Planchas de acero para zanjas",
+    "categoria": "Dispositivos de control de tránsito",
+    "unidad": "Unidad",
+    "inicial": 0,
+    "minimo": 0,
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
+   },
+   {
+    "id": "qs05",
+    "nombre": "Balizas ámbar para vehículos del proyecto",
+    "categoria": "Dispositivos de control de tránsito",
+    "unidad": "Unidad",
+    "inicial": 0,
+    "minimo": 0,
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
+   },
+   {
+    "id": "qs06",
+    "nombre": "Paletas ALTO/DESPACIO (ancho ≥ 0.45 m, letras 0.15 m)",
+    "categoria": "Banderilleros",
+    "unidad": "Unidad",
+    "inicial": 0,
+    "minimo": 0,
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
+   },
+   {
+    "id": "qs07",
+    "nombre": "Bastones luminosos y silbatos",
+    "categoria": "Banderilleros",
+    "unidad": "Juego",
+    "inicial": 0,
+    "minimo": 0,
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
+   },
+   {
+    "id": "qs08",
+    "nombre": "Radios portátiles",
+    "categoria": "Comunicación",
+    "unidad": "Unidad",
+    "inicial": 0,
+    "minimo": 0,
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
+   },
+   {
+    "id": "qs09",
+    "nombre": "Botiquín de primeros auxilios (frente)",
+    "categoria": "Primeros auxilios",
+    "unidad": "Unidad",
+    "inicial": 0,
+    "minimo": 0,
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
+   },
+   {
+    "id": "qs10",
+    "nombre": "Membrana HDPE de 1.0 mm",
+    "categoria": "Sustancias peligrosas y control de derrames",
+    "unidad": "m²",
+    "inicial": 0,
+    "minimo": 0,
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
+   },
+   {
+    "id": "qs11",
+    "nombre": "Kit antiderrames para hidrocarburos (Anexo D)",
+    "categoria": "Sustancias peligrosas y control de derrames",
+    "unidad": "Kit",
+    "inicial": 0,
+    "minimo": 0,
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
+   },
+   {
+    "id": "qs12",
+    "nombre": "Bandejas o estibas antiderrame para cubetas",
+    "categoria": "Sustancias peligrosas y control de derrames",
+    "unidad": "Unidad",
+    "inicial": 0,
+    "minimo": 0,
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
+   },
+   {
+    "id": "qs13",
+    "nombre": "Bandejas de goteo portátiles",
+    "categoria": "Sustancias peligrosas y control de derrames",
+    "unidad": "Unidad",
+    "inicial": 0,
+    "minimo": 0,
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
+   },
+   {
+    "id": "qs14",
+    "nombre": "Gabinete metálico con llave",
+    "categoria": "Sustancias peligrosas y control de derrames",
+    "unidad": "Unidad",
+    "inicial": 0,
+    "minimo": 0,
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
+   },
+   {
+    "id": "qs15",
+    "nombre": "Barriles de 55 gal con tapa",
+    "categoria": "Sustancias peligrosas y control de derrames",
+    "unidad": "Barril",
+    "inicial": 0,
+    "minimo": 0,
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
+   },
+   {
+    "id": "qs16",
+    "nombre": "Material absorbente granular (saco 10 kg)",
+    "categoria": "Sustancias peligrosas y control de derrames",
+    "unidad": "Saco",
+    "inicial": 0,
+    "minimo": 0,
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
+   },
+   {
+    "id": "qs17",
+    "nombre": "Rótulos de seguridad y etiquetas SGA",
+    "categoria": "Sustancias peligrosas y control de derrames",
+    "unidad": "Juego",
+    "inicial": 0,
+    "minimo": 0,
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
+   },
+   {
+    "id": "qs18",
+    "nombre": "Extintor PQS ABC de 20 lb",
+    "categoria": "Emergencias y extintores",
+    "unidad": "Unidad",
+    "inicial": 0,
+    "minimo": 0,
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
+   },
+   {
+    "id": "qs19",
+    "nombre": "Extintor PQS ABC de 10 lb",
+    "categoria": "Emergencias y extintores",
+    "unidad": "Unidad",
+    "inicial": 0,
+    "minimo": 0,
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
    }
   ]
  }
