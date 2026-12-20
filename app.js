@@ -423,7 +423,7 @@ function infData(mes){const inM=r=>String(r.fecha||'').startsWith(mes),g=k=>R(k)
  return{ins,pct:items.length?Math.round(okI/items.length*100):null,ch,asis:ch.reduce((a,c)=>a+nAs(c),0),su,al,pos:al.filter(a=>a.resultado==='Positivo').length,ep,eppA:cnt(epi,e=>e.art),eppN:epi.reduce((a,e)=>a+(+e.cant||1),0),fotos,firm:ep.filter(e=>e.firma).length,bo,boA:cnt(bo.flatMap(eitems),b=>b.art),ex,exMal:ex.filter(e=>ncx(e.items)).length,de,hall:ins.filter(i=>nc(i.items))}}
 function vInf(){const[y,mo]=infMes.split('-').map(Number),d=infData(infMes);
  const tb=(h,rows)=>rows.length?`<div class="card scroll"><table class="stack"><thead><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`:'<p class="empty card">Sin registros este mes.</p>';
- return `<div class="sh"><h2>Informe SISO · ${MES[mo-1]} ${y}</h2><div class="tools" style="margin:0"><a class="btn sm dk" href="#control" style="display:inline-flex;align-items:center;text-decoration:none">Control de riesgo</a><button class="btn sm" data-act="inf:-1">‹</button><button class="btn sm" data-act="inf:1">›</button><button class="btn sm" data-act="copyinf">Copiar texto</button><button class="btn sm pri" data-act="xinf">Excel del mes</button></div></div>
+ return `<div class="sh"><h2>Informe SISO · ${MES[mo-1]} ${y}</h2><div class="tools" style="margin:0"><a class="btn sm dk" href="#control" style="display:inline-flex;align-items:center;text-decoration:none">Control de riesgo</a><button class="btn sm" data-act="inf:-1">‹</button><button class="btn sm" data-act="inf:1">›</button><button class="btn sm" data-act="copyinf">Copiar texto</button><button class="btn sm pri" data-act="xinf">Excel del mes</button><button class="btn sm" data-act="fotozip">Fotos del mes (ZIP)</button></div></div>
  <p class="note">Resumen de las actividades del mes para la Fase III del informe del día 18. Copia el texto al documento de Word y adjunta la evidencia fotográfica.</p>
  <div class="kv"><div><b>${d.ch.length}</b><small>Charlas impartidas</small></div><div><b>${d.asis}</b><small>Asistencias</small></div><div><b>${d.ins.length}</b><small>Inspecciones de equipo</small></div><div><b>${d.pct==null?'–':d.pct+'%'}</b><small>Ítems que cumplen</small></div><div><b>${d.ex.length}</b><small>Extintores inspeccionados</small></div><div><b>${d.al.length}</b><small>Pruebas de alcohol (${d.pos} positivas)</small></div><div><b>${d.su.length}</b><small>Sucesos reportados</small></div><div><b>${d.de.length}</b><small>Desviaciones</small></div><div><b>${d.eppN}</b><small>EPP entregado (${d.firm} de ${d.ep.length} entregas firmadas)</small></div><div><b>${d.fotos}</b><small>Fotos de evidencia</small></div></div>
  <section><h3 style="margin-bottom:8px">Charlas impartidas</h3>${tb(['Fecha','Tema','Área','Asistentes'],d.ch.sort((a,b)=>a.fecha<b.fecha?-1:1).map(c=>[fdmy(c.fecha),c.tema,c.area||'',nAs(c)]))}</section>
@@ -1362,6 +1362,28 @@ async function chPDF(r){let J;try{J=await loadPdf()}catch(e){toast('No se pudo c
  doc.setDrawColor(60);doc.setLineWidth(.3);doc.line(xs-40,y+12,xs+40,y+12);doc.setFont('helvetica','bold');doc.setFontSize(9.5);doc.text(T(r.instructor||RESP().replace(/ [–-] .*/,'')),xs,y+17,{align:'center'});doc.setFont('helvetica','normal');doc.setFontSize(8.5);doc.text('Instructor - Supervisor SISO',xs,y+21,{align:'center'});
  const np=doc.getNumberOfPages();for(let i=1;i<=np;i++){doc.setPage(i);doc.setFontSize(8);doc.setTextColor(120);doc.setDrawColor(220);doc.line(X,HP-11,W-X,HP-11);doc.text(T('Registro de asistencia - '+(r.tema||'').slice(0,70)+' - '+fdmy(r.fecha||today())),X,HP-7);doc.text('Página '+i+' de '+np,W-X,HP-7,{align:'right'})}
  return doc.output('blob')}
+
+/* ---------- descargar todas las fotos del mes en ZIP ---------- */
+let zipP=null;
+function loadZip(){return zipP||(zipP=new Promise((ok,no)=>{if(window.JSZip)return ok(window.JSZip);const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js';s.onload=()=>ok(window.JSZip);s.onerror=()=>{zipP=null;no()};document.head.appendChild(s)}))}
+const zSafe=t=>String(t||'').normalize('NFC').replace(/[\\/:*?"<>|\n\r\t]+/g,'-').replace(/\s+/g,' ').trim().slice(0,70);
+function zipItems(mes){const out=[];let n=0;
+ for(const k of ORDER){const m=M[k];if(!m||m.cat)continue;const n0=out.length;n++;
+  const recs=R(k).filter(r=>m.nodate?String(r.creado||'').startsWith(mes):String(r.fecha||'').startsWith(mes)).sort((a,b)=>String(a.fecha||a.creado||'').localeCompare(String(b.fecha||b.creado||'')));
+  for(const r of recs){const sm=m.sum?m.sum(r):[];const base=(r.fecha?r.fecha:String(r.creado||'').slice(0,10))+' '+zSafe(sm[0]||m.s);
+   const ids=[...(r.fotos||[])];if(r.mapa)ids.push(r.mapa);
+   ids.forEach((id,i)=>{const ext=(String(id).split('.').pop()||'jpg').toLowerCase();out.push({id,path:String(n).padStart(2,'0')+' '+zSafe(m.n)+'/'+base+(ids.length>1?' - foto '+(i+1):'')+'.'+(ext.length<=4?ext:'jpg')})})}if(out.length===n0)n--}
+ const seen={};for(const it of out){let p=it.path,j=2;while(seen[p]){p=it.path.replace(/(\.[a-z0-9]+)$/i,' ('+j+++')$1')}seen[p]=1;it.path=p}
+ return out}
+document.addEventListener('click',async ev=>{const b=ev.target.closest('[data-act="fotozip"]');if(!b)return;const mes=infMes;const items=zipItems(mes);
+ if(!items.length){toast('No hay fotos registradas en '+MES[+mes.slice(5)-1]);return}
+ if(!navigator.onLine){toast('Se necesita conexión para descargar las fotos');return}
+ let JZ;try{JZ=await loadZip()}catch(e){toast('No se pudo cargar el compresor ZIP (revisa la conexión)');return}
+ b.disabled=true;const t0=b.textContent;const zip=new JZ();let ok=0,fail=0;
+ for(let i=0;i<items.length;i+=4){await Promise.all(items.slice(i,i+4).map(async it=>{try{const bl=await fileBlob(it.id);zip.file(it.path,bl);ok++}catch(e){fail++}}));b.textContent='Fotos '+Math.min(i+4,items.length)+'/'+items.length+'…'}
+ try{b.textContent='Comprimiendo…';const blob=await zip.generateAsync({type:'blob',compression:'STORE'});const [y,mo]=mes.split('-');
+  await saveFile('Fotos SISO '+MES[+mo-1][0].toUpperCase()+MES[+mo-1].slice(1)+' '+y+'.zip',blob);toast(ok+' fotos descargadas'+(fail?' · '+fail+' no se pudieron bajar':''))}
+ catch(e){toast('No se pudo generar el ZIP')}b.disabled=false;b.textContent=t0});
 
 /* ---------- PDF ---------- */
 let pdfP=null;

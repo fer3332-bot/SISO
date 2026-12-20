@@ -120,6 +120,9 @@ El botón **Generar PDF** arma el informe "Puntos de Botaderos de ME": encabezad
 ## Agenda sugerida de charlas
 En **Charlas de seguridad** aparece la tarjeta **Agenda sugerida de charlas** (de martes a jueves, 10 minutos al cierre de la jornada; noviembre y diciembre 2026). Toca **Revisar y cargar**: puedes desmarcar las que no quieras, cambiar el tema (escribiendo o escogiendo de la lista, que incluye temas de la etapa de limpieza del derecho de vía) y fijar la hora. Se guardan como **Programadas** y salen en Hoy el día que toca. Después de darla, abre la charla, ponla como **Impartida** y anota los asistentes.
 
+## Fotos del mes en ZIP
+En **Informe** (con las flechas ‹ › escoges el mes) está el botón **Fotos del mes (ZIP)**: descarga todas las fotos de los registros de ese mes en un solo archivo, ordenadas en una carpeta por módulo (Charlas, Inspecciones, Sucesos, Extintores…) y nombradas con fecha y referencia del registro. Incluye las capturas de mapa de los botaderos. Necesita conexión; con muchas fotos puede tardar un poco.
+
 ## Asistencia de charlas
 En cada charla ya no se escriben los nombres: sale la lista del personal activo para **marcar quién estuvo** (botones Marcar todos / Desmarcar todos). Cada marcado tiene su botón **✍️ Firmar**, que abre la pantalla de firma con su nombre. Para alguien que no está en Personal (visitante, subcontrato) usa **+ Agregar** con nombre y cargo. El botón **Registro de asistencia (PDF)** genera la hoja con encabezado, datos de la charla, tabla # / nombre / cargo / firma, fotos y la firma del instructor. Las charlas viejas con nombres escritos se convierten a la lista al abrirlas.
 
