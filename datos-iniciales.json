@@ -2535,7 +2535,7 @@
    {
     "id": "qs01",
     "nombre": "Conos de 70 cm reflectivos",
-    "categoria": "Dispositivos de control de tránsito",
+    "categoria": "Dispositivos",
     "unidad": "Unidad",
     "inicial": 0,
     "minimo": 0,
@@ -2544,7 +2544,7 @@
    {
     "id": "qs02",
     "nombre": "Barricadas (vallas tipo III)",
-    "categoria": "Dispositivos de control de tránsito",
+    "categoria": "Dispositivos",
     "unidad": "Unidad",
     "inicial": 0,
     "minimo": 0,
@@ -2553,7 +2553,7 @@
    {
     "id": "qs03",
     "nombre": "Luces intermitentes amarillas (solares o de batería)",
-    "categoria": "Dispositivos de control de tránsito",
+    "categoria": "Dispositivos",
     "unidad": "Unidad",
     "inicial": 0,
     "minimo": 0,
@@ -2562,7 +2562,7 @@
    {
     "id": "qs04",
     "nombre": "Planchas de acero para zanjas",
-    "categoria": "Dispositivos de control de tránsito",
+    "categoria": "Dispositivos",
     "unidad": "Unidad",
     "inicial": 0,
     "minimo": 0,
@@ -2571,7 +2571,7 @@
    {
     "id": "qs05",
     "nombre": "Balizas ámbar para vehículos del proyecto",
-    "categoria": "Dispositivos de control de tránsito",
+    "categoria": "Dispositivos",
     "unidad": "Unidad",
     "inicial": 0,
     "minimo": 0,
@@ -2580,7 +2580,7 @@
    {
     "id": "qs06",
     "nombre": "Paletas ALTO/DESPACIO (ancho ≥ 0.45 m, letras 0.15 m)",
-    "categoria": "Banderilleros",
+    "categoria": "Dispositivos",
     "unidad": "Unidad",
     "inicial": 0,
     "minimo": 0,
@@ -2589,7 +2589,7 @@
    {
     "id": "qs07",
     "nombre": "Bastones luminosos y silbatos",
-    "categoria": "Banderilleros",
+    "categoria": "Dispositivos",
     "unidad": "Juego",
     "inicial": 0,
     "minimo": 0,
@@ -2598,7 +2598,7 @@
    {
     "id": "qs08",
     "nombre": "Radios portátiles",
-    "categoria": "Comunicación",
+    "categoria": "Dispositivos",
     "unidad": "Unidad",
     "inicial": 0,
     "minimo": 0,
@@ -2607,7 +2607,7 @@
    {
     "id": "qs09",
     "nombre": "Botiquín de primeros auxilios (frente)",
-    "categoria": "Primeros auxilios",
+    "categoria": "Dispositivos",
     "unidad": "Unidad",
     "inicial": 0,
     "minimo": 0,
@@ -2616,7 +2616,7 @@
    {
     "id": "qs10",
     "nombre": "Membrana HDPE de 1.0 mm",
-    "categoria": "Sustancias peligrosas y control de derrames",
+    "categoria": "Sustancias peligrosas",
     "unidad": "m²",
     "inicial": 0,
     "minimo": 0,
@@ -2625,7 +2625,7 @@
    {
     "id": "qs11",
     "nombre": "Kit antiderrames para hidrocarburos (Anexo D)",
-    "categoria": "Sustancias peligrosas y control de derrames",
+    "categoria": "Sustancias peligrosas",
     "unidad": "Kit",
     "inicial": 0,
     "minimo": 0,
@@ -2634,7 +2634,7 @@
    {
     "id": "qs12",
     "nombre": "Bandejas o estibas antiderrame para cubetas",
-    "categoria": "Sustancias peligrosas y control de derrames",
+    "categoria": "Sustancias peligrosas",
     "unidad": "Unidad",
     "inicial": 0,
     "minimo": 0,
@@ -2643,7 +2643,7 @@
    {
     "id": "qs13",
     "nombre": "Bandejas de goteo portátiles",
-    "categoria": "Sustancias peligrosas y control de derrames",
+    "categoria": "Sustancias peligrosas",
     "unidad": "Unidad",
     "inicial": 0,
     "minimo": 0,
@@ -2652,7 +2652,7 @@
    {
     "id": "qs14",
     "nombre": "Gabinete metálico con llave",
-    "categoria": "Sustancias peligrosas y control de derrames",
+    "categoria": "Sustancias peligrosas",
     "unidad": "Unidad",
     "inicial": 0,
     "minimo": 0,
@@ -2661,7 +2661,7 @@
    {
     "id": "qs15",
     "nombre": "Barriles de 55 gal con tapa",
-    "categoria": "Sustancias peligrosas y control de derrames",
+    "categoria": "Sustancias peligrosas",
     "unidad": "Barril",
     "inicial": 0,
     "minimo": 0,
@@ -2670,7 +2670,7 @@
    {
     "id": "qs16",
     "nombre": "Material absorbente granular (saco 10 kg)",
-    "categoria": "Sustancias peligrosas y control de derrames",
+    "categoria": "Sustancias peligrosas",
     "unidad": "Saco",
     "inicial": 0,
     "minimo": 0,
@@ -2679,7 +2679,7 @@
    {
     "id": "qs17",
     "nombre": "Rótulos de seguridad y etiquetas SGA",
-    "categoria": "Sustancias peligrosas y control de derrames",
+    "categoria": "Sustancias peligrosas",
     "unidad": "Juego",
     "inicial": 0,
     "minimo": 0,
@@ -2688,7 +2688,7 @@
    {
     "id": "qs18",
     "nombre": "Extintor PQS ABC de 20 lb",
-    "categoria": "Emergencias y extintores",
+    "categoria": "Dispositivos",
     "unidad": "Unidad",
     "inicial": 0,
     "minimo": 0,
@@ -2697,11 +2697,47 @@
    {
     "id": "qs19",
     "nombre": "Extintor PQS ABC de 10 lb",
-    "categoria": "Emergencias y extintores",
+    "categoria": "Dispositivos",
     "unidad": "Unidad",
     "inicial": 0,
     "minimo": 0,
     "obs": "Del pedido inicial de alcantarillado (enero 2027)"
+   },
+   {
+    "id": "qa01",
+    "nombre": "Escobas",
+    "categoria": "Aseo",
+    "unidad": "Unidad",
+    "inicial": 0,
+    "minimo": 0,
+    "obs": ""
+   },
+   {
+    "id": "qa02",
+    "nombre": "Trapeadores",
+    "categoria": "Aseo",
+    "unidad": "Unidad",
+    "inicial": 0,
+    "minimo": 0,
+    "obs": ""
+   },
+   {
+    "id": "qa03",
+    "nombre": "Detergente",
+    "categoria": "Aseo",
+    "unidad": "Bolsa",
+    "inicial": 0,
+    "minimo": 0,
+    "obs": ""
+   },
+   {
+    "id": "qa04",
+    "nombre": "Bolsas de basura",
+    "categoria": "Aseo",
+    "unidad": "Paquete",
+    "inicial": 0,
+    "minimo": 0,
+    "obs": ""
    }
   ]
  }

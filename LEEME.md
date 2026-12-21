@@ -175,3 +175,13 @@ Las fotos, firmas y PDF quedan en Supabase Storage (plan gratis: 1 GB, unas 5 00
 - Sin señal: puedes ver todo y guardar registros. Las **fotos y firmas** necesitan señal para subirse.
 - El aviso arriba a la derecha te dice si todo está **Sincronizado** o cuántos cambios faltan por enviar.
 - Supabase pausa los proyectos gratis que pasan 7 días sin uso. Con uso diario no pasa. Si ocurre, entra a supabase.com y presiona **Restore**.
+
+
+## Inventario de Equipo SISO (centralizado, v41)
+- Todo el inventario está en un solo lugar: **Registros → Inventario de Equipo SISO**.
+- Pestañas: EPP · Botiquín · Señalización (rótulos metálicos) · Aseo · Dispositivos · Sustancias peligrosas · Otros.
+- **+ Movimiento** abre la entrega/entrada/baja que corresponda. **+ Artículo** crea el artículo ya en su categoría.
+- **Descargar**: marcas solo los inventarios que quieres → PDF (una sección por inventario) o Excel (hoja "Resumen" + una hoja por inventario).
+- **Nueva solicitud**: tipos EPP, Botiquín, Señalización, Aseo, Dispositivos y Sustancias peligrosas (SOL-EPP, SOL-BOT, SOL-SEN, SOL-ASE, SOL-DIS, SOL-SPE).
+- Conos y cintas (de precaución o de peligro) van en **Dispositivos**.
+- Al actualizar, el equipo SISO que ya tenías se reacomoda solo en las categorías nuevas. No se borra nada.
