@@ -186,4 +186,4 @@ Las fotos, firmas y PDF quedan en Supabase Storage (plan gratis: 1 GB, unas 5 00
 - Conos y cintas (de precaución o de peligro) van en **Dispositivos**.
 - Al actualizar, el equipo SISO que ya tenías se reacomoda solo en las categorías nuevas. No se borra nada.
 - (v42) Al abrir la app se agregan solos los artículos del **pedido inicial de alcantarillado** (33 artículos) y de aseo que todavía no tengas, con existencia 0. No se duplica nada que ya exista con el mismo nombre.
-- (v43) Si cambias el nombre de un artículo, el cambio pasa también a sus movimientos y solicitudes, así no aparece repetido. Si un artículo sale "sin catálogo", tócalo para volver a crearlo con ese nombre; sus entradas y salidas se vuelven a unir solas.
+- (v44) Si cambias el nombre de un artículo o de una señal (también al recuperar uno "sin catálogo"), el cambio pasa también a sus movimientos y solicitudes, así no aparece repetido. Si un artículo sale "sin catálogo", tócalo para volver a crearlo con ese nombre; sus entradas y salidas se vuelven a unir solas.

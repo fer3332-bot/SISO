@@ -1486,7 +1486,7 @@ async function invPDF(sel){let J;try{J=await loadPdf()}catch(e){toast('No se pud
 document.addEventListener('click',async ev=>{const b=ev.target.closest('[data-act]');if(!b)return;const a=b.dataset.act;
  if(a.startsWith('invtab:')){invTab=a.slice(7);if(view!=='inventario'){closeM&&$('#modal').classList.contains('on')&&closeM();location.hash='inventario'}else{if($('#modal').classList.contains('on'))closeM();render()}return}
  if(a==='invmov'){invMovChooser();return}
- if(a.startsWith('invfix:')){const I=INVS.find(x=>x.k===a.slice(7));if(!I||!I.c)return;openForm(I.c,null,{nombre:b.dataset.nm,...(I.cat?{categoria:I.cat}:{}),unidad:'Unidad',inicial:0,obs:'Recuperado: tiene movimientos registrados'});toast('Revisa los datos (sobre todo la cantidad inicial) y guarda');return}
+ if(a.startsWith('invfix:')){const I=INVS.find(x=>x.k===a.slice(7));if(!I||!I.c)return;openForm(I.c,null,{nombre:b.dataset.nm,...(I.cat?{categoria:I.cat}:{}),unidad:'Unidad',inicial:0,obs:'Recuperado: tiene movimientos registrados'});cur.fixNm=b.dataset.nm;toast('Revisa los datos (sobre todo la cantidad inicial) y guarda');return}
  if(a.startsWith('invnew:')){const I=INVS.find(x=>x.k===a.slice(7));if(!I)return;openForm(I.c,null,I.cat?{categoria:I.cat}:{});return}
  if(a==='invdl'){invDlDialog();return}
  if(a==='invselall'||a==='invselnone'){document.querySelectorAll('.invsel').forEach(c=>c.checked=a==='invselall');return}
@@ -1580,9 +1580,9 @@ document.addEventListener('click',async ev=>{
   const sk=Object.keys(cur.sig).filter(k=>cur.sig[k].dirty&&cur.sig[k].blob);if(sk.length){if(!as||!navigator.onLine){toast('Sin conexión: la firma necesita señal para guardarse');b.disabled=false;return}try{for(const k of sk){const bl=cur.sig[k].blob;const up=await as.upload(bl,{type:'image/png'});o[k]=up.id;o[k+'Fecha']=today();cur.sig[k]={id:up.id,dirty:false,resign:false};cur.r[k+'Fecha']=o[k+'Fecha']}}catch(e){toast('No se pudo guardar la firma: '+(e&&e.message||'revisa la conexión'));b.disabled=false;return}}
   if(cur.r.comprobante)o.comprobante=cur.r.comprobante;
   const id=cur.id||(cur.k==='equipos'?o.inv.replace(/[^\w.~@+-]/g,'_'):'r'+Date.now().toString(36)+Math.random().toString(36).slice(2,6));
-  const oldNm=cur.id&&m.cat&&cur.r?cur.r.nombre:null;
+  const nf=m.cat?'nombre':cur.k==='senal'?'senal':null;const oldNm=nf?(cur.fixNm||(cur.id&&cur.r?cur.r[nf]:null)):null;
   const ok=await save(cur.k,id,o);if(!ok){b.disabled=false;return}
-  if(oldNm&&o.nombre&&norm(oldNm)!==norm(o.nombre)){const mk=Object.keys(M).filter(k=>M[k].inv===cur.k);for(const k of [...mk,'solreq'])for(const r of R(k)){const L=k==='solreq'?(r.items||[]):(r.lista||[]);if(!L.some(i=>norm(i.art)===norm(oldNm)))continue;const {id:rid,...d}=r;const nl=L.map(i=>norm(i.art)===norm(oldNm)?{...i,art:o.nombre}:i);if(k==='solreq')d.items=nl;else d.lista=nl;await save(k,rid,d)}}
+  if(oldNm&&o[nf]&&norm(oldNm)!==norm(o[nf])){const newNm=o[nf];const mk=cur.k==='senal'?['despliegue']:Object.keys(M).filter(k=>M[k].inv===cur.k);for(const k of [...mk,'solreq'])for(const r of R(k)){const L=k==='solreq'?(r.items||[]):(r.lista||[]);if(!L.some(i=>norm(i.art)===norm(oldNm)))continue;const {id:rid,...d}=r;const nl=L.map(i=>norm(i.art)===norm(oldNm)?{...i,art:newNm}:i);if(k==='solreq')d.items=nl;else d.lista=nl;await save(k,rid,d)}}
   if(cur.k==='personal'&&o.unidad){const e=findEq(o.unidad);if(e&&e.asignado!==o.nombre){const {id:eid,...d}=e;d.asignado=o.nombre;await save('equipos',eid,d)}}
   if(a==='save'){b.disabled=false;toast('Guardado');closeM();return}
   cur.id=id;cur.r={...o};const k=cur.k;
