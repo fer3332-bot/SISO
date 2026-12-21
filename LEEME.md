@@ -187,3 +187,9 @@ Las fotos, firmas y PDF quedan en Supabase Storage (plan gratis: 1 GB, unas 5 00
 - Al actualizar, el equipo SISO que ya tenías se reacomoda solo en las categorías nuevas. No se borra nada.
 - (v42) Al abrir la app se agregan solos los artículos del **pedido inicial de alcantarillado** (33 artículos) y de aseo que todavía no tengas, con existencia 0. No se duplica nada que ya exista con el mismo nombre.
 - (v44) Si cambias el nombre de un artículo o de una señal (también al recuperar uno "sin catálogo"), el cambio pasa también a sus movimientos y solicitudes, así no aparece repetido. Si un artículo sale "sin catálogo", tócalo para volver a crearlo con ese nombre; sus entradas y salidas se vuelven a unir solas.
+
+## Solicitud única de todo el inventario (v45)
+- En **Nueva solicitud** elige "Todo el inventario" (viene por defecto). Salen todos los inventarios separados por grupo.
+- Las cantidades se **guardan solas** mientras escribes; puedes cerrar y seguir otro día (queda en Borrador).
+- "Ver solo lo solicitado" muestra únicamente lo que ya tiene cantidad.
+- El PDF (SOL-GEN-001…) trae una tabla por inventario, solo con lo solicitado, y **un solo bloque de firmas**.
