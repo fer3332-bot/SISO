@@ -193,3 +193,8 @@ Las fotos, firmas y PDF quedan en Supabase Storage (plan gratis: 1 GB, unas 5 00
 - Las cantidades se **guardan solas** mientras escribes; puedes cerrar y seguir otro día (queda en Borrador).
 - "Ver solo lo solicitado" muestra únicamente lo que ya tiene cantidad.
 - El PDF (SOL-GEN-001…) trae una tabla por inventario, solo con lo solicitado, y **un solo bloque de firmas**.
+
+## Domingos (v46)
+- Los domingos se trabajan normal: ya no salen como "Descanso" en el calendario de charlas y el recordatorio de despliegue de señalización aparece también los domingos.
+- Solo el **último domingo de cada mes** queda marcado como "pendiente" (sin recordatorio de despliegue).
+- datos-iniciales.json actualizado con el respaldo del 21-12-2026.

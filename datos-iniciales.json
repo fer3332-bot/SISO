@@ -1,7 +1,7 @@
 {
  "app": "SISO",
  "version": 2,
- "fecha": "2026-11-17",
+ "fecha": "2026-12-21T23:57:00.563Z",
  "config": {
   "proyecto": "Yorito – Empalme RN-23",
   "sub": "Pavimentación DTS · 13.65 km",
@@ -83,6 +83,268 @@
     "conductor": "",
     "horometro": "",
     "id": "rmwmctdgl27xf"
+   },
+   {
+    "obs": "",
+    "fecha": "2026-11-27",
+    "fotos": [
+     "2026-11/mwz1e544jkl6er.jpg"
+    ],
+    "items": {
+     "EPP": "C",
+     "Bocina": "C",
+     "Placas": "C",
+     "Coolant": "C",
+     "Cinturón": "C",
+     "Conos (2)": "C",
+     "Cabina limpia": "C",
+     "Aceite de motor": "C",
+     "Cinta reflectiva": "C",
+     "Limpieza externa": "C",
+     "Alarma de reversa": "C",
+     "Llanta de repuesto": "A",
+     "Baterías aseguradas": "C",
+     "Luces en buen estado": "C",
+     "Jack y llave de rueda": "A",
+     "Llantas en buen estado": "C",
+     "Parabrisas en buen estado": "C",
+     "Boleta de revisión vigente": "C",
+     "Retrovisores en buen estado": "C",
+     "Escape en buenas condiciones": "C",
+     "Licencia de conducir vigente": "A",
+     "Extintor con carga y revisado": "C",
+     "Certificado de operación vigente": "C",
+     "Viñeta de próximo mantenimiento": "C"
+    },
+    "placa": "HAE3661",
+    "creado": "2026-11-27T13:48:24.414Z",
+    "equipo": "CM-621",
+    "conductor": "Cristian Josué Escobar Rivera",
+    "id": "rmwz1e8667fra"
+   },
+   {
+    "obs": "Vence la matrícula el 30 de Noviembre del 2026",
+    "fecha": "2026-11-27",
+    "fotos": [
+     "2026-11/mwz0vmhtl0pvj1.jpg"
+    ],
+    "items": {
+     "EPP": "C",
+     "Bocina": "C",
+     "Placas": "C",
+     "Coolant": "C",
+     "Cinturón": "C",
+     "Conos (2)": "C",
+     "Cabina limpia": "C",
+     "Aceite de motor": "C",
+     "Cinta reflectiva": "C",
+     "Limpieza externa": "C",
+     "Alarma de reversa": "C",
+     "Llanta de repuesto": "A",
+     "Baterías aseguradas": "C",
+     "Luces en buen estado": "C",
+     "Jack y llave de rueda": "C",
+     "Llantas en buen estado": "C",
+     "Parabrisas en buen estado": "C",
+     "Boleta de revisión vigente": "C",
+     "Retrovisores en buen estado": "C",
+     "Escape en buenas condiciones": "C",
+     "Licencia de conducir vigente": "C",
+     "Extintor con carga y revisado": "C",
+     "Certificado de operación vigente": "C",
+     "Viñeta de próximo mantenimiento": "C"
+    },
+    "placa": "HBJ6638",
+    "creado": "2026-11-27T13:34:25.778Z",
+    "equipo": "V-645",
+    "conductor": "Junior Benjamín Lara Valladares",
+    "id": "rmwz0w92qymb8"
+   },
+   {
+    "obs": "",
+    "fecha": "2026-11-27",
+    "fotos": [
+     "2026-11/mwz12py4enatzs.jpg"
+    ],
+    "items": {
+     "EPP": "C",
+     "Bocina": "C",
+     "Placas": "C",
+     "Coolant": "C",
+     "Cinturón": "C",
+     "Conos (2)": "N",
+     "Cabina limpia": "C",
+     "Aceite de motor": "C",
+     "Cinta reflectiva": "C",
+     "Limpieza externa": "C",
+     "Alarma de reversa": "N",
+     "Llanta de repuesto": "N",
+     "Baterías aseguradas": "C",
+     "Luces en buen estado": "C",
+     "Jack y llave de rueda": "C",
+     "Llantas en buen estado": "C",
+     "Parabrisas en buen estado": "C",
+     "Boleta de revisión vigente": "C",
+     "Retrovisores en buen estado": "C",
+     "Escape en buenas condiciones": "C",
+     "Licencia de conducir vigente": "C",
+     "Extintor con carga y revisado": "N",
+     "Certificado de operación vigente": "C",
+     "Viñeta de próximo mantenimiento": "C"
+    },
+    "placa": "HBA-7851",
+    "creado": "2026-11-27T13:39:43.849Z",
+    "equipo": "V-543",
+    "conductor": "Marvin Danilo Mendoza Giron",
+    "id": "rmwz132i1z58u"
+   },
+   {
+    "obs": "2 llantas en malas condiciones, alarma de reversa está fallando, suena una vez y deja de sonar.",
+    "fecha": "2026-12-01",
+    "fotos": [
+     "2026-12/mx4q1mix0d2v4c.jpg",
+     "2026-12/mx4q9nn4x3anp2.jpg"
+    ],
+    "items": {
+     "EPP": "C",
+     "Bocina": "C",
+     "Placas": "C",
+     "Coolant": "C",
+     "Cinturón": "C",
+     "Conos (2)": "C",
+     "Cabina limpia": "C",
+     "Aceite de motor": "C",
+     "Cinta reflectiva": "C",
+     "Limpieza externa": "C",
+     "Alarma de reversa": "N",
+     "Llanta de repuesto": "A",
+     "Baterías aseguradas": "C",
+     "Luces en buen estado": "C",
+     "Jack y llave de rueda": "A",
+     "Llantas en buen estado": "N",
+     "Parabrisas en buen estado": "C",
+     "Boleta de revisión vigente": "C",
+     "Retrovisores en buen estado": "C",
+     "Escape en buenas condiciones": "C",
+     "Licencia de conducir vigente": "C",
+     "Extintor con carga y revisado": "C",
+     "Certificado de operación vigente": "C",
+     "Viñeta de próximo mantenimiento": "C"
+    },
+    "placa": "HAY8144",
+    "creado": "2026-12-01T13:18:37.349Z",
+    "equipo": "V-605",
+    "conductor": "Junior Benjamín Lara Valladares",
+    "id": "rmx4q3bxivodb"
+   },
+   {
+    "obs": "Permiso de circulación sin placa vence el 27 de enero del 2027",
+    "fecha": "2026-11-30",
+    "fotos": [
+     "2026-11/mx3sal6tfa6cyb.jpg"
+    ],
+    "items": {
+     "Bocina": "C",
+     "Coolant": "C",
+     "Extintor": "C",
+     "Cabina limpia": "C",
+     "Aceite de motor": "C",
+     "Triángulos (2)": "C",
+     "Limpieza externa": "C",
+     "Alarma de reversa": "N",
+     "Llanta de repuesto": "C",
+     "Baterías aseguradas": "C",
+     "Luces en buen estado": "C",
+     "Jack y llave de rueda": "C",
+     "Llantas en buen estado": "C",
+     "Placas de circulación": "N",
+     "Cinturón en buen estado": "C",
+     "Parabrisas en buen estado": "C",
+     "Boleta de revisión vigente": "C",
+     "Retrovisores en buen estado": "C",
+     "Viñeta de próximo mantenimiento": "C"
+    },
+    "placa": "JAB2170",
+    "creado": "2026-11-30T21:34:30.910Z",
+    "equipo": "PS-757",
+    "conductor": "Alex Jeovanny Licona Ortiz",
+    "id": "rmx3sd79b630h"
+   },
+   {
+    "obs": "Llanta delantera izquierda en mal estado",
+    "fecha": "2026-12-01",
+    "fotos": [
+     "2026-12/mx4q55t1ts1ego.jpg"
+    ],
+    "items": {
+     "EPP": "C",
+     "Bocina": "C",
+     "Placas": "C",
+     "Coolant": "C",
+     "Cinturón": "C",
+     "Conos (2)": "C",
+     "Cabina limpia": "C",
+     "Aceite de motor": "C",
+     "Cinta reflectiva": "C",
+     "Limpieza externa": "C",
+     "Alarma de reversa": "N",
+     "Llanta de repuesto": "A",
+     "Baterías aseguradas": "C",
+     "Luces en buen estado": "C",
+     "Jack y llave de rueda": "A",
+     "Llantas en buen estado": "N",
+     "Parabrisas en buen estado": "C",
+     "Boleta de revisión vigente": "C",
+     "Retrovisores en buen estado": "C",
+     "Escape en buenas condiciones": "C",
+     "Licencia de conducir vigente": "C",
+     "Extintor con carga y revisado": "C",
+     "Certificado de operación vigente": "C",
+     "Viñeta de próximo mantenimiento": "C"
+    },
+    "placa": "HBA-7851",
+    "creado": "2026-12-01T13:21:42.561Z",
+    "equipo": "V-543",
+    "conductor": "Marvin Danilo Mendoza Giron",
+    "id": "rmx4q7au9dp4j"
+   },
+   {
+    "obs": "",
+    "fecha": "2026-12-06",
+    "fotos": [
+     "2026-12/mxbu7kni9ab5a3.jpg"
+    ],
+    "items": {
+     "EPP": "C",
+     "Bocina": "C",
+     "Placas": "C",
+     "Coolant": "C",
+     "Cinturón": "C",
+     "Conos (2)": "C",
+     "Cabina limpia": "C",
+     "Aceite de motor": "C",
+     "Cinta reflectiva": "C",
+     "Limpieza externa": "C",
+     "Alarma de reversa": "C",
+     "Llanta de repuesto": "C",
+     "Baterías aseguradas": "C",
+     "Luces en buen estado": "C",
+     "Jack y llave de rueda": "C",
+     "Llantas en buen estado": "C",
+     "Parabrisas en buen estado": "C",
+     "Boleta de revisión vigente": "C",
+     "Retrovisores en buen estado": "C",
+     "Escape en buenas condiciones": "C",
+     "Licencia de conducir vigente": "C",
+     "Extintor con carga y revisado": "C",
+     "Certificado de operación vigente": "C",
+     "Viñeta de próximo mantenimiento": "C"
+    },
+    "placa": "HDW0971",
+    "creado": "2026-12-06T12:48:23.834Z",
+    "equipo": "CM-281",
+    "conductor": "Fernando Elias Dominguez Arias",
+    "id": "rmxbu7py2ofn9"
    }
   ],
   "despliegue": [
@@ -356,10 +618,484 @@
     "creado": "2026-11-23T13:54:54.583Z",
     "frente": "Limpieza",
     "id": "rmwtbv6khzsq1"
+   },
+   {
+    "obs": "",
+    "resp": "Fernando Domínguez",
+    "desde": "30+300",
+    "fecha": "2026-11-30",
+    "fotos": [],
+    "hasta": "25+200",
+    "lista": [],
+    "creado": "2026-11-30T20:06:38.944Z",
+    "frente": "Limpieza",
+    "id": "rmx3p87dsn14m"
+   },
+   {
+    "obs": "",
+    "resp": "Fernando Domínguez",
+    "desde": "",
+    "fecha": "2026-12-01",
+    "fotos": [],
+    "hasta": "",
+    "lista": [],
+    "creado": "2026-12-01T12:32:22.738Z",
+    "frente": "Limpieza",
+    "id": "rmx4ofv154jvp"
+   },
+   {
+    "obs": "",
+    "resp": "Fernando Elias Dominguez Arias",
+    "desde": "30+900",
+    "fecha": "2026-12-03",
+    "fotos": [
+     "2026-12/mx7mzhhw28t0cl.jpg",
+     "2026-12/mx7n82vxzvo63u.jpg"
+    ],
+    "hasta": "32+000",
+    "lista": [
+     {
+      "art": "MAQUINAS TRABAJANDO",
+      "est": "30+930",
+      "cant": 1,
+      "vida": ""
+     },
+     {
+      "art": "MAQUINAS TRABAJANDO",
+      "est": "31+700",
+      "cant": 1,
+      "vida": ""
+     }
+    ],
+    "creado": "2026-12-03T14:21:43.143Z",
+    "frente": "Limpieza",
+    "id": "rmx7n86egrucl"
+   },
+   {
+    "obs": "",
+    "resp": "Ninguno",
+    "desde": "32+700",
+    "fecha": "2026-12-12",
+    "fotos": [
+     "2026-12/mxkn9sxcsrss3k.jpg",
+     "2026-12/mxknbidas5l4sf.jpg",
+     "2026-12/mxknififxllfqs.jpg"
+    ],
+    "hasta": "29+500",
+    "lista": [
+     {
+      "art": "MAQUINAS TRABAJANDO",
+      "est": "32+700",
+      "cant": 1,
+      "vida": ""
+     },
+     {
+      "art": "MAQUINAS TRABAJANDO",
+      "est": "32+570",
+      "cant": 1,
+      "vida": ""
+     },
+     {
+      "art": "DISCULPE TRABAJO EN EJECUCIÓN",
+      "est": "30+100",
+      "cant": 1,
+      "vida": ""
+     },
+     {
+      "art": "DISCULPE TRABAJO EN EJECUCIÓN",
+      "est": "",
+      "cant": 1,
+      "vida": ""
+     }
+    ],
+    "creado": "2026-12-12T16:44:02.982Z",
+    "frente": "Acarreo de Material",
+    "id": "rmxkn9vs6xo7c"
+   },
+   {
+    "obs": "",
+    "resp": "",
+    "desde": "29+800",
+    "fecha": "2026-12-19",
+    "fotos": [
+     "2026-12/mxuwyjd537lwy3.jpg"
+    ],
+    "hasta": "30+000",
+    "lista": [
+     {
+      "art": "DISCULPE TRABAJO EN EJECUCIÓN",
+      "est": "29+800",
+      "cant": 1,
+      "vida": ""
+     },
+     {
+      "art": "10 KM/H VELOCIDAD MÁXIMA",
+      "est": "29+850",
+      "cant": 1,
+      "vida": ""
+     },
+     {
+      "art": "PELIGRO",
+      "est": "29+950",
+      "cant": 1,
+      "vida": ""
+     },
+     {
+      "art": "PELIGRO",
+      "est": "30+000",
+      "cant": 1,
+      "vida": ""
+     },
+     {
+      "art": "10 KM/H VELOCIDAD MÁXIMA",
+      "est": "30+050",
+      "cant": 1,
+      "vida": ""
+     },
+     {
+      "art": "DISCULPE TRABAJO EN EJECUCIÓN",
+      "est": "30+100",
+      "cant": 1,
+      "vida": ""
+     }
+    ],
+    "creado": "2026-12-19T21:12:56.916Z",
+    "frente": "Terracería Alcantarilla 29+920",
+    "id": "rmxuwynh0vczq"
    }
   ],
   "audepp": [],
-  "charlas": [],
+  "charlas": [
+   {
+    "hf": "07:50",
+    "hi": "07:00",
+    "area": "Campo",
+    "tema": "Hidratación y golpe de calor en jornadas al sol",
+    "asist": "Carlos Antonio Rodríguez - Ayudante \nJosué Gabriel Lira - Chequeador \nHéctor Alexis González Pérez - Ayudante \nOscar Eduardo Pérez - Ayudante \nMarvin Danilo Mendoza - Motorista\nJunior Benjamín Lara - Motorista\nSantos Javier Sierra - Operador \nRené Flores Valladares - Operador",
+    "fecha": "2026-11-30",
+    "fotos": [
+     "2026-12/mx4rfi0aah7pcb.jpg"
+    ],
+    "creado": "2026-12-01T13:55:42.062Z",
+    "estado": "Impartida",
+    "instructor": "Ing. Fernando Dominguez",
+    "id": "ag-2026-11-30"
+   },
+   {
+    "hf": "08:00",
+    "hi": "07:15",
+    "area": "Campo",
+    "asis": [
+     {
+      "id": "p5",
+      "cargo": "Ayudante de Tanque de Agua",
+      "nombre": "Carlos Antonio Rodriguez Carcamo"
+     },
+     {
+      "id": "rmxnalgw2i9bg",
+      "cargo": "Operador de vibrocompactador",
+      "nombre": "Edgar Alexander Baquedano Vasquez"
+     },
+     {
+      "id": "p6",
+      "cargo": "Ayudante",
+      "nombre": "Hector Alexis Gonzalez Perez"
+     },
+     {
+      "id": "rmx7l0eej1mcc",
+      "cargo": "Ayudante general",
+      "nombre": "Jhonny Fabricio Tomé Anariba"
+     },
+     {
+      "id": "rmwo2lo1dhalp",
+      "cargo": "Operador de excavadora",
+      "nombre": "José Arturo Palacios Fajardo"
+     },
+     {
+      "id": "p3",
+      "cargo": "Chequeador de Horometros",
+      "nombre": "Josué Gabriel Lira Torres"
+     },
+     {
+      "id": "rmwp2clh5g1b1",
+      "cargo": "Capataz",
+      "nombre": "Juan Reinaldo Mayorga Bueso"
+     },
+     {
+      "id": "rmwo2kb84cy1d",
+      "cargo": "Motorista de volqueta",
+      "nombre": "Junior Benjamín Lara Valladares"
+     },
+     {
+      "id": "rmxlvo5kkwphp",
+      "cargo": "Ayudante general",
+      "nombre": "Manuel de Jesús Hernández"
+     },
+     {
+      "id": "rmxoqdbbe4boo",
+      "cargo": "Capataz",
+      "nombre": "Marco Antonio Chávez Sagastume"
+     },
+     {
+      "id": "rmxlvqbyfru82",
+      "cargo": "Ayudante general",
+      "nombre": "Marlon Ricardo Herrera González"
+     },
+     {
+      "id": "rmwo2qlcmxp18",
+      "cargo": "Motorista de volqueta",
+      "nombre": "Marvin Danilo Mendoza Giron"
+     },
+     {
+      "id": "rmxm0culheomj",
+      "cargo": "Operador de tractor",
+      "nombre": "Marvin Javier Duarte Portillo"
+     },
+     {
+      "id": "rmwl3pbe89cx1",
+      "cargo": "Ing. Residente",
+      "nombre": "Merlin Adalid Ramos Dias"
+     },
+     {
+      "id": "rmxnaghplv2zp",
+      "cargo": "Operador de motoniveladora",
+      "nombre": "Ninrod Alirio Duarte Carranza"
+     },
+     {
+      "id": "rmwtipianp4zp",
+      "cargo": "Operador de excavadora",
+      "nombre": "Orbin Noe Reyes Murillo"
+     },
+     {
+      "id": "rmxrz6nkejiej",
+      "cargo": "Topógrafo",
+      "nombre": "Oscar René Galvez Alvarado"
+     },
+     {
+      "id": "p14",
+      "cargo": "Operador",
+      "nombre": "Rene Flores Valladares"
+     },
+     {
+      "id": "rmwtimun48rq5",
+      "cargo": "Motorista",
+      "nombre": "Santos Javier Sierra Ramírez"
+     },
+     {
+      "id": "xmxuilfrv",
+      "cargo": "Chequeador",
+      "nombre": "Antonio Leonardo Calix"
+     }
+    ],
+    "tema": "Inducción de Personal",
+    "fecha": "2026-12-19",
+    "fotos": [
+     "2026-12/mxuhjyfiwefozp.jpg",
+     "2026-12/mxuhjzmkd9j3yh.jpg"
+    ],
+    "asf_p3": "2026-12/mxuioq667obivr.png",
+    "asf_p5": "2026-12/mxuion8y3r8baw.png",
+    "asf_p6": "2026-12/mxuirdb3tp3o7p.png",
+    "creado": "2026-12-19T14:03:14.438Z",
+    "estado": "Impartida",
+    "asf_p14": "2026-12/mxuiovf01zqasx.png",
+    "instructor": "Fernando Elias Dominguez Arias",
+    "asf_p3Fecha": "2026-12-19",
+    "asf_p5Fecha": "2026-12-19",
+    "asf_p6Fecha": "2026-12-19",
+    "comprobante": "2026-12/mxuhmjrpl3zffl.pdf",
+    "asf_p14Fecha": "2026-12-19",
+    "asf_xmxuilfrv": "2026-12/mxuiow8xn8joap.png",
+    "asf_rmwl3pbe89cx1": "2026-12/mxuiotmjdmm6jz.png",
+    "asf_rmwo2kb84cy1d": "2026-12/mxuior3u2gifsp.png",
+    "asf_rmwo2lo1dhalp": "2026-12/mxuioppceb5e69.png",
+    "asf_rmwo2qlcmxp18": "2026-12/mxuioss6xlkllc.png",
+    "asf_rmwp2clh5g1b1": "2026-12/mxuioqnoe7p9s4.png",
+    "asf_rmwtimun48rq5": "2026-12/mxuiovsjedp9er.png",
+    "asf_rmwtipianp4zp": "2026-12/mxuiouo2g1ss7h.png",
+    "asf_rmx7l0eej1mcc": "2026-12/mxuioovtate4r9.png",
+    "asf_rmxlvo5kkwphp": "2026-12/mxuiorm0v0sog4.png",
+    "asf_rmxlvqbyfru82": "2026-12/mxuiosecjtww7p.png",
+    "asf_rmxm0culheomj": "2026-12/mxuiot7eoezvey.png",
+    "asf_rmxnaghplv2zp": "2026-12/mxuiotzvn7n6dz.png",
+    "asf_rmxnalgw2i9bg": "2026-12/mxuioog9t6o4dy.png",
+    "asf_rmxoqdbbe4boo": "2026-12/mxuiorzgfu5nvg.png",
+    "asf_rmxrz6nkejiej": "2026-12/mxuiov28e3494e.png",
+    "asf_xmxuilfrvFecha": "2026-12-19",
+    "asf_rmwl3pbe89cx1Fecha": "2026-12-19",
+    "asf_rmwo2kb84cy1dFecha": "2026-12-19",
+    "asf_rmwo2lo1dhalpFecha": "2026-12-19",
+    "asf_rmwo2qlcmxp18Fecha": "2026-12-19",
+    "asf_rmwp2clh5g1b1Fecha": "2026-12-19",
+    "asf_rmwtimun48rq5Fecha": "2026-12-19",
+    "asf_rmwtipianp4zpFecha": "2026-12-19",
+    "asf_rmx7l0eej1mccFecha": "2026-12-19",
+    "asf_rmxlvo5kkwphpFecha": "2026-12-19",
+    "asf_rmxlvqbyfru82Fecha": "2026-12-19",
+    "asf_rmxm0culheomjFecha": "2026-12-19",
+    "asf_rmxnaghplv2zpFecha": "2026-12-19",
+    "asf_rmxnalgw2i9bgFecha": "2026-12-19",
+    "asf_rmxoqdbbe4booFecha": "2026-12-19",
+    "asf_rmxrz6nkejiejFecha": "2026-12-19",
+    "id": "rmxuhm1l8d9pj"
+   },
+   {
+    "hf": "16:55",
+    "hi": "16:45",
+    "area": "Campo",
+    "tema": "Política de alcohol y drogas",
+    "asist": "",
+    "fecha": "2027-01-05",
+    "estado": "Programada",
+    "instructor": "Fernando Domínguez",
+    "id": "ag-2027-01-05",
+    "obs": "Reprogramada (no impartida el 22-12-2026)"
+   },
+   {
+    "hf": "16:55",
+    "hi": "16:45",
+    "area": "Campo",
+    "tema": "Inspección preoperacional 360° de equipo móvil",
+    "asist": "",
+    "fecha": "2027-01-06",
+    "estado": "Programada",
+    "instructor": "Fernando Domínguez",
+    "id": "ag-2027-01-06",
+    "obs": "Reprogramada (no impartida el 02-12-2026)"
+   },
+   {
+    "hf": "16:55",
+    "hi": "16:45",
+    "area": "Campo",
+    "tema": "Ojos y mente en la tarea",
+    "asist": "",
+    "fecha": "2027-01-07",
+    "estado": "Programada",
+    "instructor": "Fernando Domínguez",
+    "id": "ag-2027-01-07",
+    "obs": "Reprogramada (no impartida el 01-12-2026)"
+   },
+   {
+    "hf": "16:55",
+    "hi": "16:45",
+    "area": "Campo",
+    "tema": "Manejo de extintores y sus tipos",
+    "asist": "",
+    "fecha": "2027-01-12",
+    "estado": "Programada",
+    "instructor": "Fernando Domínguez",
+    "id": "ag-2027-01-12",
+    "obs": "Reprogramada (no impartida el 10-12-2026)"
+   },
+   {
+    "hf": "16:55",
+    "hi": "16:45",
+    "area": "Campo",
+    "tema": "Qué hacer en caso de una emergencia",
+    "asist": "",
+    "fecha": "2027-01-13",
+    "estado": "Programada",
+    "instructor": "Fernando Domínguez",
+    "id": "ag-2027-01-13",
+    "obs": "Reprogramada (no impartida el 09-12-2026)"
+   },
+   {
+    "hf": "16:55",
+    "hi": "16:45",
+    "area": "Campo",
+    "tema": "Qué hacer en caso de averías y accidentes en carretera",
+    "asist": "",
+    "fecha": "2027-01-14",
+    "estado": "Programada",
+    "instructor": "Fernando Domínguez",
+    "id": "ag-2027-01-14",
+    "obs": "Reprogramada (no impartida el 23-12-2026)"
+   },
+   {
+    "hf": "16:55",
+    "hi": "16:45",
+    "area": "Campo",
+    "tema": "Riesgos en la limpieza del derecho de vía: caída de árboles, ramas, animales e insectos",
+    "asist": "",
+    "fecha": "2027-01-19",
+    "estado": "Programada",
+    "instructor": "Fernando Domínguez",
+    "id": "ag-2027-01-19",
+    "obs": "Reprogramada (no impartida el 08-12-2026)"
+   },
+   {
+    "hf": "16:55",
+    "hi": "16:45",
+    "area": "Campo",
+    "tema": "Prevención de derrames al abastecer combustible a la maquinaria",
+    "asist": "",
+    "fecha": "2027-01-20",
+    "estado": "Programada",
+    "instructor": "Fernando Domínguez",
+    "id": "ag-2027-01-20",
+    "obs": "Reprogramada (no impartida el 17-12-2026)"
+   },
+   {
+    "hf": "16:55",
+    "hi": "16:45",
+    "area": "Campo",
+    "tema": "Cuidado y conservación del EPP",
+    "asist": "",
+    "fecha": "2027-01-21",
+    "estado": "Programada",
+    "instructor": "Fernando Domínguez",
+    "id": "ag-2027-01-21",
+    "obs": "Reprogramada (no impartida el 03-12-2026)"
+   },
+   {
+    "hf": "16:55",
+    "hi": "16:45",
+    "area": "Campo",
+    "tema": "Levantamiento manual de carga",
+    "asist": "",
+    "fecha": "2027-01-26",
+    "estado": "Programada",
+    "instructor": "Fernando Domínguez",
+    "id": "ag-2027-01-26",
+    "obs": "Reprogramada (no impartida el 15-12-2026)"
+   },
+   {
+    "hf": "16:55",
+    "hi": "16:45",
+    "area": "Campo",
+    "tema": "Fatiga y somnolencia en la conducción",
+    "asist": "",
+    "fecha": "2027-01-27",
+    "estado": "Programada",
+    "instructor": "Fernando Domínguez",
+    "id": "ag-2027-01-27",
+    "obs": "Reprogramada (no impartida el 16-12-2026)"
+   },
+   {
+    "hf": "16:55",
+    "hi": "16:45",
+    "area": "Campo",
+    "tema": "Condición insegura y acto inseguro",
+    "asist": "",
+    "fecha": "2027-01-28",
+    "estado": "Programada",
+    "instructor": "Fernando Domínguez",
+    "id": "ag-2027-01-28",
+    "obs": "Reprogramada (no impartida el 29-12-2026)"
+   },
+   {
+    "hf": "16:55",
+    "hi": "16:45",
+    "area": "Campo",
+    "tema": "Errores críticos que causan incidentes",
+    "asist": "",
+    "fecha": "2027-02-02",
+    "estado": "Programada",
+    "instructor": "Fernando Domínguez",
+    "id": "ag-2027-02-02",
+    "obs": "Reprogramada (no impartida el 30-12-2026)"
+   }
+  ],
   "alcohol": [
    {
     "obs": "Habilitado",
@@ -437,6 +1173,563 @@
     "resultado": "Negativo",
     "comprobante": "2026-11/mwutp9cot42us0.pdf",
     "id": "rmwuqavp6xpl4"
+   },
+   {
+    "t1": "",
+    "t2": "",
+    "nqf": "Sí, firmó",
+    "obs": "",
+    "hora": "07:41",
+    "rrhh": "",
+    "ayuno": "Sí",
+    "cargo": "Supervisor SISO",
+    "fecha": "2026-11-29",
+    "firma": "2026-11/mx1w3wbnzxql49.png",
+    "fotos": [
+     "2026-11/mx1w2ycu8zocnj.jpg"
+    ],
+    "hora2": "",
+    "lugar": "Plantel de Máquinas",
+    "razon": "",
+    "creado": "2026-11-29T13:43:42.947Z",
+    "medida": "",
+    "motivo": "Lunes (prueba fija)",
+    "firmaT1": "",
+    "firmaT2": "",
+    "lectura": "0.00",
+    "persona": "Fernando Elias Dominguez Arias",
+    "testigo": "",
+    "firmaTes": "",
+    "lectura2": "",
+    "vTestigo": "",
+    "ingeniero": "",
+    "resultado": "Negativo",
+    "firmaFecha": "2026-11-29",
+    "id": "rmx1w3xb546hm"
+   },
+   {
+    "t1": "",
+    "t2": "",
+    "nqf": "Sí, firmó",
+    "obs": "",
+    "hora": "07:28",
+    "rrhh": "",
+    "ayuno": "Sí",
+    "cargo": "Operador",
+    "fecha": "2026-11-29",
+    "firma": "",
+    "fotos": [
+     "2026-11/mx1vlyrcdv5epk.jpg"
+    ],
+    "hora2": "",
+    "lugar": "Plantel de Máquinas",
+    "razon": "",
+    "creado": "2026-11-29T13:29:53.955Z",
+    "medida": "",
+    "motivo": "Rotación / aleatoria (15%)",
+    "firmaT1": "",
+    "firmaT2": "",
+    "lectura": "0.00",
+    "persona": "Rene Flores Valladares",
+    "testigo": "",
+    "firmaTes": "",
+    "lectura2": "",
+    "vTestigo": "",
+    "ingeniero": "",
+    "resultado": "Negativo",
+    "id": "rmx1vm4o3bp4l"
+   },
+   {
+    "t1": "",
+    "t2": "",
+    "nqf": "Sí, firmó",
+    "obs": "",
+    "hora": "07:26",
+    "rrhh": "",
+    "ayuno": "Sí",
+    "cargo": "Ing. Residente",
+    "fecha": "2026-11-29",
+    "firma": "2026-11/mx1vk6b3rt101b.png",
+    "fotos": [
+     "2026-11/mx1vj84xxs0leh.jpg"
+    ],
+    "hora2": "",
+    "lugar": "Plantel de Máquinas",
+    "razon": "",
+    "creado": "2026-11-29T13:28:22.766Z",
+    "medida": "",
+    "motivo": "Rotación / aleatoria (15%)",
+    "firmaT1": "",
+    "firmaT2": "",
+    "lectura": "0.00",
+    "persona": "Merlin Adalid Ramos Dias",
+    "testigo": "",
+    "firmaTes": "",
+    "lectura2": "",
+    "vTestigo": "",
+    "ingeniero": "",
+    "resultado": "Negativo",
+    "firmaFecha": "2026-11-29",
+    "id": "rmx1vk708divh"
+   },
+   {
+    "t1": "",
+    "t2": "",
+    "nqf": "Sí, firmó",
+    "obs": "",
+    "hora": "07:23",
+    "rrhh": "",
+    "ayuno": "Sí",
+    "cargo": "Ayudante",
+    "fecha": "2026-11-29",
+    "firma": "2026-11/mx1vgqu736l1g1.png",
+    "fotos": [
+     "2026-11/mx1vfvbtv87x2h.jpg"
+    ],
+    "hora2": "",
+    "lugar": "Plantel de Máquinas",
+    "razon": "",
+    "creado": "2026-11-29T13:25:42.751Z",
+    "medida": "",
+    "motivo": "Rotación / aleatoria (15%)",
+    "firmaT1": "",
+    "firmaT2": "",
+    "lectura": "0.00",
+    "persona": "Carlos Antonio Rodriguez Carcamo",
+    "testigo": "",
+    "firmaTes": "",
+    "lectura2": "",
+    "vTestigo": "",
+    "ingeniero": "",
+    "resultado": "Negativo",
+    "firmaFecha": "2026-11-29",
+    "id": "rmx1vgro69ja8"
+   },
+   {
+    "t1": "",
+    "t2": "",
+    "nqf": "Sí, firmó",
+    "obs": "",
+    "hora": "07:18",
+    "rrhh": "",
+    "ayuno": "Sí",
+    "cargo": "Ayudante",
+    "fecha": "2026-11-29",
+    "firma": "2026-11/mx1vb5hso9tdqy.png",
+    "fotos": [],
+    "hora2": "",
+    "lugar": "Plantel de Máquinas",
+    "razon": "",
+    "creado": "2026-11-29T13:21:21.808Z",
+    "medida": "",
+    "motivo": "Rotación / aleatoria (15%)",
+    "firmaT1": "",
+    "firmaT2": "",
+    "lectura": "0.00",
+    "persona": "Hector Alexis Gonzalez Perez",
+    "testigo": "",
+    "firmaTes": "",
+    "lectura2": "",
+    "vTestigo": "",
+    "ingeniero": "",
+    "resultado": "Negativo",
+    "firmaFecha": "2026-11-29",
+    "id": "rmx1vb5ydznso"
+   },
+   {
+    "t1": "",
+    "t2": "",
+    "nqf": "Sí, firmó",
+    "obs": "",
+    "hora": "07:21",
+    "rrhh": "",
+    "ayuno": "Sí",
+    "cargo": "Ayudante",
+    "fecha": "2026-11-29",
+    "firma": "2026-11/mx1vdoh54s1nsg.png",
+    "fotos": [
+     "2026-11/mx1vcozmzuiscg.jpg"
+    ],
+    "hora2": "",
+    "lugar": "Plantel de Máquinas",
+    "razon": "",
+    "creado": "2026-11-29T13:23:19.721Z",
+    "medida": "",
+    "motivo": "Rotación / aleatoria (15%)",
+    "firmaT1": "",
+    "firmaT2": "",
+    "lectura": "0.00",
+    "persona": "Oscar Eduardo Pérez",
+    "testigo": "",
+    "firmaTes": "",
+    "lectura2": "",
+    "vTestigo": "",
+    "ingeniero": "",
+    "resultado": "Negativo",
+    "firmaFecha": "2026-11-29",
+    "id": "rmx1vdp1wgxun"
+   },
+   {
+    "t1": "",
+    "t2": "",
+    "nqf": "Sí, firmó",
+    "obs": "",
+    "hora": "08:00",
+    "rrhh": "",
+    "ayuno": "Sí",
+    "cargo": "Operador de excavadora",
+    "fecha": "2026-12-17",
+    "firma": "2026-12/mxroaqc921qizc.png",
+    "fotos": [
+     "2026-12/mxro9uioh37ik3.jpg"
+    ],
+    "hora2": "",
+    "lugar": "Plantel de Máquinas",
+    "razon": "",
+    "creado": "2026-12-17T14:47:05.422Z",
+    "medida": "",
+    "motivo": "Rotación / aleatoria (15%)",
+    "firmaT1": "",
+    "firmaT2": "",
+    "lectura": "0",
+    "persona": "José Arturo Palacios Fajardo",
+    "testigo": "",
+    "firmaTes": "",
+    "lectura2": "",
+    "vTestigo": "",
+    "ingeniero": "",
+    "resultado": "Negativo",
+    "firmaFecha": "2026-12-17",
+    "id": "rmxroarjg96yc"
+   },
+   {
+    "t1": "",
+    "t2": "",
+    "nqf": "Sí, firmó",
+    "obs": "",
+    "hora": "08:00",
+    "rrhh": "",
+    "ayuno": "Sí",
+    "cargo": "Ayudante de Tanque de Agua",
+    "fecha": "2026-12-17",
+    "firma": "2026-12/mxroemlc8gnktm.png",
+    "fotos": [
+     "2026-12/mxroej986v8isl.jpg"
+    ],
+    "hora2": "",
+    "lugar": "Plantel de Máquinas",
+    "razon": "",
+    "creado": "2026-12-17T14:50:07.200Z",
+    "medida": "",
+    "motivo": "Lunes (prueba fija)",
+    "firmaT1": "",
+    "firmaT2": "",
+    "lectura": "0",
+    "persona": "Carlos Antonio Rodriguez Carcamo",
+    "testigo": "",
+    "firmaTes": "",
+    "lectura2": "",
+    "vTestigo": "",
+    "ingeniero": "",
+    "resultado": "Negativo",
+    "firmaFecha": "2026-12-17",
+    "id": "rmxroemyt1dda"
+   },
+   {
+    "t1": "",
+    "t2": "",
+    "nqf": "Sí, firmó",
+    "obs": "",
+    "hora": "08:00",
+    "rrhh": "",
+    "ayuno": "Sí",
+    "cargo": "Motorista de volqueta",
+    "fecha": "2026-12-17",
+    "firma": "2026-12/mxrovylwk65zwh.png",
+    "fotos": [
+     "2026-12/mxrom4zkzuj03t.jpg"
+    ],
+    "hora2": "",
+    "lugar": "Plantel de Máquinas",
+    "razon": "",
+    "creado": "2026-12-17T14:56:01.231Z",
+    "medida": "",
+    "motivo": "Rotación / aleatoria (15%)",
+    "firmaT1": "",
+    "firmaT2": "",
+    "lectura": "0.00",
+    "persona": "Marvin Danilo Mendoza Giron",
+    "testigo": "",
+    "firmaTes": "",
+    "lectura2": "",
+    "vTestigo": "",
+    "ingeniero": "",
+    "resultado": "Negativo",
+    "firmaFecha": "2026-12-17",
+    "id": "rmxrom7rj9gp1"
+   },
+   {
+    "t1": "",
+    "t2": "",
+    "nqf": "Sí, firmó",
+    "obs": "",
+    "hora": "08:00",
+    "rrhh": "",
+    "ayuno": "Sí",
+    "cargo": "Operador de motoniveladora",
+    "fecha": "2026-12-17",
+    "firma": "2026-12/mxrpe5rsblp99v.png",
+    "fotos": [
+     "2026-12/mxroksanbpwbuy.jpg"
+    ],
+    "hora2": "",
+    "lugar": "Plantel de Máquinas",
+    "razon": "",
+    "creado": "2026-12-17T14:55:01.536Z",
+    "medida": "",
+    "motivo": "Rotación / aleatoria (15%)",
+    "firmaT1": "",
+    "firmaT2": "",
+    "lectura": "0.00",
+    "persona": "Ninrod Alirio Duarte Carranza",
+    "testigo": "",
+    "firmaTes": "",
+    "lectura2": "",
+    "vTestigo": "",
+    "ingeniero": "",
+    "resultado": "Negativo",
+    "firmaFecha": "2026-12-17",
+    "id": "rmxrokxpc5dbm"
+   },
+   {
+    "t1": "",
+    "t2": "",
+    "nqf": "Sí, firmó",
+    "obs": "",
+    "hora": "08:06",
+    "rrhh": "",
+    "ayuno": "Sí",
+    "cargo": "Ayudante general",
+    "fecha": "2026-12-17",
+    "firma": "2026-12/mxrpfb17x1jjth.png",
+    "fotos": [
+     "2026-12/mxroh4fkax6qao.jpg"
+    ],
+    "hora2": "",
+    "lugar": "Plantel de Máquinas",
+    "razon": "",
+    "creado": "2026-12-17T14:52:09.410Z",
+    "medida": "",
+    "motivo": "Rotación / aleatoria (15%)",
+    "firmaT1": "",
+    "firmaT2": "",
+    "lectura": "0",
+    "persona": "Jhonny Fabricio Tomé Anariba",
+    "testigo": "",
+    "firmaTes": "",
+    "lectura2": "",
+    "vTestigo": "",
+    "ingeniero": "",
+    "resultado": "Negativo",
+    "firmaFecha": "2026-12-17",
+    "id": "rmxroh8w20o6a"
+   },
+   {
+    "t1": "",
+    "t2": "",
+    "nqf": "Sí, firmó",
+    "obs": "",
+    "hora": "08:00",
+    "rrhh": "",
+    "ayuno": "Sí",
+    "cargo": "Motorista de volqueta",
+    "fecha": "2026-12-17",
+    "firma": "2026-12/mxrpi2iu369eae.png",
+    "fotos": [
+     "2026-12/mxron2z8t2kdua.jpg"
+    ],
+    "hora2": "",
+    "lugar": "Plantel de Máquinas",
+    "razon": "",
+    "creado": "2026-12-17T14:56:46.133Z",
+    "medida": "",
+    "motivo": "Rotación / aleatoria (15%)",
+    "firmaT1": "",
+    "firmaT2": "",
+    "lectura": "0.00",
+    "persona": "Junior Benjamín Lara Valladares",
+    "testigo": "",
+    "firmaTes": "",
+    "lectura2": "",
+    "vTestigo": "",
+    "ingeniero": "",
+    "resultado": "Negativo",
+    "firmaFecha": "2026-12-17",
+    "id": "rmxron6eu76w3"
+   },
+   {
+    "t1": "",
+    "t2": "",
+    "nqf": "Sí, firmó",
+    "obs": "",
+    "hora": "08:00",
+    "rrhh": "",
+    "ayuno": "Sí",
+    "cargo": "Chequeador de Horometros",
+    "fecha": "2026-12-17",
+    "firma": "2026-12/mxrpj8xfbme2vn.png",
+    "fotos": [
+     "2026-12/mxrojvoswfrjnh.jpg"
+    ],
+    "hora2": "",
+    "lugar": "Plantel de Máquinas",
+    "razon": "",
+    "creado": "2026-12-17T14:54:17.310Z",
+    "medida": "",
+    "motivo": "Rotación / aleatoria (15%)",
+    "firmaT1": "",
+    "firmaT2": "",
+    "lectura": "0.00",
+    "persona": "Josué Gabriel Lira Torres",
+    "testigo": "",
+    "firmaTes": "",
+    "lectura2": "",
+    "vTestigo": "",
+    "ingeniero": "",
+    "resultado": "Negativo",
+    "firmaFecha": "2026-12-17",
+    "id": "rmxrojzkuswlq"
+   },
+   {
+    "t1": "",
+    "t2": "",
+    "nqf": "Sí, firmó",
+    "obs": "",
+    "hora": "07:10",
+    "rrhh": "",
+    "ayuno": "Sí",
+    "cargo": "Operador de retroexcavadora",
+    "fecha": "2026-12-21",
+    "firma": "2026-12/mxxanebks5ecnl.png",
+    "fotos": [
+     "2026-12/mxxamom8d2degw.jpg"
+    ],
+    "hora2": "",
+    "lugar": "Plantel de Máquinas",
+    "razon": "",
+    "creado": "2026-12-21T13:11:38.809Z",
+    "medida": "",
+    "motivo": "Lunes (prueba fija)",
+    "firmaT1": "",
+    "firmaT2": "",
+    "lectura": "0.00",
+    "persona": "Anuar Obdulio Prado Espinoza",
+    "testigo": "",
+    "firmaTes": "",
+    "lectura2": "",
+    "vTestigo": "",
+    "ingeniero": "",
+    "resultado": "Negativo",
+    "firmaFecha": "2026-12-21",
+    "id": "rmxxanfvhutfm"
+   },
+   {
+    "t1": "",
+    "t2": "",
+    "nqf": "Sí, firmó",
+    "obs": "",
+    "hora": "07:15",
+    "rrhh": "",
+    "ayuno": "Sí",
+    "cargo": "Ayudante",
+    "fecha": "2026-12-21",
+    "firma": "2026-12/mxxauhkd03qy9t.png",
+    "fotos": [
+     "2026-12/mxxatdlisaeur4.jpg"
+    ],
+    "hora2": "",
+    "lugar": "",
+    "razon": "",
+    "creado": "2026-12-21T13:17:09.612Z",
+    "medida": "",
+    "motivo": "Lunes (prueba fija)",
+    "firmaT1": "",
+    "firmaT2": "",
+    "lectura": "",
+    "persona": "Hector Alexis Gonzalez Perez",
+    "testigo": "",
+    "firmaTes": "",
+    "lectura2": "",
+    "vTestigo": "",
+    "ingeniero": "",
+    "resultado": "Negativo",
+    "firmaFecha": "2026-12-21",
+    "id": "rmxxauifrnz2k"
+   },
+   {
+    "t1": "",
+    "t2": "",
+    "nqf": "Sí, firmó",
+    "obs": "",
+    "hora": "07:18",
+    "rrhh": "",
+    "ayuno": "Sí",
+    "cargo": "Operador de tractor",
+    "fecha": "2026-12-21",
+    "firma": "2026-12/mxxay5bdqgkvg0.png",
+    "fotos": [
+     "2026-12/mxxawfcadyf95e.jpg"
+    ],
+    "hora2": "",
+    "lugar": "30+000",
+    "razon": "",
+    "creado": "2026-12-21T13:20:00.361Z",
+    "medida": "",
+    "motivo": "Lunes (prueba fija)",
+    "firmaT1": "",
+    "firmaT2": "",
+    "lectura": "0.00",
+    "persona": "Marvin Javier Duarte Portillo",
+    "testigo": "",
+    "firmaTes": "",
+    "lectura2": "",
+    "vTestigo": "",
+    "ingeniero": "",
+    "resultado": "Negativo",
+    "firmaFecha": "2026-12-21",
+    "id": "rmxxay6lo2j7b"
+   },
+   {
+    "t1": "",
+    "t2": "",
+    "nqf": "Sí, firmó",
+    "obs": "",
+    "hora": "07:29",
+    "rrhh": "",
+    "ayuno": "Sí",
+    "cargo": "Ayudante de Tanque de Agua",
+    "fecha": "2026-12-21",
+    "firma": "",
+    "fotos": [
+     "2026-12/mxxbb0xka7bn1w.jpg"
+    ],
+    "hora2": "",
+    "lugar": "Rio Quiloma",
+    "razon": "",
+    "creado": "2026-12-21T13:30:43.484Z",
+    "medida": "",
+    "motivo": "Lunes (prueba fija)",
+    "firmaT1": "",
+    "firmaT2": "",
+    "lectura": "0.00",
+    "persona": "Carlos Antonio Rodriguez Carcamo",
+    "testigo": "",
+    "firmaTes": "",
+    "lectura2": "",
+    "vTestigo": "",
+    "ingeniero": "",
+    "resultado": "Negativo",
+    "id": "rmxxbbxjw10ri"
    }
   ],
   "sol": [
@@ -500,6 +1793,291 @@
     "creado": "2026-11-22T21:33:02.542Z",
     "personas": 2,
     "id": "rmwscshqmd9te"
+   },
+   {
+    "sol": "SOL#4 · Traslado de basura al botadero",
+    "desc": "Se traslado toda la basura del plantel, oficina y casa de Ingenieros",
+    "fecha": "2026-11-30",
+    "fotos": [
+     "2026-11/mx3fg1saqv1f44.jpg"
+    ],
+    "sitio": "Basurero Municipal",
+    "creado": "2026-11-30T15:43:01.353Z",
+    "personas": 2,
+    "id": "rmx3ft6gajl9i"
+   },
+   {
+    "sol": "SOL#1 · Limpieza en plantel principal",
+    "desc": "Recolección de basura y corte de luz malesa",
+    "fecha": "2026-11-30",
+    "fotos": [
+     "2026-11/mx3g3f3lr7afri.jpg"
+    ],
+    "sitio": "Plantel de Máquinas",
+    "creado": "2026-11-30T15:51:04.149Z",
+    "personas": 2,
+    "id": "rmx3g3iz9j4fq"
+   },
+   {
+    "sol": "SOL#1 · Limpieza en plantel principal",
+    "desc": "Andábamos recogiendo la basura, pero le metieron fuego con todo y barril, nadie sabe quién fue.",
+    "fecha": "2026-12-05",
+    "fotos": [
+     "2026-12/mxajkbsbrogka2.jpg"
+    ],
+    "sitio": "Plantel de Máquinas",
+    "creado": "2026-12-05T15:02:49.360Z",
+    "personas": 2,
+    "id": "rmxajkqongrg9"
+   },
+   {
+    "sol": "SOL#4 · Traslado de basura al botadero",
+    "desc": "Traslado de basura de casas de oficina y casa de ingenieros",
+    "fecha": "2026-12-05",
+    "fotos": [
+     "2026-12/mxaliuad4cw5xu.jpg",
+     "2026-12/mxalj25udyhaym.jpg"
+    ],
+    "sitio": "Basurero Municipal",
+    "creado": "2026-12-05T16:02:21.556Z",
+    "personas": 2,
+    "id": "rmxalpb058dfz"
+   },
+   {
+    "sol": "SOL#4 · Traslado de basura al botadero",
+    "desc": "Traslado de basura de casa de ingenieros, oficina y plantel",
+    "fecha": "2026-12-12",
+    "fotos": [
+     "2026-12/mxkvipxw0x51u8.jpg"
+    ],
+    "sitio": "Basurero Municipal",
+    "creado": "2026-12-12T20:35:28.736Z",
+    "personas": 2,
+    "id": "rmxkvji3p3h81"
+   }
+  ],
+  "actnr": [
+   {
+    "desc": "Visita a familia propietaria de terreno afectado por el paso de la carretera. Objetivo conseguir los contactos de los propietarios y reconocer la zona.",
+    "hora": "14:20",
+    "fecha": "2026-11-27",
+    "fotos": [
+     "2026-11/mwzn3q0bkqy0cp.jpg"
+    ],
+    "lugar": "23+530",
+    "creado": "2026-11-27T23:57:28.172Z",
+    "id": "rmwzn5hikf5zh"
+   },
+   {
+    "desc": "Acompañamiento a la cuadrilla de topografía de supervisión, con el trabajo de instalación de puntos de los límites de derecho de via",
+    "hora": "15:30",
+    "fecha": "2026-11-27",
+    "fotos": [
+     "2026-11/mwzn8auag7rm4l.jpg",
+     "2026-11/mwzn8kov4fj88m.jpg"
+    ],
+    "lugar": "24+500",
+    "creado": "2026-11-28T00:00:02.480Z",
+    "id": "rmwzn8skwtuix"
+   },
+   {
+    "desc": "Acompañamiento a la cuadrilla de supervisión para conocer los límites del D.V.",
+    "hora": "10:00",
+    "fecha": "2026-11-26",
+    "fotos": [
+     "2026-11/mwy55iloybulck.jpg"
+    ],
+    "lugar": "25+200",
+    "creado": "2026-11-26T22:46:45.188Z",
+    "id": "rmwy56oxwo67h"
+   },
+   {
+    "desc": "Visitando la oficina de catastro para obtener la información de los propietarios de los terrenos por dónde pasa la carretera",
+    "hora": "09:00",
+    "fecha": "2026-11-26",
+    "fotos": [],
+    "lugar": "Municipalidad de Yorito",
+    "creado": "2026-11-26T22:47:58.673Z",
+    "id": "rmwy589n52qob"
+   },
+   {
+    "desc": "Acompañamiento a Supervisión e Ing. Licona, para evaluación de trabajos de alcantarillado, reconocimiento de puntos y propietarios involucrados.",
+    "hora": "09:30",
+    "fecha": "2026-11-27",
+    "fotos": [
+     "2026-11/mwzn0ydy4gw2zc.jpg",
+     "2026-11/mwzn10sijk0osu.jpg",
+     "2026-11/mwzn12g6ewr1xj.jpg"
+    ],
+    "lugar": "24+500",
+    "creado": "2026-11-27T23:54:09.297Z",
+    "id": "rmwzn182a97lx"
+   },
+   {
+    "desc": "Retiro de árbol caído en la via",
+    "hora": "10:24",
+    "fecha": "2026-11-30",
+    "fotos": [
+     "2026-11/mx3hd3izk5mv4a.jpg"
+    ],
+    "lugar": "25+300",
+    "creado": "2026-11-30T16:26:34.029Z",
+    "id": "rmx3hd6eltcon"
+   },
+   {
+    "desc": "Levantamiento de inventario de árboles afectados por el Derecho de Via",
+    "hora": "08:00",
+    "fecha": "2026-12-02",
+    "fotos": [
+     "2026-12/mx6tmz4i6awk0g.jpg",
+     "2026-12/mx6tntbcyamcxh.jpg"
+    ],
+    "lugar": "24+000",
+    "creado": "2026-12-03T00:34:07.732Z",
+    "id": "rmx6tnw1v2rea"
+   },
+   {
+    "desc": "Recogiendo Máquinas Mezcladora de concreto y Compactadoras",
+    "hora": "09:13",
+    "fecha": "2026-12-09",
+    "fotos": [
+     "2026-12/mxg9qqsc1iwibt.jpg"
+    ],
+    "lugar": "Plantel Sulaco",
+    "creado": "2026-12-09T15:14:13.801Z",
+    "id": "rmxg9qtgxipd6"
+   },
+   {
+    "desc": "Descarga de alcantarilla",
+    "hora": "09:54",
+    "fecha": "2026-12-13",
+    "fotos": [
+     "2026-12/mxm0yimuzvra2a.jpg"
+    ],
+    "lugar": "30+100",
+    "creado": "2026-12-13T15:55:00.946Z",
+    "id": "rmxm0yocy6m01"
+   },
+   {
+    "desc": "Descarga de alcantarilla",
+    "hora": "07:20",
+    "fecha": "2026-12-13",
+    "fotos": [
+     "2026-12/mxm11ekzquxaon.jpg"
+    ],
+    "lugar": "26+700",
+    "creado": "2026-12-13T15:56:18.380Z",
+    "id": "rmxm10c3xhl2a"
+   }
+  ],
+  "botaderos": [
+   {
+    "dist": "700 m",
+    "este": "470282.52",
+    "mapa": "2026-11/mwxvn5yvprfq6o.jpg",
+    "nota": "",
+    "dueno": "Carlos",
+    "fecha": "2026-11-26",
+    "fotos": [
+     "2026-11/mwxvocm4wet1lz.jpg"
+    ],
+    "lugar": "Barrio Olanchano, La Sabana de San Pedro",
+    "norte": "1669860.62",
+    "creado": "2026-11-26T18:20:00.191Z",
+    "estado": "Activo",
+    "firmaD": "",
+    "latlon": "15.104118, -87.276556",
+    "numero": 2,
+    "contacto": "",
+    "estacion": "27+750",
+    "id": "rmwxvnneng5dd"
+   },
+   {
+    "dist": "100 m",
+    "este": "470883.83",
+    "mapa": "2026-11/mwxx6twhb5uro1.jpg",
+    "nota": "",
+    "dueno": "Nelson Doblado",
+    "fecha": "2026-11-26",
+    "fotos": [
+     "2026-11/mwxymd7pwthupn.jpg",
+     "2026-11/mwxymoad8dn2df.jpg"
+    ],
+    "lugar": "",
+    "norte": "1672168.15",
+    "creado": "2026-11-26T18:48:28.197Z",
+    "estado": "Activo",
+    "firmaD": "",
+    "latlon": "15.124987, -87.270986",
+    "numero": 3,
+    "contacto": "",
+    "estacion": "29+520",
+    "id": "rmwxwo9basxlt"
+   },
+   {
+    "dist": "300 m",
+    "este": "471015.00",
+    "mapa": "2026-11/mwxyl09zca5thv.jpg",
+    "nota": "",
+    "dueno": "Pista de Cross MX",
+    "fecha": "2026-11-26",
+    "fotos": [
+     "2026-11/mwxyldek67vuuu.jpg",
+     "2026-11/mwxylnvryl6x7m.jpg"
+    ],
+    "lugar": "Tramo La Sabana - Las Lomitas",
+    "norte": "1671695.66",
+    "creado": "2026-11-26T19:42:32.757Z",
+    "estado": "Activo",
+    "firmaD": "",
+    "latlon": "15.120717, -87.269760",
+    "numero": 4,
+    "contacto": "",
+    "estacion": "29+200",
+    "id": "rmwxylsu1qhf4"
+   },
+   {
+    "dist": "100 m",
+    "este": "469844.28",
+    "mapa": "2026-11/mwzmrz2apy4caw.jpg",
+    "nota": "El plantel es ofrecido por la sociedad de agricultures YODESA",
+    "dueno": "YODESA",
+    "fecha": "2026-11-27",
+    "fotos": [
+     "2026-11/mwzmsrtmmsd65b.jpg"
+    ],
+    "lugar": "Barrio Olanchano",
+    "norte": "1669513.01",
+    "creado": "2026-11-27T19:38:19.075Z",
+    "estado": "Activo",
+    "firmaD": "",
+    "latlon": "15.100970, -87.280630",
+    "numero": 5,
+    "contacto": "9637-0779",
+    "estacion": "26+600",
+    "id": "rmwzdw7rf1jj1"
+   },
+   {
+    "dist": "",
+    "este": "469875.86",
+    "mapa": "2026-11/mwxvknqdfrm0x8.jpg",
+    "nota": "",
+    "dueno": "Lastenia Contreras",
+    "fecha": "2026-11-26",
+    "fotos": [
+     "2026-11/mwxq2it2g92tjy.jpg"
+    ],
+    "lugar": "Parte trasera del Mercadito Contreras",
+    "norte": "1669758.52",
+    "creado": "2026-11-26T15:44:15.815Z",
+    "estado": "Activo",
+    "firmaD": "",
+    "latlon": "15.103190, -87.280339",
+    "numero": 1,
+    "contacto": "9724-2463",
+    "estacion": "27+750",
+    "comprobante": "2026-11/mwxqanufqchcmq.pdf",
+    "id": "rmwxq3d8u428p"
    }
   ],
   "inspareas": [],
@@ -798,59 +2376,6 @@
     "n1": "Marvin Danilo Mendoza Giron",
     "n2": "",
     "nT": "",
-    "dano": "",
-    "hora": "09:47",
-    "obsD": "",
-    "otro": "",
-    "resp": "Pendiente",
-    "tipo": "Incidente",
-    "clima": "Soleado",
-    "cobro": "Pendiente",
-    "costo": "",
-    "danoM": "Ninguno",
-    "danoP": "Ninguno",
-    "fecha": "2026-11-21",
-    "fotos": [
-     "2026-11/mwql7gel7cfe5n.jpg"
-    ],
-    "lugar": "27+960",
-    "vPart": "El día de hoy 21 de noviembre después que se dañara la unidad V-606 el Ing. Merlin me llevó al plantel a recoger la volqueta V-605, estando en el punto me cargaron de material y cuando dispuse a arrancar ya la unidad no funcionaba presentando el mismo problema que la V-606 y aquí quedaron estacionadas a la orilla de la calle",
-    "vTest": "",
-    "causaP": "Falta de Mantenimiento y/o error de fabricación",
-    "causas": [
-     "Falta de mantenimiento",
-     "Error de fabricación"
-    ],
-    "clasif": "N/A (sin lesión)",
-    "codigo": "RS-2026-006",
-    "creado": "2026-11-21T15:56:57.233Z",
-    "equipo": "V-605",
-    "estado": "Abierto",
-    "factor": "Externo",
-    "firma1": "2026-11/mwqlhglwzmy2h3.png",
-    "firma2": "",
-    "firmaS": "2026-11/mwqlcff5mq6mg0.png",
-    "firmaT": "",
-    "relato": "Falla en el sistema de aire de Frenos",
-    "opinion": "",
-    "acciones": "",
-    "criterio": "Ya que la misma falla se presenta en dos unidades del mismo modelo, podría deberse a una falla mecánica común en ellas y una falta de mantenimiento preventivo",
-    "fechaRep": "2026-11-21",
-    "firma1Fecha": "2026-11-21",
-    "firmaSFecha": "2026-11-21",
-    "participante": "Marvin Mendoza",
-    "id": "rmwqlcgao7v52"
-   },
-   {
-    "c1": "Motorista de volqueta",
-    "c2": "",
-    "cT": "",
-    "i1": "0801-1976-10608",
-    "i2": "",
-    "iT": "",
-    "n1": "Marvin Danilo Mendoza Giron",
-    "n2": "",
-    "nT": "",
     "dano": "Falla de Caja Mecánica",
     "hora": "12:40",
     "obsD": "",
@@ -893,6 +2418,186 @@
     "firmaSFecha": "2026-11-22",
     "participante": "Marvin Mendoza",
     "id": "rmws6w1x8dy4z"
+   },
+   {
+    "c1": "Motorista de volqueta",
+    "c2": "",
+    "cT": "",
+    "i1": "0801-1976-10608",
+    "i2": "",
+    "iT": "",
+    "n1": "Marvin Danilo Mendoza Giron",
+    "n2": "",
+    "nT": "",
+    "hu1": "",
+    "hu2": "",
+    "lv1": "",
+    "lv2": "",
+    "dano": "",
+    "hora": "09:47",
+    "obsD": "",
+    "otro": "",
+    "resp": "No responsable",
+    "tipo": "Incidente",
+    "clima": "Soleado",
+    "cobro": "No",
+    "costo": "",
+    "danoM": "Ninguno",
+    "danoP": "Ninguno",
+    "fecha": "2026-11-21",
+    "fotos": [
+     "2026-11/mwql7gel7cfe5n.jpg"
+    ],
+    "lugar": "27+960",
+    "vPart": "El día de hoy 21 de noviembre después que se dañara la unidad V-606 el Ing. Merlin me llevó al plantel a recoger la volqueta V-605, estando en el punto me cargaron de material y cuando dispuse a arrancar ya la unidad no funcionaba presentando el mismo problema que la V-606 y aquí quedaron estacionadas a la orilla de la calle",
+    "vTest": "",
+    "causaP": "Falta de Mantenimiento y/o error de fabricación",
+    "causas": [
+     "Falta de mantenimiento",
+     "Error de fabricación"
+    ],
+    "clasif": "N/A (sin lesión)",
+    "codigo": "RS-2026-006",
+    "creado": "2026-11-21T15:56:57.233Z",
+    "equipo": "V-605",
+    "estado": "Abierto",
+    "factor": "Externo",
+    "firma1": "2026-11/mwqlhglwzmy2h3.png",
+    "firma2": "",
+    "firmaS": "2026-11/mwqlcff5mq6mg0.png",
+    "firmaT": "",
+    "relato": "Falla en el sistema de aire de Frenos",
+    "enviado": "",
+    "firmaL1": "",
+    "firmaL2": "",
+    "opinion": "",
+    "acciones": "",
+    "criterio": "Ya que la misma falla se presenta en dos unidades del mismo modelo, podría deberse a una falla mecánica común en ellas y una falta de mantenimiento preventivo",
+    "fechaRep": "2026-11-21",
+    "firma1Fecha": "2026-11-21",
+    "firmaSFecha": "2026-11-21",
+    "participante": "Marvin Mendoza",
+    "id": "rmwqlcgao7v52"
+   },
+   {
+    "c1": "Operador de excavadora",
+    "c2": "",
+    "cT": "",
+    "i1": "1801-2000-00010",
+    "i2": "",
+    "iT": "",
+    "n1": "Orbin Noe Reyes Murillo",
+    "n2": "",
+    "nT": "",
+    "hu1": "",
+    "hu2": "",
+    "lv1": "",
+    "lv2": "",
+    "dano": "",
+    "hora": "12:13",
+    "obsD": "",
+    "otro": "",
+    "resp": "Pendiente",
+    "tipo": "Incidente",
+    "clima": "Soleado",
+    "cobro": "Pendiente",
+    "costo": "",
+    "danoM": "Ninguno",
+    "danoP": "Ninguno",
+    "fecha": "2026-12-03",
+    "fotos": [
+     "2026-12/mx7vkvuxr57bn1.jpg",
+     "2026-12/mx7vlpsycer9nn.jpg"
+    ],
+    "lugar": "Plantel de Máquinas",
+    "vPart": "",
+    "vTest": "",
+    "causaP": "",
+    "causas": [
+     "Inevitable"
+    ],
+    "clasif": "N/A (sin lesión)",
+    "codigo": "RS-2026-008",
+    "creado": "2026-12-03T18:17:12.974Z",
+    "equipo": "E-591",
+    "estado": "Abierto",
+    "factor": "Humano",
+    "firma1": "",
+    "firma2": "",
+    "firmaS": "",
+    "firmaT": "",
+    "relato": "Caída de Protector de BUN",
+    "enviado": "",
+    "firmaL1": "",
+    "firmaL2": "",
+    "opinion": "",
+    "acciones": "",
+    "criterio": "",
+    "fechaRep": "2026-12-03",
+    "participante": "Orbin Reyes",
+    "id": "rmx7vn11st3v5"
+   },
+   {
+    "c1": "Operador",
+    "c2": "",
+    "cT": "",
+    "i1": "0301197200118",
+    "i2": "",
+    "iT": "",
+    "n1": "José Arturo Palacios",
+    "n2": "",
+    "nT": "",
+    "hu1": "",
+    "hu2": "",
+    "lv1": "",
+    "lv2": "",
+    "dano": "Choque",
+    "hora": "07:30",
+    "obsD": "Golpe frontal en vehículo de Lester",
+    "otro": "Nissan Frontier NP-300",
+    "resp": "Pendiente",
+    "tipo": "Accidente",
+    "clima": "Soleado",
+    "cobro": "Pendiente",
+    "costo": "",
+    "danoM": "Medios",
+    "danoP": "Ninguno",
+    "fecha": "2026-12-12",
+    "fotos": [
+     "2026-12/mxkhj7etezoxzk.jpg",
+     "2026-12/mxkhjnflrfetye.jpg",
+     "2026-12/mxkhjye4uluopt.jpg",
+     "2026-12/mxkhk6xy7tw8e7.jpg",
+     "2026-12/mxkibi9sk3r8vg.jpg"
+    ],
+    "lugar": "32+650",
+    "vPart": "Yo estaba trabajando en el acceso para las volquetas y estoy moviendo material y yo voy en retroceso cuando siento que algo pega en mí y me percato que hay un vehículo atrás de mí, el impacto fue aquí en la curva donde está la alcantarilla que está aterrada en la entrada de la Trinidad viniendo del desvío, el golpe en el lado derecho de la calle ya para entrar a la calle que dirige al banco, el trabajo que yo estaba realizando era mejorar el acceso de las volquetas que están entrando y saliendo del banco de material de aquí de la Trinidad,",
+    "vTest": "",
+    "causaP": "Poca visión para atrás, exceso de confianza por parte del conductor Lester, y falta de alarma de retroceso por parte de la unidad C-630",
+    "causas": [
+     "Descuido",
+     "Aspectos de seguridad"
+    ],
+    "clasif": "Daño a equipo",
+    "codigo": "RS-2026-009",
+    "creado": "2026-12-12T14:04:20.784Z",
+    "equipo": "C-63",
+    "estado": "Abierto",
+    "factor": "Humano",
+    "firma1": "",
+    "firma2": "",
+    "firmaS": "",
+    "firmaT": "",
+    "relato": "Choque entre PikUp",
+    "enviado": "",
+    "firmaL1": "",
+    "firmaL2": "",
+    "opinion": "",
+    "acciones": "",
+    "criterio": "La unidad C-630 no anda alarma de retroceso y eso ya se había reportado con los mecánicos y con los ingenieros",
+    "fechaRep": "2026-12-12",
+    "participante": "José Arturo Palacios\nLester Javier Zúniga Mejia",
+    "id": "rmxkhki42vyxb"
    }
   ],
   "desvios": [],
@@ -1020,6 +2725,58 @@
     "id": "rmwl4exa83tzm"
    },
    {
+    "cap": 5,
+    "etq": "Legible",
+    "obs": "",
+    "fecha": "2026-11-27",
+    "fotos": [
+     "2026-11/mwz0ntb536ufiq.jpg"
+    ],
+    "items": {
+     "Seguro": "C",
+     "Pasador": "C",
+     "Boquilla": "C",
+     "Manómetro": "C",
+     "Palanca de disparo": "C",
+     "Estado del cilindro": "C",
+     "Manguera / boquilla": "C",
+     "Arnés o base del extintor": "C"
+    },
+    "vence": "2027-01-27",
+    "creado": "2026-11-27T13:27:56.615Z",
+    "equipo": "V-645",
+    "modelo": "440 FMX",
+    "tipoeq": "Volqueta",
+    "recarga": "2026-01-25",
+    "id": "rmwz0nwsoncit"
+   },
+   {
+    "cap": 20,
+    "etq": "Legible",
+    "obs": "",
+    "fecha": "2026-11-27",
+    "fotos": [
+     "2026-11/mwz1b9ipqlac8j.jpg"
+    ],
+    "items": {
+     "Seguro": "C",
+     "Pasador": "C",
+     "Boquilla": "C",
+     "Manómetro": "C",
+     "Palanca de disparo": "C",
+     "Estado del cilindro": "C",
+     "Manguera / boquilla": "C",
+     "Arnés o base del extintor": "C"
+    },
+    "vence": "2027-06-01",
+    "creado": "2026-11-27T13:46:12.003Z",
+    "equipo": "CM-621",
+    "modelo": "TranStar",
+    "tipoeq": "Camión",
+    "recarga": "2026-06-01",
+    "id": "rmwz1be0301vw"
+   },
+   {
     "cap": 10,
     "etq": "No se lee",
     "obs": "Sin seguro ni pasador; cilindro en mal estado; etiqueta ilegible.",
@@ -1118,26 +2875,35 @@
     "tipoeq": "Tractor",
     "recarga": "",
     "id": "rmwuwf9no1zl4"
+   },
+   {
+    "cap": 2.5,
+    "etq": "Legible",
+    "obs": "Vencido",
+    "fecha": "2026-11-30",
+    "fotos": [
+     "2026-11/mx3sfwumgted5o.jpg"
+    ],
+    "items": {
+     "Seguro": "C",
+     "Pasador": "C",
+     "Boquilla": "C",
+     "Manómetro": "C",
+     "Palanca de disparo": "C",
+     "Estado del cilindro": "C",
+     "Manguera / boquilla": "C",
+     "Arnés o base del extintor": "C"
+    },
+    "vence": "2026-08-01",
+    "creado": "2026-11-30T21:36:44.603Z",
+    "equipo": "PS-757",
+    "modelo": "Tunland S",
+    "tipoeq": "Pick-up",
+    "recarga": "2025-08-01",
+    "id": "rmx3sg2ezgftx"
    }
   ],
   "epp": [
-   {
-    "mov": "Entrega a personal",
-    "obs": "",
-    "cargo": "Ayudante",
-    "fecha": "2026-11-17",
-    "firma": "",
-    "fotos": [],
-    "lista": [
-     {
-      "art": "Chaleco Normal",
-      "cant": 1,
-      "vida": ""
-     }
-    ],
-    "persona": "Gabriel Lira",
-    "id": "rmwkuvckxxr65"
-   },
    {
     "mov": "Entrega a personal",
     "obs": "",
@@ -1157,23 +2923,6 @@
    },
    {
     "mov": "Entrega a personal",
-    "obs": "",
-    "cargo": "Ayudante",
-    "fecha": "2026-11-17",
-    "firma": "",
-    "fotos": [],
-    "lista": [
-     {
-      "art": "Chaleco Normal",
-      "cant": 1,
-      "vida": ""
-     }
-    ],
-    "persona": "Héctor González",
-    "id": "rmwkuwt5fycpf"
-   },
-   {
-    "mov": "Entrega a personal",
     "obs": "El los tomó de la caja y se los llevó al otro proyecto",
     "cargo": "Jefe SISO Sulaco-Yorito",
     "fecha": "2026-11-17",
@@ -1188,26 +2937,6 @@
     ],
     "persona": "Ing. David Rodriguez",
     "id": "rmwkv0374fvue"
-   },
-   {
-    "mov": "Entrega a personal",
-    "obs": "",
-    "cargo": "Operador",
-    "fecha": "2026-11-17",
-    "firma": "2026-11/mwl36m60bi8z4g.png",
-    "fotos": [
-     "2026-11/mwl36klrt7nu7s.jpg"
-    ],
-    "lista": [
-     {
-      "art": "Chaleco Normal",
-      "cant": 1,
-      "vida": ""
-     }
-    ],
-    "persona": "Reynaldo Mayorga",
-    "firmaFecha": "2026-11-17",
-    "id": "rmwkuxlbt0uff"
    },
    {
     "mov": "Entrada / compra",
@@ -1234,49 +2963,78 @@
    {
     "mov": "Entrega a personal",
     "obs": "",
+    "cargo": "Operador",
+    "fecha": "2026-11-17",
+    "firma": "2026-11/mwl36m60bi8z4g.png",
+    "fotos": [
+     "2026-11/mwl36klrt7nu7s.jpg"
+    ],
+    "lista": [
+     {
+      "art": "Chaleco Normal",
+      "est": "",
+      "cant": 1,
+      "vida": ""
+     },
+     {
+      "art": "Casco Azul",
+      "est": "",
+      "cant": 1,
+      "vida": ""
+     }
+    ],
+    "creado": "2026-12-21T01:20:30.493Z",
+    "persona": "Reynaldo Mayorga",
+    "firmaFecha": "2026-11-17",
+    "id": "rmwkuxlbt0uff"
+   },
+   {
+    "mov": "Entrega a personal",
+    "obs": "",
+    "cargo": "Ayudante",
+    "fecha": "2026-11-17",
+    "firma": "2026-12/mxnd9epd0k1vot.png",
+    "fotos": [],
+    "lista": [
+     {
+      "art": "Chaleco Normal",
+      "est": "",
+      "cant": 1,
+      "vida": ""
+     }
+    ],
+    "creado": "2026-12-14T14:27:03.203Z",
+    "persona": "Gabriel Lira",
+    "firmaFecha": "2026-12-14",
+    "id": "rmwkuvckxxr65"
+   },
+   {
+    "mov": "Entrega a personal",
+    "obs": "",
     "cargo": "Ing. Superintendente",
     "fecha": "2026-11-17",
-    "firma": "",
+    "firma": "2026-12/mxw7h5eqonjyac.png",
     "fotos": [
      "2026-11/mwkuqr3y64ljab.jpg"
     ],
     "lista": [
      {
       "art": "Casco Blanco",
+      "est": "",
       "cant": 1,
       "vida": ""
      },
      {
       "art": "Chaleco Normal",
+      "est": "",
       "cant": 1,
       "vida": ""
      }
     ],
+    "creado": "2026-12-20T18:55:02.304Z",
     "persona": "Ing. Alex Licona",
+    "firmaFecha": "2026-12-20",
     "id": "rmwkuqy1wryd0"
-   },
-   {
-    "mov": "Entrada / compra",
-    "obs": "",
-    "cargo": "Jefe SISO",
-    "fecha": "2026-11-17",
-    "firma": "2026-11/mwkywfeoukp0k6.png",
-    "fotos": [],
-    "lista": [
-     {
-      "art": "Cinta de Precaución",
-      "cant": 1,
-      "vida": ""
-     },
-     {
-      "art": "Cinta de Peligro",
-      "cant": 1,
-      "vida": ""
-     }
-    ],
-    "persona": "Fernando Domínguez",
-    "firmaFecha": "2026-11-17",
-    "id": "rmwkywgp95lwq"
    },
    {
     "mov": "Entrada / compra",
@@ -1377,6 +3135,50 @@
    {
     "mov": "Entrega a personal",
     "obs": "",
+    "cargo": "Capataz",
+    "fecha": "2026-12-15",
+    "firma": "2026-12/mxoqeybbg56b1a.png",
+    "fotos": [
+     "2026-12/mxoqele6ki53hi.jpg"
+    ],
+    "lista": [
+     {
+      "art": "Chaleco Normal",
+      "est": "",
+      "cant": 1,
+      "vida": ""
+     }
+    ],
+    "creado": "2026-12-15T13:23:03.087Z",
+    "persona": "Marco Antonio Chávez Sagastume",
+    "firmaFecha": "2026-12-15",
+    "id": "rmxoqeytii0r5"
+   },
+   {
+    "mov": "Entrega a personal",
+    "obs": "",
+    "cargo": "Operador de retroexcavadora",
+    "fecha": "2026-12-15",
+    "firma": "2026-12/mxoqgkd0ihwkq8.png",
+    "fotos": [
+     "2026-12/mxoqgcuah524q1.jpg"
+    ],
+    "lista": [
+     {
+      "art": "Chaleco Normal",
+      "est": "",
+      "cant": 1,
+      "vida": ""
+     }
+    ],
+    "creado": "2026-12-15T13:24:18.323Z",
+    "persona": "Anuar Obdulio Prado Espinoza",
+    "firmaFecha": "2026-12-15",
+    "id": "rmxoqgkpjags6"
+   },
+   {
+    "mov": "Entrega a personal",
+    "obs": "",
     "cargo": "Operador de excavadora",
     "fecha": "2026-11-25",
     "firma": "2026-11/mwwgqk9i0or07x.png",
@@ -1417,6 +3219,237 @@
     "persona": "Carlos Antonio Rodriguez Carcamo",
     "firmaFecha": "2026-11-25",
     "id": "rmwwi527k8fzl"
+   },
+   {
+    "mov": "Entrega a personal",
+    "obs": "",
+    "cargo": "Ayudante general",
+    "fecha": "2026-12-14",
+    "firma": "2026-12/mxnauy3dx1tmad.png",
+    "fotos": [
+     "2026-12/mxnau96txs1rku.jpg"
+    ],
+    "lista": [
+     {
+      "art": "Chaleco Normal",
+      "est": "",
+      "cant": 1,
+      "vida": ""
+     },
+     {
+      "art": "Casco Azul",
+      "est": "",
+      "cant": 1,
+      "vida": ""
+     }
+    ],
+    "creado": "2026-12-14T13:19:49.272Z",
+    "persona": "Jhonny Fabricio Tomé Anariba",
+    "firmaFecha": "2026-12-14",
+    "id": "rmxnauym2qkb5"
+   },
+   {
+    "mov": "Entrega a personal",
+    "obs": "",
+    "cargo": "Operador de vibrocompactador",
+    "fecha": "2026-12-14",
+    "firma": "2026-12/mxnamw8re0rt3i.png",
+    "fotos": [
+     "2026-12/mxnam6h79s2yrr.jpg"
+    ],
+    "lista": [
+     {
+      "art": "Chaleco Normal",
+      "est": "",
+      "cant": 1,
+      "vida": ""
+     }
+    ],
+    "creado": "2026-12-14T13:13:33.626Z",
+    "persona": "Edgar Alexander Baquedano Vasquez",
+    "firmaFecha": "2026-12-14",
+    "id": "rmxnamx9mr1mb"
+   },
+   {
+    "mov": "Entrega a personal",
+    "obs": "",
+    "cargo": "Ayudante",
+    "fecha": "2026-11-17",
+    "firma": "2026-12/mxnasmxouaeo38.png",
+    "fotos": [
+     "2026-12/mxnarsw51vwupa.jpg"
+    ],
+    "lista": [
+     {
+      "art": "Chaleco Normal",
+      "est": "",
+      "cant": 1,
+      "vida": ""
+     },
+     {
+      "art": "Casco Azul",
+      "est": "",
+      "cant": 1,
+      "vida": ""
+     }
+    ],
+    "creado": "2026-12-14T13:18:01.498Z",
+    "persona": "Héctor González",
+    "firmaFecha": "2026-12-14",
+    "id": "rmwkuwt5fycpf"
+   },
+   {
+    "mov": "Entrega a personal",
+    "obs": "",
+    "cargo": "Chequeador de Combustible",
+    "fecha": "2026-12-14",
+    "firma": "2026-12/mxnb9eyfor4f8h.png",
+    "fotos": [
+     "2026-12/mxncruizk3l91f.jpg"
+    ],
+    "lista": [
+     {
+      "art": "Guantes de Poliuretano / Nitrilo",
+      "est": "",
+      "cant": 1,
+      "vida": ""
+     }
+    ],
+    "creado": "2026-12-14T13:31:04.309Z",
+    "persona": "Cristian Josué Escobar Rivera",
+    "firmaFecha": "2026-12-14",
+    "id": "rmxnb9g3kyqjz"
+   },
+   {
+    "mov": "Entrega a personal",
+    "obs": "",
+    "cargo": "Operador de tractor",
+    "fecha": "2026-12-14",
+    "firma": "2026-12/mxnachn6sfso2y.png",
+    "fotos": [
+     "2026-12/mxnacf9yywpn3x.jpg"
+    ],
+    "lista": [
+     {
+      "art": "Chaleco Normal",
+      "est": "",
+      "cant": 1,
+      "vida": ""
+     }
+    ],
+    "creado": "2026-12-14T13:05:28.143Z",
+    "persona": "Marvin Javier Duarte Portillo",
+    "firmaFecha": "2026-12-14",
+    "id": "rmxnaci1zhtu2"
+   },
+   {
+    "mov": "Entrega a personal",
+    "obs": "",
+    "cargo": "Operador de motoniveladora",
+    "fecha": "2026-12-14",
+    "firma": "2026-12/mxnaiat2rx354r.png",
+    "fotos": [
+     "2026-12/mxnai5ynmkwc5g.jpg"
+    ],
+    "lista": [
+     {
+      "art": "Chaleco Normal",
+      "est": "",
+      "cant": 1,
+      "vida": ""
+     }
+    ],
+    "creado": "2026-12-14T13:09:59.220Z",
+    "persona": "Ninrod Alirio Duarte Carranza",
+    "firmaFecha": "2026-12-14",
+    "id": "rmxnaibc9lqfg"
+   },
+   {
+    "mov": "Entrada / compra",
+    "obs": "Enviado desde el 9 de diciembre",
+    "cargo": "",
+    "fecha": "2026-12-14",
+    "firma": "2026-12/mxna9oontbx4j7.png",
+    "fotos": [
+     "2026-12/mxna9ikm38p2zr.jpg"
+    ],
+    "lista": [
+     {
+      "art": "Chaleco Normal",
+      "est": "",
+      "cant": 10,
+      "vida": ""
+     },
+     {
+      "art": "Lentes Claros",
+      "est": "",
+      "cant": 5,
+      "vida": ""
+     },
+     {
+      "art": "Guantes de Carnasa",
+      "est": "",
+      "cant": 5,
+      "vida": ""
+     },
+     {
+      "art": "Guantes de Poliuretano / Nitrilo",
+      "est": "",
+      "cant": 5,
+      "vida": ""
+     }
+    ],
+    "creado": "2026-12-14T13:03:17.297Z",
+    "persona": "Liliana Maradiaga",
+    "firmaFecha": "2026-12-14",
+    "id": "rmxna9p7me4uw"
+   },
+   {
+    "mov": "Entrega a personal",
+    "obs": "",
+    "cargo": "Topógrafo",
+    "fecha": "2026-12-17",
+    "firma": "2026-12/mxrz80hyvrv270.png",
+    "fotos": [
+     "2026-12/mxrz7g6268q9q3.jpg"
+    ],
+    "lista": [
+     {
+      "art": "Chaleco Normal",
+      "est": "",
+      "cant": 1,
+      "vida": ""
+     }
+    ],
+    "creado": "2026-12-17T19:52:54.404Z",
+    "persona": "Oscar René Galvez Alvarado",
+    "firmaFecha": "2026-12-17",
+    "id": "rmxrz80wtsea3"
+   },
+   {
+    "mov": "Entrega a personal",
+    "obs": "",
+    "cargo": "Ayudante general",
+    "fecha": "2026-12-20",
+    "firma": "",
+    "fotos": [],
+    "lista": [
+     {
+      "art": "Chaleco Normal",
+      "est": "",
+      "cant": 1,
+      "vida": ""
+     },
+     {
+      "art": "Casco Azul",
+      "est": "",
+      "cant": 1,
+      "vida": ""
+     }
+    ],
+    "creado": "2026-12-21T01:24:49.655Z",
+    "persona": "Marlon Ricardo Herrera González",
+    "id": "rmxwlef7csvm0"
    }
   ],
   "botiquin": [
@@ -1531,18 +3564,701 @@
     "id": "rmwkvofkdunx2"
    }
   ],
-  "senal": [
+  "eqsiso": [
    {
-    "act": "",
-    "uso": 0,
-    "ubic": "",
+    "mov": "Entrada / compra",
+    "obs": "Pasado desde EPP",
+    "fecha": "2026-11-17",
+    "firma": "2026-11/mwkywfeoukp0k6.png",
     "fotos": [],
-    "senal": "PALETA PARE/SIGA",
-    "total": 0,
-    "danada": 0,
-    "extrav": 0,
-    "id": "rmwkynbigp5vp"
+    "lista": [
+     {
+      "art": "Cinta de Precaución",
+      "cant": 1,
+      "vida": ""
+     },
+     {
+      "art": "Cinta de Peligro",
+      "cant": 1,
+      "vida": ""
+     }
+    ],
+    "frente": "",
+    "persona": "Fernando Domínguez",
+    "firmaFecha": "2026-11-17",
+    "id": "mrmwkywgp95lwq"
+   }
+  ],
+  "solreq": [
+   {
+    "obs": "Para cubrir necesidades ya existentes y el ingreso de nuevo personal.",
+    "tipo": "EPP",
+    "fecha": "2026-11-29",
+    "fotos": [],
+    "items": [
+     {
+      "ex": 0,
+      "art": "Bolsas de Basura Barril (10 Unidades)",
+      "cant": 5,
+      "unidad": "Rollo"
+     },
+     {
+      "ex": 0,
+      "art": "Botas de hule",
+      "cant": "",
+      "unidad": "Par"
+     },
+     {
+      "ex": 14,
+      "art": "Casco Azul",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 3,
+      "art": "Casco Blanco",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 7,
+      "art": "Chaleco Normal",
+      "cant": 10,
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 1,
+      "art": "Cinta de Peligro",
+      "cant": "",
+      "unidad": ""
+     },
+     {
+      "ex": 1,
+      "art": "Cinta de Precaución",
+      "cant": "",
+      "unidad": ""
+     },
+     {
+      "ex": 0,
+      "art": "Gafas Claras",
+      "cant": 5,
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 0,
+      "art": "Gafas de seguridad",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 5,
+      "art": "Guantes de Carnasa",
+      "cant": 5,
+      "unidad": "Par"
+     },
+     {
+      "ex": 0,
+      "art": "Guantes de Nitrilo",
+      "cant": 5,
+      "unidad": "Par"
+     },
+     {
+      "ex": 4,
+      "art": "Guantes de Poliuretano / Nitrilo",
+      "cant": "",
+      "unidad": "Par"
+     },
+     {
+      "ex": 5,
+      "art": "Lentes Claros",
+      "cant": "",
+      "unidad": ""
+     },
+     {
+      "ex": 0,
+      "art": "Mascarilla N95",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 0,
+      "art": "Respirador con cartuchos para vapores orgánicos",
+      "cant": "",
+      "unidad": "Unidad"
+     }
+    ],
+    "codigo": "SOL-EPP-001",
+    "creado": "2026-11-29T12:36:05.071Z",
+    "estado": "Recibida",
+    "autCargo": "Ingeniero Superintendente",
+    "firmaAut": "2026-11/mx3qza8fanio78.png",
+    "autNombre": "Alex Jeovanny Licona Ortiz",
+    "firmaAutFecha": "2026-11-30",
+    "id": "rmx1tox8vok1f"
    },
+   {
+    "obs": "",
+    "tipo": "Todo el inventario",
+    "fecha": "2026-12-20",
+    "fotos": [],
+    "items": [
+     {
+      "ex": 0,
+      "art": "Botas de hule",
+      "cat": "EPP",
+      "cant": "",
+      "unidad": "Par"
+     },
+     {
+      "ex": 12,
+      "art": "Casco Azul",
+      "cat": "EPP",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 3,
+      "art": "Casco Blanco",
+      "cat": "EPP",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 6,
+      "art": "Chaleco Normal",
+      "cat": "EPP",
+      "cant": 15,
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 0,
+      "art": "Gafas Claras",
+      "cat": "EPP",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 0,
+      "art": "Gafas de seguridad",
+      "cat": "EPP",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 5,
+      "art": "Guantes de Carnasa",
+      "cat": "EPP",
+      "cant": "",
+      "unidad": "Par"
+     },
+     {
+      "ex": 4,
+      "art": "Guantes de Poliuretano / Nitrilo",
+      "cat": "EPP",
+      "cant": "",
+      "unidad": "Par"
+     },
+     {
+      "ex": 5,
+      "art": "Lentes Claros",
+      "cat": "EPP",
+      "cant": "",
+      "unidad": ""
+     },
+     {
+      "ex": 0,
+      "art": "Mascarilla N95",
+      "cat": "EPP",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 0,
+      "art": "Respirador con cartuchos para vapores orgánicos",
+      "cat": "EPP",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 0,
+      "art": "Tapones auditivos",
+      "cat": "EPP",
+      "cant": 35,
+      "unidad": "Par"
+     },
+     {
+      "ex": 20,
+      "art": "Acetaminofen 500mg",
+      "cat": "Botiquín",
+      "cant": "",
+      "unidad": ""
+     },
+     {
+      "ex": 1,
+      "art": "Agua Oxigenada 118ml",
+      "cat": "Botiquín",
+      "cant": "",
+      "unidad": ""
+     },
+     {
+      "ex": 1,
+      "art": "Alcohol Etílico 125ml",
+      "cat": "Botiquín",
+      "cant": "",
+      "unidad": ""
+     },
+     {
+      "ex": 1,
+      "art": "Alcohol Etílico 450ml",
+      "cat": "Botiquín",
+      "cant": "",
+      "unidad": ""
+     },
+     {
+      "ex": 1,
+      "art": "Alcoholimetro",
+      "cat": "Botiquín",
+      "cant": "",
+      "unidad": ""
+     },
+     {
+      "ex": 50,
+      "art": "Algodón",
+      "cat": "Botiquín",
+      "cant": "",
+      "unidad": ""
+     },
+     {
+      "ex": 2,
+      "art": "Baterías AA Par",
+      "cat": "Botiquín",
+      "cant": "",
+      "unidad": ""
+     },
+     {
+      "ex": 1,
+      "art": "Cinta Adhesiva Durapore",
+      "cat": "Botiquín",
+      "cant": "",
+      "unidad": ""
+     },
+     {
+      "ex": 20,
+      "art": "Curitas",
+      "cat": "Botiquín",
+      "cant": "",
+      "unidad": ""
+     },
+     {
+      "ex": 10,
+      "art": "Enteroguanil",
+      "cat": "Botiquín",
+      "cant": "",
+      "unidad": ""
+     },
+     {
+      "ex": 5,
+      "art": "Gasa Estéril",
+      "cat": "Botiquín",
+      "cant": "",
+      "unidad": ""
+     },
+     {
+      "ex": 2,
+      "art": "Guantes Quirúrgicos Par",
+      "cat": "Botiquín",
+      "cant": "",
+      "unidad": ""
+     },
+     {
+      "ex": 20,
+      "art": "Ibuprofeno",
+      "cat": "Botiquín",
+      "cant": "",
+      "unidad": ""
+     },
+     {
+      "ex": 48,
+      "art": "Pastillas TUMS",
+      "cat": "Botiquín",
+      "cant": "",
+      "unidad": ""
+     },
+     {
+      "ex": 1,
+      "art": "Rollo de Gasa 6” 10 yardas",
+      "cat": "Botiquín",
+      "cant": "",
+      "unidad": ""
+     },
+     {
+      "ex": 10,
+      "art": "SalAndrews",
+      "cat": "Botiquín",
+      "cant": "",
+      "unidad": ""
+     },
+     {
+      "ex": 10,
+      "art": "Sudagrip Cápsulas",
+      "cat": "Botiquín",
+      "cant": "",
+      "unidad": ""
+     },
+     {
+      "ex": 1,
+      "art": "Tevirin",
+      "cat": "Botiquín",
+      "cant": "",
+      "unidad": ""
+     },
+     {
+      "ex": 1,
+      "art": "Venda",
+      "cat": "Botiquín",
+      "cant": "",
+      "unidad": ""
+     },
+     {
+      "ex": 2,
+      "art": "10 KM/H VELOCIDAD MÁXIMA",
+      "cat": "Señalización",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 4,
+      "art": "20 KM/H VELOCIDAD MÁXIMA",
+      "cat": "Señalización",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 10,
+      "art": "BANDERILLERO (DIBUJO)",
+      "cat": "Señalización",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 2,
+      "art": "CARRIL DERECHO CERRADO",
+      "cat": "Señalización",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 2,
+      "art": "CARRIL IZQUIERDO CERRADO",
+      "cat": "Señalización",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 0,
+      "art": "CEDA EL PASO",
+      "cat": "Señalización",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 4,
+      "art": "DESVÍO ←",
+      "cat": "Señalización",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 4,
+      "art": "DESVÍO →",
+      "cat": "Señalización",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 3,
+      "art": "DISCULPE TRABAJO EN EJECUCIÓN",
+      "cat": "Señalización",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 0,
+      "art": "ENTRADA Y SALIDA DE VOLQUETAS",
+      "cat": "Señalización",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 1,
+      "art": "FIN DE CARRETERA EN CONSTRUCCIÓN",
+      "cat": "Señalización",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 0,
+      "art": "FIN ZONA DE OBRA",
+      "cat": "Señalización",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 10,
+      "art": "HOMBRES TRABAJANDO (DIBUJO)",
+      "cat": "Señalización",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 1,
+      "art": "INICIO DE CARRETERA EN CONSTRUCCIÓN",
+      "cat": "Señalización",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 5,
+      "art": "MAQUINAS TRABAJANDO",
+      "cat": "Señalización",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 7,
+      "art": "PALETA PARE/SIGA",
+      "cat": "Señalización",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 4,
+      "art": "PELIGRO",
+      "cat": "Señalización",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 0,
+      "art": "PLACA COMPLEMENTARIA \"A 450 M\"",
+      "cat": "Señalización",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 2,
+      "art": "SOLO UN CARRIL",
+      "cat": "Señalización",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 0,
+      "art": "ZONA ESCOLAR",
+      "cat": "Señalización",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 0,
+      "art": "Balizas ámbar para vehículos del proyecto",
+      "cat": "Dispositivos",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 0,
+      "art": "Barricadas (vallas tipo III)",
+      "cat": "Dispositivos",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 0,
+      "art": "Bastones luminosos",
+      "cat": "Dispositivos",
+      "cant": "",
+      "unidad": "Par"
+     },
+     {
+      "ex": 0,
+      "art": "Botiquín de primeros auxilios (frente)",
+      "cat": "Dispositivos",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 1,
+      "art": "Cinta de Peligro",
+      "cat": "Dispositivos",
+      "cant": 4,
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 1,
+      "art": "Cinta de Precaución",
+      "cat": "Dispositivos",
+      "cant": 10,
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 0,
+      "art": "Conos de 70 cm reflectivos",
+      "cat": "Dispositivos",
+      "cant": 24,
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 0,
+      "art": "Extintor PQS ABC de 10 lb",
+      "cat": "Dispositivos",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 0,
+      "art": "Extintor PQS ABC de 20 lb",
+      "cat": "Dispositivos",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 0,
+      "art": "Luces intermitentes amarillas (solares o de batería)",
+      "cat": "Dispositivos",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 0,
+      "art": "Paletas ALTO/DESPACIO (ancho ≥ 0.45 m, letras 0.15 m)",
+      "cat": "Dispositivos",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 0,
+      "art": "Planchas de acero para zanjas",
+      "cat": "Dispositivos",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 0,
+      "art": "Radios portátiles",
+      "cat": "Dispositivos",
+      "cant": 10,
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 0,
+      "art": "Silbato",
+      "cat": "Dispositivos",
+      "cant": 10,
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 0,
+      "art": "Bolsas de basura",
+      "cat": "Aseo",
+      "cant": "",
+      "unidad": "Paquete"
+     },
+     {
+      "ex": 0,
+      "art": "Bolsas de Basura Barril (10 Unidades)",
+      "cat": "Aseo",
+      "cant": 10,
+      "unidad": "Rollo"
+     },
+     {
+      "ex": 0,
+      "art": "Detergente",
+      "cat": "Aseo",
+      "cant": "",
+      "unidad": "Bolsa"
+     },
+     {
+      "ex": 0,
+      "art": "Escobas",
+      "cat": "Aseo",
+      "cant": 3,
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 0,
+      "art": "Trapeadores",
+      "cat": "Aseo",
+      "cant": 3,
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 0,
+      "art": "Bandejas de goteo portátiles",
+      "cat": "Sustancias peligrosas",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 0,
+      "art": "Bandejas o estibas antiderrame para cubetas",
+      "cat": "Sustancias peligrosas",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 0,
+      "art": "Barriles de 55 gal con tapa",
+      "cat": "Sustancias peligrosas",
+      "cant": "",
+      "unidad": "Barril"
+     },
+     {
+      "ex": 0,
+      "art": "Gabinete metálico con llave",
+      "cat": "Sustancias peligrosas",
+      "cant": "",
+      "unidad": "Unidad"
+     },
+     {
+      "ex": 0,
+      "art": "Kit antiderrames para hidrocarburos (Anexo D)",
+      "cat": "Sustancias peligrosas",
+      "cant": "",
+      "unidad": "Kit"
+     },
+     {
+      "ex": 0,
+      "art": "Material absorbente granular (saco 10 kg)",
+      "cat": "Sustancias peligrosas",
+      "cant": "",
+      "unidad": "Saco"
+     },
+     {
+      "ex": 0,
+      "art": "Membrana HDPE de 1.0 mm",
+      "cat": "Sustancias peligrosas",
+      "cant": "",
+      "unidad": "m²"
+     },
+     {
+      "ex": 0,
+      "art": "Rótulos de seguridad y etiquetas SGA",
+      "cat": "Sustancias peligrosas",
+      "cant": "",
+      "unidad": "Juego"
+     }
+    ],
+    "codigo": "SOL-GEN-001",
+    "creado": "2026-12-21T03:12:09.245Z",
+    "estado": "Borrador",
+    "autCargo": "Ingeniero Superintendente",
+    "firmaAut": "",
+    "autNombre": "Alex Jeovanny Licona Ortiz",
+    "id": "rmxwp8g0uv4v6"
+   }
+  ],
+  "senal": [
    {
     "act": "",
     "uso": 2,
@@ -1726,59 +4442,73 @@
     "id": "rmwkyi8ilzs0p"
    },
    {
-    "id": "qn01",
+    "act": "2026-11-28",
+    "uso": 0,
+    "ubic": "",
+    "fotos": [
+     "2026-11/mx0fohifq2977s.jpg"
+    ],
+    "senal": "PALETA PARE/SIGA",
+    "total": 7,
+    "creado": "2026-11-28T13:16:09.357Z",
+    "danada": 0,
+    "extrav": 0,
+    "id": "rmwkynbigp5vp"
+   },
+   {
+    "act": "",
+    "uso": 0,
+    "ubic": "",
+    "fotos": [],
     "senal": "PLACA COMPLEMENTARIA \"A 450 M\"",
     "total": 0,
-    "uso": 0,
     "danada": 0,
     "extrav": 0,
-    "ubic": "",
-    "act": "",
-    "fotos": []
+    "id": "qn01"
    },
    {
-    "id": "qn02",
+    "act": "",
+    "uso": 0,
+    "ubic": "",
+    "fotos": [],
     "senal": "FIN ZONA DE OBRA",
     "total": 0,
-    "uso": 0,
     "danada": 0,
     "extrav": 0,
-    "ubic": "",
-    "act": "",
-    "fotos": []
+    "id": "qn02"
    },
    {
-    "id": "qn03",
+    "act": "",
+    "uso": 0,
+    "ubic": "",
+    "fotos": [],
     "senal": "CEDA EL PASO",
     "total": 0,
-    "uso": 0,
     "danada": 0,
     "extrav": 0,
-    "ubic": "",
-    "act": "",
-    "fotos": []
+    "id": "qn03"
    },
    {
-    "id": "qn04",
+    "act": "",
+    "uso": 0,
+    "ubic": "",
+    "fotos": [],
     "senal": "ZONA ESCOLAR",
     "total": 0,
-    "uso": 0,
     "danada": 0,
     "extrav": 0,
-    "ubic": "",
-    "act": "",
-    "fotos": []
+    "id": "qn04"
    },
    {
-    "id": "qn05",
+    "act": "",
+    "uso": 0,
+    "ubic": "",
+    "fotos": [],
     "senal": "ENTRADA Y SALIDA DE VOLQUETAS",
     "total": 0,
-    "uso": 0,
     "danada": 0,
     "extrav": 0,
-    "ubic": "",
-    "act": "",
-    "fotos": []
+    "id": "qn05"
    }
   ],
   "radios": [],
@@ -1846,7 +4576,7 @@
      "2026-11/mww8h16ts2yhab.jpg"
     ],
     "creado": "2026-11-25T14:43:27.527Z",
-    "estado": "Habilitado",
+    "estado": "Inactivo",
     "lvence": "",
     "nombre": "Oscar Eduardo Pérez",
     "unidad": "",
@@ -1927,23 +4657,61 @@
     "id": "rmww8x1dy5rcn"
    },
    {
-    "lic": "B, C, C1, CE, D, D1",
+    "lic": "",
     "obs": "",
     "area": "Campo",
-    "cargo": "Motorista de volqueta",
+    "cargo": "Ayudante de Tanque de Agua",
     "fotos": [
-     "2026-11/mwo2px57yf4yrg.jpg"
+     "2026-11/mwuwlpi4u72uqx.jpg"
     ],
-    "creado": "2026-11-19T21:40:33.046Z",
+    "creado": "2026-11-24T16:22:00.172Z",
     "estado": "Habilitado",
-    "lvence": "2028-04-29",
-    "nombre": "Marvin Danilo Mendoza Giron",
+    "lvence": "",
+    "nombre": "Carlos Antonio Rodriguez Carcamo",
     "unidad": "",
-    "emision": "2026-04-30",
-    "ingreso": "2026-09-18",
-    "telefono": "92042625",
-    "identidad": "0801-1976-10608",
-    "id": "rmwo2qlcmxp18"
+    "emision": "",
+    "ingreso": "2026-11-23",
+    "telefono": "9346-5766",
+    "identidad": "1811-1999-00262",
+    "id": "p5"
+   },
+   {
+    "lic": "",
+    "obs": "",
+    "area": "Campo",
+    "cargo": "Operador de vibrocompactador",
+    "fotos": [
+     "2026-12/mxnal2ptvu520o.jpg"
+    ],
+    "creado": "2026-12-14T13:12:27.074Z",
+    "estado": "Habilitado",
+    "lvence": "",
+    "nombre": "Edgar Alexander Baquedano Vasquez",
+    "unidad": "",
+    "emision": "",
+    "ingreso": "2026-12-02",
+    "telefono": "9481-6399",
+    "identidad": "0602-1991-00185",
+    "id": "rmxnalgw2i9bg"
+   },
+   {
+    "lic": "",
+    "obs": "",
+    "area": "Campo",
+    "cargo": "Operador de excavadora",
+    "fotos": [
+     "2026-12/mxnaowk6kkkax5.jpg"
+    ],
+    "creado": "2026-12-14T13:15:23.738Z",
+    "estado": "Habilitado",
+    "lvence": "",
+    "nombre": "Uvenseslao",
+    "unidad": "E-690",
+    "emision": "",
+    "ingreso": "2026-12-04",
+    "telefono": "9446-5742",
+    "identidad": "Salas Murillo",
+    "id": "rmxnap97fkix9"
    },
    {
     "lic": "",
@@ -1965,23 +4733,40 @@
     "id": "rmwo2vawbkd06"
    },
    {
+    "lic": "B, C, C1, CE, D, D1",
+    "obs": "",
+    "area": "Campo",
+    "cargo": "Motorista de volqueta",
+    "fotos": [
+     "2026-11/mwo2px57yf4yrg.jpg"
+    ],
+    "creado": "2026-11-19T21:40:33.046Z",
+    "estado": "Habilitado",
+    "lvence": "2028-04-29",
+    "nombre": "Marvin Danilo Mendoza Giron",
+    "unidad": "V-543",
+    "emision": "2026-04-30",
+    "ingreso": "2026-09-18",
+    "telefono": "92042625",
+    "identidad": "0801-1976-10608",
+    "id": "rmwo2qlcmxp18"
+   },
+   {
     "lic": "",
     "obs": "",
     "area": "Campo",
-    "cargo": "Ayudante",
-    "fotos": [
-     "2026-11/mwuwlpi4u72uqx.jpg"
-    ],
-    "creado": "2026-11-24T16:22:00.172Z",
+    "cargo": "Capataz",
+    "fotos": [],
+    "creado": "2026-12-15T13:21:46.634Z",
     "estado": "Habilitado",
     "lvence": "",
-    "nombre": "Carlos Antonio Rodriguez Carcamo",
+    "nombre": "Marco Antonio Chávez Sagastume",
     "unidad": "",
     "emision": "",
-    "ingreso": "2026-11-23",
-    "telefono": "9346-5766",
-    "identidad": "1811-1999-00262",
-    "id": "p5"
+    "ingreso": "",
+    "telefono": "9823-4262",
+    "identidad": "1804-1969-00914",
+    "id": "rmxoqdbbe4boo"
    },
    {
     "lic": "",
@@ -2058,25 +4843,6 @@
     "id": "p14"
    },
    {
-    "lic": "",
-    "obs": "",
-    "area": "Campo",
-    "cargo": "Ayudante",
-    "fotos": [
-     "2026-11/mwuwm6m0sw9412.jpg"
-    ],
-    "creado": "2026-11-24T16:12:43.764Z",
-    "estado": "Habilitado",
-    "lvence": "",
-    "nombre": "Josué Gabriel Lira Torres",
-    "unidad": "",
-    "emision": "",
-    "ingreso": "2026-11-16",
-    "telefono": "9340-8642",
-    "identidad": "0615-2007-00113",
-    "id": "p3"
-   },
-   {
     "lic": "Liviana Nacional",
     "obs": "",
     "area": "Campo",
@@ -2095,9 +4861,167 @@
     "telefono": "9249-8682",
     "identidad": "1317-1992-00235",
     "id": "rmwl3pbe89cx1"
+   },
+   {
+    "lic": "",
+    "obs": "",
+    "area": "Campo",
+    "cargo": "Operador de retroexcavadora",
+    "fotos": [],
+    "creado": "2026-12-15T13:20:55.571Z",
+    "estado": "Habilitado",
+    "lvence": "",
+    "nombre": "Anuar Obdulio Prado Espinoza",
+    "unidad": "",
+    "emision": "",
+    "ingreso": "2026-12-14",
+    "telefono": "9904-1716",
+    "identidad": "0410-1984-007979",
+    "id": "rmxoqc7x7cdnd"
+   },
+   {
+    "lic": "",
+    "obs": "",
+    "area": "Campo",
+    "cargo": "Ayudante general",
+    "fotos": [
+     "2026-12/mx7l00dev5tifb.jpg"
+    ],
+    "creado": "2026-12-03T13:19:41.021Z",
+    "estado": "Habilitado",
+    "lvence": "",
+    "nombre": "Jhonny Fabricio Tomé Anariba",
+    "unidad": "",
+    "emision": "",
+    "ingreso": "2026-12-02",
+    "telefono": "8982-4955",
+    "identidad": "1811-2002-00255",
+    "id": "rmx7l0eej1mcc"
+   },
+   {
+    "lic": "",
+    "obs": "",
+    "area": "Campo",
+    "cargo": "Chequeador de Horometros",
+    "fotos": [
+     "2026-11/mwuwm6m0sw9412.jpg"
+    ],
+    "creado": "2026-11-24T16:12:43.764Z",
+    "estado": "Habilitado",
+    "lvence": "",
+    "nombre": "Josué Gabriel Lira Torres",
+    "unidad": "",
+    "emision": "",
+    "ingreso": "2026-11-16",
+    "telefono": "9340-8642",
+    "identidad": "0615-2007-00113",
+    "id": "p3"
+   },
+   {
+    "lic": "",
+    "obs": "",
+    "area": "Campo",
+    "cargo": "Ayudante general",
+    "fotos": [
+     "2026-12/mxlvny0fnd655b.jpg"
+    ],
+    "creado": "2026-12-13T13:26:51.956Z",
+    "estado": "Habilitado",
+    "lvence": "",
+    "nombre": "Manuel de Jesús Hernández",
+    "unidad": "",
+    "emision": "",
+    "ingreso": "2026-12-10",
+    "telefono": "9358-3371",
+    "identidad": "1811-1990-00316",
+    "id": "rmxlvo5kkwphp"
+   },
+   {
+    "lic": "",
+    "obs": "",
+    "area": "Campo",
+    "cargo": "Ayudante general",
+    "fotos": [
+     "2026-12/mxlvq1tdc6a4rv.jpg"
+    ],
+    "creado": "2026-12-13T13:28:33.543Z",
+    "estado": "Habilitado",
+    "lvence": "",
+    "nombre": "Marlon Ricardo Herrera González",
+    "unidad": "",
+    "emision": "",
+    "ingreso": "2026-12-02",
+    "telefono": "9434-0601",
+    "identidad": "1811-1989-00308",
+    "id": "rmxlvqbyfru82"
+   },
+   {
+    "lic": "",
+    "obs": "",
+    "area": "Campo",
+    "cargo": "Operador de tractor",
+    "fotos": [],
+    "creado": "2026-12-13T15:38:02.586Z",
+    "estado": "Habilitado",
+    "lvence": "",
+    "nombre": "Marvin Javier Duarte Portillo",
+    "unidad": "T-668",
+    "emision": "",
+    "ingreso": "2026-12-09",
+    "telefono": "9387-7698",
+    "identidad": "0208-1987-00001",
+    "id": "rmxm0culheomj"
+   },
+   {
+    "lic": "",
+    "obs": "",
+    "area": "Campo",
+    "cargo": "Operador de motoniveladora",
+    "fotos": [],
+    "creado": "2026-12-14T13:08:34.857Z",
+    "estado": "Habilitado",
+    "lvence": "",
+    "nombre": "Ninrod Alirio Duarte Carranza",
+    "unidad": "M-528",
+    "emision": "",
+    "ingreso": "2026-08-06",
+    "telefono": "9870-3265",
+    "identidad": "0107-1987-017777",
+    "id": "rmxnaghplv2zp"
+   },
+   {
+    "lic": "",
+    "obs": "",
+    "area": "Campo",
+    "cargo": "Topógrafo",
+    "fotos": [
+     "2026-12/mxrz6kckc7svi7.jpg"
+    ],
+    "creado": "2026-12-17T19:51:50.990Z",
+    "estado": "Habilitado",
+    "lvence": "",
+    "nombre": "Oscar René Galvez Alvarado",
+    "unidad": "",
+    "emision": "",
+    "ingreso": "2026-12-16",
+    "telefono": "",
+    "identidad": "0801-1980-14243",
+    "id": "rmxrz6nkejiej"
    }
   ],
   "equipos": [
+   {
+    "inv": "C-630",
+    "tipo": "Cargadora",
+    "fotos": [],
+    "marca": "Caterpillar",
+    "placa": "N/A",
+    "creado": "2026-11-27T13:23:12.663Z",
+    "estado": "Activo",
+    "modelo": "962H",
+    "asignado": "José Arturo Palacios Fajardo",
+    "id": "C-63"
+   },
    {
     "inv": "PS-764",
     "tipo": "Pick-up",
@@ -2113,17 +5037,14 @@
     "id": "PS-764"
    },
    {
-    "inv": "T-668",
-    "tipo": "Tractor",
-    "fotos": [
-     "2026-11/mwl45o09k0g7qb.jpg"
-    ],
+    "inv": "M-528",
+    "tipo": "Motoniveladora",
     "marca": "Caterpillar",
-    "placa": "N/A",
+    "placa": "",
     "estado": "Activo",
-    "modelo": "D6T",
-    "asignado": "Juan Reinaldo Mayorga Bueso",
-    "id": "T-668"
+    "modelo": "140K",
+    "asignado": "Ninrod Alirio Duarte Carranza",
+    "id": "M-528"
    },
    {
     "inv": "M-509",
@@ -2134,26 +5055,6 @@
     "modelo": "140M",
     "asignado": "",
     "id": "M-509"
-   },
-   {
-    "inv": "M-528",
-    "tipo": "Motoniveladora",
-    "marca": "Caterpillar",
-    "placa": "",
-    "estado": "Activo",
-    "modelo": "140K",
-    "asignado": "",
-    "id": "M-528"
-   },
-   {
-    "inv": "E-690",
-    "tipo": "Excavadora",
-    "marca": "Caterpillar",
-    "placa": "",
-    "estado": "Activo",
-    "modelo": "320 GC",
-    "asignado": "",
-    "id": "E-690"
    },
    {
     "inv": "VC-238",
@@ -2184,36 +5085,6 @@
     "modelo": "BW 212 D",
     "asignado": "",
     "id": "VC-772"
-   },
-   {
-    "inv": "V-543",
-    "tipo": "Volqueta",
-    "marca": "Volvo",
-    "placa": "",
-    "estado": "Activo",
-    "modelo": "440 FMX",
-    "asignado": "",
-    "id": "V-543"
-   },
-   {
-    "inv": "V-605",
-    "tipo": "Volqueta",
-    "marca": "Volvo",
-    "placa": "",
-    "estado": "Activo",
-    "modelo": "440 FMX",
-    "asignado": "",
-    "id": "V-605"
-   },
-   {
-    "inv": "V-606",
-    "tipo": "Volqueta",
-    "marca": "Volvo",
-    "placa": "",
-    "estado": "Activo",
-    "modelo": "440 FMX",
-    "asignado": "",
-    "id": "V-606"
    },
    {
     "inv": "V-644",
@@ -2276,14 +5147,18 @@
     "id": "E-591"
    },
    {
-    "inv": "V-645",
+    "inv": "V-606",
     "tipo": "Volqueta",
+    "fotos": [
+     "2026-11/mwz0qlbbl10rzz.jpg"
+    ],
     "marca": "Volvo",
-    "placa": "",
+    "placa": "HAY8143",
+    "creado": "2026-11-27T13:30:06.222Z",
     "estado": "Activo",
     "modelo": "440 FMX",
-    "asignado": "Junior Benjamín Lara Valladares",
-    "id": "V-645"
+    "asignado": "",
+    "id": "V-606"
    },
    {
     "inv": "T-REY",
@@ -2296,6 +5171,71 @@
     "id": "T-REY"
    },
    {
+    "inv": "V-645",
+    "tipo": "Volqueta",
+    "fotos": [
+     "2026-11/mwz0ppi1t6wseq.jpg"
+    ],
+    "marca": "Volvo",
+    "placa": "HBJ6638",
+    "creado": "2026-11-27T13:29:24.281Z",
+    "estado": "Activo",
+    "modelo": "440 FMX",
+    "asignado": "Junior Benjamín Lara Valladares",
+    "id": "V-645"
+   },
+   {
+    "inv": "V-543",
+    "tipo": "Volqueta",
+    "fotos": [
+     "2026-11/mwz0yarefuwi3s.jpg"
+    ],
+    "marca": "Volvo",
+    "placa": "HBA-7851",
+    "creado": "2026-11-27T13:36:06.063Z",
+    "estado": "Activo",
+    "modelo": "440 FMX",
+    "asignado": "Marvin Danilo Mendoza Giron",
+    "id": "V-543"
+   },
+   {
+    "inv": "V-605",
+    "tipo": "Volqueta",
+    "fotos": [
+     "2026-12/mx4pz9q51w9feb.jpg"
+    ],
+    "marca": "Volvo",
+    "placa": "HAY8144",
+    "creado": "2026-12-01T13:15:33.818Z",
+    "estado": "Activo",
+    "modelo": "440 FMX",
+    "asignado": "",
+    "id": "V-605"
+   },
+   {
+    "inv": "T-668",
+    "tipo": "Tractor",
+    "fotos": [
+     "2026-11/mwl45o09k0g7qb.jpg"
+    ],
+    "marca": "Caterpillar",
+    "placa": "N/A",
+    "estado": "Activo",
+    "modelo": "D6T",
+    "asignado": "Marvin Javier Duarte Portillo",
+    "id": "T-668"
+   },
+   {
+    "inv": "E-690",
+    "tipo": "Excavadora",
+    "marca": "Caterpillar",
+    "placa": "",
+    "estado": "Activo",
+    "modelo": "320 GC",
+    "asignado": "Uvenseslao",
+    "id": "E-690"
+   },
+   {
     "inv": "PS-757",
     "tipo": "Pick-up",
     "fotos": [],
@@ -2306,6 +5246,46 @@
     "modelo": "Tunland S",
     "asignado": "Alex Jeovanny Licona Ortiz",
     "id": "PS-757"
+   },
+   {
+    "inv": "CM-621",
+    "tipo": "Camión",
+    "fotos": [
+     "2026-11/mwz18l1z5bhvif.jpg"
+    ],
+    "marca": "International",
+    "placa": "HAE3661",
+    "creado": "2026-11-27T13:44:05.145Z",
+    "estado": "Activo",
+    "modelo": "TranStar",
+    "asignado": "",
+    "id": "CM-621"
+   },
+   {
+    "inv": "CM-281",
+    "tipo": "Camión",
+    "fotos": [],
+    "marca": "Kia",
+    "placa": "HDW0971",
+    "creado": "2026-12-06T12:46:27.611Z",
+    "estado": "Activo",
+    "modelo": "K3000",
+    "asignado": "",
+    "id": "CM-281"
+   },
+   {
+    "inv": "PS-569",
+    "tipo": "Pick-up",
+    "fotos": [
+     "2026-12/mxm5t9twiw8q4d.jpg"
+    ],
+    "marca": "Ford",
+    "placa": "HCT7805",
+    "creado": "2026-12-13T18:10:27.982Z",
+    "estado": "Activo",
+    "modelo": "Ranger",
+    "asignado": "Juan Reinaldo Mayorga Bueso",
+    "id": "PS-569"
    }
   ],
   "entregas": [
@@ -2314,6 +5294,84 @@
     "task": "boti",
     "hecho": "2026-11-17",
     "id": "boti_2026-11-02"
+   },
+   {
+    "due": "2026-11-28",
+    "task": "cal",
+    "hecho": "2026-11-29",
+    "id": "cal_2026-11-28"
+   },
+   {
+    "due": "2026-11-25",
+    "task": "sen",
+    "hecho": "2026-11-26",
+    "id": "sen_2026-11-25"
+   },
+   {
+    "due": "2026-11-27",
+    "task": "ext",
+    "hecho": "2026-11-29",
+    "id": "ext_2026-11-27"
+   },
+   {
+    "due": "2026-11-16",
+    "task": "desv",
+    "hecho": "2026-11-30",
+    "id": "desv_2026-11-16"
+   },
+   {
+    "due": "2026-11-18",
+    "task": "inf",
+    "hecho": "2026-11-30",
+    "id": "inf_2026-11-18"
+   },
+   {
+    "due": "2026-11-23",
+    "task": "desv",
+    "hecho": "2026-11-30",
+    "id": "desv_2026-11-23"
+   },
+   {
+    "due": "2026-11-30",
+    "task": "epp30",
+    "hecho": "2026-11-30",
+    "id": "epp30_2026-11-30"
+   },
+   {
+    "due": "2026-11-27",
+    "task": "aud",
+    "hecho": "2026-11-30",
+    "id": "aud_2026-11-27"
+   },
+   {
+    "due": "2026-11-30",
+    "task": "rad",
+    "hecho": "2026-11-30",
+    "id": "rad_2026-11-30"
+   },
+   {
+    "due": "2026-11-30",
+    "task": "desv",
+    "hecho": "2026-11-30",
+    "id": "desv_2026-11-30"
+   },
+   {
+    "due": "2026-12-07",
+    "task": "desv",
+    "hecho": "2026-12-13",
+    "id": "desv_2026-12-07"
+   },
+   {
+    "due": "2026-12-05",
+    "task": "repsuc",
+    "hecho": "2026-12-13",
+    "id": "repsuc_2026-12-05"
+   },
+   {
+    "due": "2026-12-02",
+    "task": "boti",
+    "hecho": "2026-12-13",
+    "id": "boti_2026-12-02"
    }
   ],
   "catepp": [
@@ -2342,58 +5400,70 @@
     "id": "cmwkuo4eb7zi"
    },
    {
-    "obs": "Creado desde un movimiento",
+    "obs": "EPP químico (pedido alcantarillado enero 2027)",
+    "creado": "2026-12-21T01:04:27.924Z",
     "minimo": 0,
-    "nombre": "Cinta de Precaución",
-    "inicial": 0,
-    "id": "cmwkywfdrh6z"
-   },
-   {
-    "obs": "Creado desde un movimiento",
-    "minimo": 0,
-    "nombre": "Cinta de Peligro",
-    "inicial": 0,
-    "id": "cmwkywfdup54"
-   },
-   {
-    "id": "qe01",
-    "nombre": "Guantes de nitrilo",
-    "unidad": "Par",
-    "inicial": 0,
-    "minimo": 0,
-    "obs": "EPP químico (pedido alcantarillado enero 2027)"
-   },
-   {
-    "id": "qe02",
-    "nombre": "Gafas de seguridad",
-    "unidad": "Unidad",
-    "inicial": 0,
-    "minimo": 0,
-    "obs": "EPP químico (pedido alcantarillado enero 2027)"
-   },
-   {
-    "id": "qe03",
-    "nombre": "Mascarilla N95",
-    "unidad": "Unidad",
-    "inicial": 0,
-    "minimo": 0,
-    "obs": "EPP químico (pedido alcantarillado enero 2027)"
-   },
-   {
-    "id": "qe04",
     "nombre": "Botas de hule",
     "unidad": "Par",
     "inicial": 0,
-    "minimo": 0,
-    "obs": "EPP químico (pedido alcantarillado enero 2027)"
+    "id": "qe04"
    },
    {
-    "id": "qe05",
+    "obs": "Creado desde una solicitud",
+    "minimo": 0,
+    "nombre": "Guantes de Carnasa",
+    "unidad": "Par",
+    "inicial": 0,
+    "id": "cmx1tryqqe55"
+   },
+   {
+    "obs": "EPP químico (pedido alcantarillado enero 2027)",
+    "minimo": 0,
+    "nombre": "Gafas de seguridad",
+    "unidad": "Unidad",
+    "inicial": 0,
+    "id": "qe02"
+   },
+   {
+    "obs": "EPP químico (pedido alcantarillado enero 2027)",
+    "minimo": 0,
+    "nombre": "Mascarilla N95",
+    "unidad": "Unidad",
+    "inicial": 0,
+    "id": "qe03"
+   },
+   {
+    "obs": "EPP químico (pedido alcantarillado enero 2027)",
+    "minimo": 0,
     "nombre": "Respirador con cartuchos para vapores orgánicos",
     "unidad": "Unidad",
     "inicial": 0,
+    "id": "qe05"
+   },
+   {
+    "obs": "",
+    "creado": "2026-12-21T01:05:28.224Z",
+    "minimo": 3,
+    "nombre": "Guantes de Poliuretano / Nitrilo",
+    "unidad": "Par",
+    "inicial": 0,
+    "id": "rmxwkpj1cmmk6"
+   },
+   {
+    "obs": "Creado desde un movimiento",
     "minimo": 0,
-    "obs": "EPP químico (pedido alcantarillado enero 2027)"
+    "nombre": "Lentes Claros",
+    "inicial": 0,
+    "id": "cmxna9ooi9mr"
+   },
+   {
+    "obs": "",
+    "creado": "2026-12-21T18:28:12.942Z",
+    "minimo": 5,
+    "nombre": "Tapones auditivos",
+    "unidad": "Par",
+    "inicial": 0,
+    "id": "rmxxlyia7ex8f"
    }
   ],
   "catbot": [
@@ -2533,211 +5603,249 @@
   ],
   "catsiso": [
    {
-    "id": "qs01",
-    "nombre": "Conos de 70 cm reflectivos",
-    "categoria": "Dispositivos",
-    "unidad": "Unidad",
-    "inicial": 0,
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)",
     "minimo": 0,
-    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
-   },
-   {
-    "id": "qs02",
-    "nombre": "Barricadas (vallas tipo III)",
-    "categoria": "Dispositivos",
-    "unidad": "Unidad",
-    "inicial": 0,
-    "minimo": 0,
-    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
-   },
-   {
-    "id": "qs03",
-    "nombre": "Luces intermitentes amarillas (solares o de batería)",
-    "categoria": "Dispositivos",
-    "unidad": "Unidad",
-    "inicial": 0,
-    "minimo": 0,
-    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
-   },
-   {
-    "id": "qs04",
-    "nombre": "Planchas de acero para zanjas",
-    "categoria": "Dispositivos",
-    "unidad": "Unidad",
-    "inicial": 0,
-    "minimo": 0,
-    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
-   },
-   {
-    "id": "qs05",
-    "nombre": "Balizas ámbar para vehículos del proyecto",
-    "categoria": "Dispositivos",
-    "unidad": "Unidad",
-    "inicial": 0,
-    "minimo": 0,
-    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
-   },
-   {
-    "id": "qs06",
-    "nombre": "Paletas ALTO/DESPACIO (ancho ≥ 0.45 m, letras 0.15 m)",
-    "categoria": "Dispositivos",
-    "unidad": "Unidad",
-    "inicial": 0,
-    "minimo": 0,
-    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
-   },
-   {
-    "id": "qs07",
-    "nombre": "Bastones luminosos y silbatos",
-    "categoria": "Dispositivos",
-    "unidad": "Juego",
-    "inicial": 0,
-    "minimo": 0,
-    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
-   },
-   {
-    "id": "qs08",
-    "nombre": "Radios portátiles",
-    "categoria": "Dispositivos",
-    "unidad": "Unidad",
-    "inicial": 0,
-    "minimo": 0,
-    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
-   },
-   {
-    "id": "qs09",
-    "nombre": "Botiquín de primeros auxilios (frente)",
-    "categoria": "Dispositivos",
-    "unidad": "Unidad",
-    "inicial": 0,
-    "minimo": 0,
-    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
-   },
-   {
-    "id": "qs10",
-    "nombre": "Membrana HDPE de 1.0 mm",
-    "categoria": "Sustancias peligrosas",
-    "unidad": "m²",
-    "inicial": 0,
-    "minimo": 0,
-    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
-   },
-   {
-    "id": "qs11",
-    "nombre": "Kit antiderrames para hidrocarburos (Anexo D)",
-    "categoria": "Sustancias peligrosas",
-    "unidad": "Kit",
-    "inicial": 0,
-    "minimo": 0,
-    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
-   },
-   {
-    "id": "qs12",
-    "nombre": "Bandejas o estibas antiderrame para cubetas",
-    "categoria": "Sustancias peligrosas",
-    "unidad": "Unidad",
-    "inicial": 0,
-    "minimo": 0,
-    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
-   },
-   {
-    "id": "qs13",
     "nombre": "Bandejas de goteo portátiles",
-    "categoria": "Sustancias peligrosas",
     "unidad": "Unidad",
     "inicial": 0,
-    "minimo": 0,
-    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
+    "categoria": "Sustancias peligrosas",
+    "id": "qs13"
    },
    {
-    "id": "qs14",
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)",
+    "minimo": 0,
     "nombre": "Gabinete metálico con llave",
-    "categoria": "Sustancias peligrosas",
     "unidad": "Unidad",
     "inicial": 0,
-    "minimo": 0,
-    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
+    "categoria": "Sustancias peligrosas",
+    "id": "qs14"
    },
    {
-    "id": "qs15",
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)",
+    "minimo": 0,
     "nombre": "Barriles de 55 gal con tapa",
-    "categoria": "Sustancias peligrosas",
     "unidad": "Barril",
     "inicial": 0,
-    "minimo": 0,
-    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
+    "categoria": "Sustancias peligrosas",
+    "id": "qs15"
    },
    {
-    "id": "qs16",
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)",
+    "minimo": 0,
     "nombre": "Material absorbente granular (saco 10 kg)",
-    "categoria": "Sustancias peligrosas",
     "unidad": "Saco",
     "inicial": 0,
-    "minimo": 0,
-    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
+    "categoria": "Sustancias peligrosas",
+    "id": "qs16"
    },
    {
-    "id": "qs17",
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)",
+    "minimo": 0,
     "nombre": "Rótulos de seguridad y etiquetas SGA",
-    "categoria": "Sustancias peligrosas",
     "unidad": "Juego",
     "inicial": 0,
-    "minimo": 0,
-    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
+    "categoria": "Sustancias peligrosas",
+    "id": "qs17"
    },
    {
-    "id": "qs18",
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)",
+    "minimo": 0,
     "nombre": "Extintor PQS ABC de 20 lb",
-    "categoria": "Dispositivos",
     "unidad": "Unidad",
     "inicial": 0,
-    "minimo": 0,
-    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
+    "categoria": "Dispositivos",
+    "id": "qs18"
    },
    {
-    "id": "qs19",
+    "obs": "Creado desde un movimiento · Pasado desde EPP",
+    "minimo": 0,
+    "nombre": "Cinta de Precaución",
+    "unidad": "Unidad",
+    "inicial": 0,
+    "categoria": "Dispositivos",
+    "id": "scmwkywfdrh6z"
+   },
+   {
+    "obs": "Creado desde un movimiento · Pasado desde EPP",
+    "minimo": 0,
+    "nombre": "Cinta de Peligro",
+    "unidad": "Unidad",
+    "inicial": 0,
+    "categoria": "Dispositivos",
+    "id": "scmwkywfdup54"
+   },
+   {
+    "obs": "Creado desde una solicitud · Pasado desde EPP",
+    "minimo": 0,
+    "nombre": "Bolsas de Basura Barril (10 Unidades)",
+    "unidad": "Rollo",
+    "inicial": 0,
+    "categoria": "Aseo",
+    "id": "scmx3mkzbg7ye"
+   },
+   {
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)",
+    "minimo": 0,
+    "nombre": "Conos de 70 cm reflectivos",
+    "unidad": "Unidad",
+    "inicial": 0,
+    "categoria": "Dispositivos",
+    "id": "qs01"
+   },
+   {
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)",
+    "minimo": 0,
+    "nombre": "Barricadas (vallas tipo III)",
+    "unidad": "Unidad",
+    "inicial": 0,
+    "categoria": "Dispositivos",
+    "id": "qs02"
+   },
+   {
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)",
+    "minimo": 0,
+    "nombre": "Luces intermitentes amarillas (solares o de batería)",
+    "unidad": "Unidad",
+    "inicial": 0,
+    "categoria": "Dispositivos",
+    "id": "qs03"
+   },
+   {
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)",
+    "minimo": 0,
+    "nombre": "Planchas de acero para zanjas",
+    "unidad": "Unidad",
+    "inicial": 0,
+    "categoria": "Dispositivos",
+    "id": "qs04"
+   },
+   {
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)",
+    "minimo": 0,
+    "nombre": "Balizas ámbar para vehículos del proyecto",
+    "unidad": "Unidad",
+    "inicial": 0,
+    "categoria": "Dispositivos",
+    "id": "qs05"
+   },
+   {
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)",
+    "minimo": 0,
+    "nombre": "Paletas ALTO/DESPACIO (ancho ≥ 0.45 m, letras 0.15 m)",
+    "unidad": "Unidad",
+    "inicial": 0,
+    "categoria": "Dispositivos",
+    "id": "qs06"
+   },
+   {
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)",
+    "minimo": 0,
+    "nombre": "Radios portátiles",
+    "unidad": "Unidad",
+    "inicial": 0,
+    "categoria": "Dispositivos",
+    "id": "qs08"
+   },
+   {
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)",
+    "minimo": 0,
+    "nombre": "Botiquín de primeros auxilios (frente)",
+    "unidad": "Unidad",
+    "inicial": 0,
+    "categoria": "Dispositivos",
+    "id": "qs09"
+   },
+   {
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)",
+    "minimo": 0,
+    "nombre": "Membrana HDPE de 1.0 mm",
+    "unidad": "m²",
+    "inicial": 0,
+    "categoria": "Sustancias peligrosas",
+    "id": "qs10"
+   },
+   {
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)",
+    "minimo": 0,
+    "nombre": "Kit antiderrames para hidrocarburos (Anexo D)",
+    "unidad": "Kit",
+    "inicial": 0,
+    "categoria": "Sustancias peligrosas",
+    "id": "qs11"
+   },
+   {
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)",
+    "minimo": 0,
+    "nombre": "Bandejas o estibas antiderrame para cubetas",
+    "unidad": "Unidad",
+    "inicial": 0,
+    "categoria": "Sustancias peligrosas",
+    "id": "qs12"
+   },
+   {
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)",
+    "minimo": 0,
     "nombre": "Extintor PQS ABC de 10 lb",
+    "unidad": "Unidad",
+    "inicial": 0,
     "categoria": "Dispositivos",
-    "unidad": "Unidad",
-    "inicial": 0,
-    "minimo": 0,
-    "obs": "Del pedido inicial de alcantarillado (enero 2027)"
+    "id": "qs19"
    },
    {
-    "id": "qa01",
+    "obs": "",
+    "minimo": 0,
     "nombre": "Escobas",
-    "categoria": "Aseo",
     "unidad": "Unidad",
     "inicial": 0,
-    "minimo": 0,
-    "obs": ""
+    "categoria": "Aseo",
+    "id": "qa01"
    },
    {
-    "id": "qa02",
+    "obs": "",
+    "minimo": 0,
     "nombre": "Trapeadores",
-    "categoria": "Aseo",
     "unidad": "Unidad",
     "inicial": 0,
-    "minimo": 0,
-    "obs": ""
+    "categoria": "Aseo",
+    "id": "qa02"
    },
    {
-    "id": "qa03",
+    "obs": "",
+    "minimo": 0,
     "nombre": "Detergente",
-    "categoria": "Aseo",
     "unidad": "Bolsa",
     "inicial": 0,
-    "minimo": 0,
-    "obs": ""
+    "categoria": "Aseo",
+    "id": "qa03"
    },
    {
-    "id": "qa04",
+    "obs": "",
+    "minimo": 0,
     "nombre": "Bolsas de basura",
-    "categoria": "Aseo",
     "unidad": "Paquete",
     "inicial": 0,
+    "categoria": "Aseo",
+    "id": "qa04"
+   },
+   {
+    "obs": "Del pedido inicial de alcantarillado (enero 2027)",
+    "creado": "2026-12-21T03:15:11.035Z",
     "minimo": 0,
-    "obs": ""
+    "nombre": "Bastones luminosos",
+    "unidad": "Par",
+    "inicial": 0,
+    "categoria": "Dispositivos",
+    "id": "qs07"
+   },
+   {
+    "obs": "",
+    "creado": "2026-12-21T03:15:37.173Z",
+    "minimo": "",
+    "nombre": "Silbato",
+    "unidad": "Unidad",
+    "inicial": 0,
+    "categoria": "Dispositivos",
+    "id": "rmxwpcwglqzcn"
    }
   ]
  }

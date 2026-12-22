@@ -409,7 +409,7 @@ const R=k=>S[k]||[];
 const row=(o)=>`<div class="row ${o.click?'click':''}" ${o.click?`data-act="${o.click}" tabindex="0"`:''}>${o.left||''}<div class="tx"><b>${esc(o.t)}</b>${o.s?`<small>${esc(o.s)}</small>`:''}</div>${o.tag?`<span class="tag ${o.tag[0]}">${esc(o.tag[1])}</span>`:''}${o.right||''}</div>`;
 
 function alerts(){const t=today(),a=[];
- if(R('senal').length&&pd(t).getDay()!==0&&!R('despliegue').some(d=>d.fecha===t)&&(!cfg.inicio||t>=cfg.inicio))a.push({t:'Despliegue de señalización de hoy',s:'Registra dónde quedaron los rótulos (puedes duplicar el de ayer)',tag:['yl','Pendiente'],click:'duplast'});
+ if(R('senal').length&&!lastSun(t)&&!R('despliegue').some(d=>d.fecha===t)&&(!cfg.inicio||t>=cfg.inicio))a.push({t:'Despliegue de señalización de hoy',s:'Registra dónde quedaron los rótulos (puedes duplicar el de ayer)',tag:['yl','Pendiente'],click:'duplast'});
  for(const r of R('alcohol'))if(r.resultado==='Positivo'&&!r.rrhh)a.push({t:'Prueba de alcohol positiva: '+(r.persona||''),s:'Enviar reporte a RRHH dentro de 1 hora ('+fdmy(r.fecha)+(r.hora?' '+r.hora:'')+')',tag:['bad','RRHH'],click:'edit:alcohol:'+r.id});
  for(const {r,h} of sucPend48())a.push({t:'Enviar REPSUC '+(r.codigo||'')+' a oficinas centrales',s:(r.relato||'')+(h>=0?' · quedan '+h+' h de las 48':' · plazo de 48 h vencido'),tag:h<0?['bad','Vencido']:h<=12?['yl',h+' h']:['yl','48 h'],click:'edit:sucesos:'+r.id});
  for(const p of R('personal'))if(p.estado!=='Inactivo'&&p.lvence&&p.lic!=='No tiene'){const d=diff(p.lvence,t);if(d<=30)a.push({t:'Licencia de '+p.nombre,s:d<0?'Venció el '+fmt(p.lvence):'Vence el '+fmt(p.lvence),tag:d<0?['bad','Vencida']:['yl',d+' días'],click:'edit:personal:'+p.id})}
@@ -1119,6 +1119,8 @@ async function reporteDiario(dia){let J;try{J=await loadPdf()}catch(e){toast('No
 document.addEventListener('click',async ev=>{const b=ev.target.closest('[data-act="rdiario"]');if(!b)return;const dia=($('#rdfecha')&&$('#rdfecha').value)||today();
  b.disabled=true;const t0=b.textContent;b.textContent='Generando…';try{const r=await reporteDiario(dia);if(r)toast('Reporte diario listo: '+r.acts+' actividades, '+r.fotos+' fotos')}catch(e){toast('No se pudo generar el reporte'+(navigator.onLine?'':' (revisa la conexión)'))}b.disabled=false;b.textContent=t0});
 
+/* domingos: se trabajan normal; solo el último domingo del mes queda pendiente */
+const lastSun=iso=>{const d=pd(iso);if(d.getDay()!==0)return false;const n=new Date(d.getFullYear(),d.getMonth(),d.getDate()+7);return n.getMonth()!==d.getMonth()};
 /* ---------- agenda sugerida de charlas (10 min al cierre de la jornada) ---------- */
 const AGENDA=[
  ['2026-11-24','Banderilleros y control de tránsito en el frente de trabajo'],
@@ -1283,7 +1285,7 @@ async function calX(mes){let X;try{X=await loadX()}catch(e){toast('No se pudo ca
    const ch=byD[iso]||[];const fer=FERIADOS[iso.slice(5)];
    if(ch.length){const cat=calCat(ch[0].tema);fill(cn,cat[2]);fill(cc,cat[3]);cn.font={name:'Arial',size:11,bold:true,color:{argb:C.white}};
     cc.value=ch.map(c=>(c.tema||'')+'\n'+h12(c.hi)+(c.estado==='Impartida'?'  ✓ Impartida':'')).join('\n\n');cc.font={name:'Arial',size:9.5,bold:true,color:{argb:'FF222222'}}}
-   else{cn.font={name:'Arial',size:11,bold:true,color:{argb:C.navy}};const note=fer||(i===0?'Prueba de alcohol (fija)':i===5?'Prueba de alcohol (rotación 15%)':i===6?'Descanso':'');
+   else{cn.font={name:'Arial',size:11,bold:true,color:{argb:C.navy}};const note=fer||(i===0?'Prueba de alcohol (fija)':i===5?'Prueba de alcohol (rotación 15%)':i===6&&lastSun(iso)?'Último domingo del mes: pendiente':'');
     if(fer){fill(cn,'FFEDEDED');fill(cc,'FFEDEDED')}cc.value=note;cc.font={name:'Arial',size:fer?9:8.5,italic:true,color:{argb:fer?'FF888888':'FF9AA4AF'}}}}
   r+=2}
  r++;const lg=ws.getCell(r,1);lg.value='LEYENDA';lg.font={name:'Arial',size:10,bold:true,color:{argb:C.navy}};r++;
@@ -1333,7 +1335,7 @@ async function calPDF(mes){let J;try{J=await loadPdf()}catch(e){toast('No se pud
    doc.setFont('helvetica','bold');doc.setFontSize(9);doc.text(String(d.getDate()),x0+cw-2,y+3.9,{align:'right'});doc.setTextColor(20);
    if(chs.length){let ty=y+8.6;doc.setFontSize(7.4);for(const c of chs){doc.setFont('helvetica','bold');const tl=doc.splitTextToSize(T(c.tema||''),cw-3);const room=Math.floor((y+ch-ty-3.2)/3.1);const tt=tl.slice(0,Math.max(1,room));if(tl.length>tt.length)tt[tt.length-1]=tt[tt.length-1].replace(/.{0,3}$/,'...');doc.text(tt,x0+cw/2,ty,{align:'center'});ty+=tt.length*3.1;
      doc.setFont('helvetica','normal');doc.setFontSize(7);doc.setTextColor(70);doc.text(T(h12(c.hi)+(c.estado==='Impartida'?'  - Impartida':'')),x0+cw/2,Math.min(ty+0.4,y+ch-1.6),{align:'center'});doc.setTextColor(20);ty+=4.2;doc.setFontSize(7.4)}}
-   else{const note=fer||(i===0?'Prueba de alcohol (fija)':i===5?'Prueba de alcohol (rotación 15%)':i===6?'Descanso':'');if(note){doc.setFont('helvetica','italic');doc.setFontSize(7);doc.setTextColor(fer?130:160);doc.text(doc.splitTextToSize(T(note),cw-4),x0+cw/2,y+ch/2+1,{align:'center'});doc.setTextColor(20)}}}
+   else{const note=fer||(i===0?'Prueba de alcohol (fija)':i===5?'Prueba de alcohol (rotación 15%)':i===6&&lastSun(iso)?'Último domingo del mes: pendiente':'');if(note){doc.setFont('helvetica','italic');doc.setFontSize(7);doc.setTextColor(fer?130:160);doc.text(doc.splitTextToSize(T(note),cw-4),x0+cw/2,y+ch/2+1,{align:'center'});doc.setTextColor(20)}}}
   y+=ch}
  // leyenda y total
  y+=3.5;doc.setFont('helvetica','bold');doc.setFontSize(7.6);doc.setTextColor(23,50,77);doc.text('LEYENDA:',X,y+2.8);let lx=X+16;
